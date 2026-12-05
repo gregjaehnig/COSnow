@@ -3,6 +3,31 @@ import json,html,math
 from passes import of,PL
 esc=html.escape
 W=json.load(open('data/weather.json')); S=json.load(open('data/status.json'))
+import pickle
+M=pickle.load(open('data/matched.pkl','rb'))
+WT={'novice':1,'easy':1,'intermediate':2,'advanced':3,'expert':4,'freeride':5,'extreme':5}
+GR={'novice':'green','easy':'green','intermediate':'blue','advanced':'black','expert':'double black','freeride':'double black','extreme':'double black'}
+def elev(g):
+    out=[]
+    def walk(c):
+        if c and isinstance(c[0],(int,float)):
+            if len(c)>2: out.append(c[2])
+        else:
+            for x in c: walk(x)
+    walk(g['coordinates']); return out
+def mix(k):
+    """Vertical feet of open, mapped runs by difficulty; harder terrain counts for more (green 1, blue 2, black 3, double black 4, extreme 5)."""
+    m=M.get(k)
+    if not m: return None
+    v={}
+    for r in m['runs']:
+        if not r['open'] or r.get('raw') not in WT: continue
+        z=elev(r['g'])
+        if len(z)>1: v[r['raw']]=v.get(r['raw'],0)+(max(z)-min(z))*3.281
+    if not v: return None
+    tot=sum(v.values()); by={}
+    for d,x in v.items(): by[GR[d]]=by.get(GR[d],0)+x
+    return dict(ft=tot,wft=sum(x*WT[d] for d,x in v.items()),by=by)
 def est(w):
     """OpenSnow's public page gives inches per 5-day block and a snow flag per day; spread each block over its flagged days."""
     out=[]
@@ -17,7 +42,8 @@ def score(k,w,i):
     fresh=past[0]+.5*past[1]+.25*past[2]; during=e[i]
     st=S.get(k); runs=sum(t['open'] for t in st['trails']) if st and st.get('trails') else rr.get('runs_open')
     pct=rr.get('percent_open')
-    terr=max(min(1,math.sqrt((runs or 0)/50)),pct or 0)
+    mx=mix(k)
+    terr=min(1,math.sqrt(mx['wft']/FULL)) if mx else .6*max(min(1,math.sqrt((runs or 0)/50)),pct or 0)
     g=d.get('gust') if d.get('gust') is not None else d.get('wind'); cl=d.get('cloud')
     wind=1 if g is None or g<=25 else max(0,(50-g)/25)
     sky=1-cl if cl is not None else .5
@@ -29,8 +55,12 @@ def score(k,w,i):
     if during>=1: chips.append(('snow',f'about {during:.0f}″ more during the day'))
     if g is not None: chips.append(('warn' if g>=50 else 'mid' if g>=35 else '',f'gusts {g:.0f} mph'+(' – lift hold risk' if g>=50 else '')))
     chips.append(('sun' if (cl is not None and cl<.3) else '',f'{d.get("cond") or "–"}, high {round(d["tmax"])}°' if d.get('tmax') is not None else (d.get('cond') or '–')))
-    chips.append(('',f'{runs} runs open' if runs else (f'{round(pct*100)}% open' if pct else 'open')))
+    if mx:
+        hard=sum(x for g,x in mx['by'].items() if g!='green')/mx['ft']; top=[g for g in('double black','black','blue','green') if mx['by'].get(g,0)/mx['ft']>=.1][0]
+        chips.append(('terr' if hard>=.5 else '',f"{round(mx['ft']/100)*100:,} vertical ft open: "+', '.join(f"{round(100*mx['by'][g]/mx['ft'])}% {g}" for g in('green','blue','black','double black') if mx['by'].get(g,0)/mx['ft']>=.005)))
+    else: chips.append(('',f'{runs} runs open' if runs else (f'{round(pct*100)}% open' if pct else 'open')))
     return sum(pts.values()),pts,chips
+FULL=60000  # difficulty-weighted vertical feet that earns full terrain points
 days=[]
 for i in (0,1):
     rows=[]

@@ -37,7 +37,7 @@ for key,st in S.items():
             o=any(t['open'] for t in m) if m else None
             if m: used.update(id(t) for t in m)
         else: o=None
-        R.append(dict(name=nm,open=o,d=DIFF.get(r['properties'].get('difficulty'),'u'),g=r['geometry']))
+        R.append(dict(name=nm,open=o,d=DIFF.get(r['properties'].get('difficulty'),'u'),raw=r['properties'].get('difficulty'),g=r['geometry']))
     lf=collections.defaultdict(list)
     for l in st['lifts']: lf[base(l['name'],POS|LW)].append(l)
     L=[]
