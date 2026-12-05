@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# Rebuild dist/index.html (both tabs) from live data. Run from the repository root.
+set -euo pipefail
+cd "$(dirname "$0")"
+mkdir -p data dist
+python3 scripts/fetch.py     # OpenSnow pages, resort terrain status pages, snow data
+python3 scripts/norm.py      # every resort's lifts and trails into data/status.json
+python3 scripts/build.py     # match trail names to the map geometry in geo/
+python3 scripts/render.py    # one cropped SVG map per open resort
+python3 scripts/weather.py   # snow forecast and history rows
+python3 scripts/page.py      # assemble dist/index.html
+echo "Built dist/index.html"

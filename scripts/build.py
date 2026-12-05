@@ -1,0 +1,57 @@
+import json,re,math,html,collections,unicodedata
+D='data/'
+S=json.load(open(D+'status.json')); S={k:v for k,v in S.items() if not k.startswith('_')}
+OS=json.load(open(D+'os/locs.json'))
+runs=[r for r in json.load(open('geo/runs.json')) if 'downhill' in (r['properties'].get('uses') or [])]
+lifts=json.load(open('geo/lifts.json'))
+AREA={'winterpark':['Winter Park Resort'],'steamboat':['Steamboat Ski Resort'],'arapahoebasin':['Arapahoe Basin'],'vail':['Vail'],'breckenridge':['Breckenridge Ski Resort'],'keystone':['Keystone'],'beavercreek':['Beaver Creek Resort (Arrowhead Mountain)'],'crestedbutte':['Crested Butte Mountain Resort'],'copper':['Copper Mountain'],'eldora':['Eldora'],'aspenmountain':['Aspen Mountain'],'snowmass':['Aspen Snowmass'],'loveland':['Loveland Basin Ski Area','Loveland Valley Ski Area'],'monarch':['Monarch Mountain'],'purgatory':['Purgatory Resort'],'wolfcreekcolorado':['Wolf Creek Ski Area'],'aspenhighlands':['Aspen Highlands'],'buttermilk':['Buttermilk']}
+WC=(OS.get('wolfcreekcolorado') or {}).get('resort_report') or {}
+if (WC.get('percent_open') or 0)>=0.99: S['wolfcreekcolorado']=dict(name='Wolf Creek',updated=OS['wolfcreekcolorado']['resort_report']['display_at_local_label'],source=OS['wolfcreekcolorado']['terrain_status_url'],lifts=[],trails=[],allopen=True)
+POS={'upper','lower','middle','mid','top','bottom','the','trail','run','north','south','east','west'}
+LW={'lift','express','chair','chairlift','quad','superchair','six','triple','double','carpet','magic','high','speed'}
+def toks(s):
+    s=unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower().replace('&',' and ')
+    s=re.sub(r'\(.*?\)',' ',s); s=re.sub(r"['`]",'',s); s=re.sub(r'#\s*\d+',' ',s); s=re.sub(r'[^a-z0-9]+',' ',s)
+    return s.split()
+def full(s): return ' '.join(toks(s))
+def base(s,drop=POS):
+    t=[x for x in toks(s) if x not in drop]; return ' '.join(t) or full(s)
+def areas_of(f): return [a['properties'].get('name') for a in f['properties'].get('skiAreas') or []]
+DIFF={'novice':'g','easy':'g','intermediate':'b','advanced':'k','expert':'k','freeride':'k','extreme':'k'}
+out={}
+for key,st in S.items():
+    rr=[r for r in runs if set(areas_of(r))&set(AREA[key])]
+    ll=[l for l in lifts if set(areas_of(l))&set(AREA[key]) and l['properties'].get('status','operating')=='operating']
+    tf=collections.defaultdict(list); tb=collections.defaultdict(list)
+    st['trails']=[t for t in st['trails'] if 'uphill' not in t['name'].lower()]
+    for t in st['trails']:
+        tf[full(t['name'])].append(t); tb[base(t['name'])].append(t)
+        if ' - ' in t['name']: tb[base(t['name'].split(' - ')[0])].append(t)
+    used=set(); R=[]
+    for r in rr:
+        nm=r['properties'].get('name') or ''
+        m=None
+        if st.get('allopen'): o=True
+        elif nm:
+            m=tf.get(full(nm)) or tb.get(base(nm))
+            o=any(t['open'] for t in m) if m else None
+            if m: used.update(id(t) for t in m)
+        else: o=None
+        R.append(dict(name=nm,open=o,d=DIFF.get(r['properties'].get('difficulty'),'u'),g=r['geometry']))
+    lf=collections.defaultdict(list)
+    for l in st['lifts']: lf[base(l['name'],POS|LW)].append(l)
+    L=[]
+    for l in ll:
+        nm=l['properties'].get('name') or ''
+        m=lf.get(base(nm,POS|LW)) if nm else None
+        if nm and not m:
+            ot=set(base(nm,POS|LW).split())
+            for kk,vv in lf.items():
+                kt=set(kk.split()); kn={x for x in kt if not x.isdigit()}; on={x for x in ot if not x.isdigit()}
+                if kn and on and (kn<=on or on<=kn): m=vv; break
+        L.append(dict(name=nm,open=(any(x['open'] for x in m) if m else None),g=l['geometry']))
+    opn=[t for t in st['trails'] if t['open']]
+    unm=sorted({t['name'] for t in opn if id(t) not in used})
+    out[key]=dict(allopen=bool(st.get('allopen')),runs=R,lifts=L,unmatched=unm,n_open=len(opn),n_total=len(st['trails']),lo=sum(l['open'] for l in st['lifts']),lt=len(st['lifts']))
+    print(f"{key:18} osm runs {len(rr):4} lifts {len(ll):3} | open status {len(opn):3} unmatched {len(unm):2} {unm[:12]} | osm open {sum(1 for r in R if r['open'])} | lifts matched open {sum(1 for l in L if l['open'])}")
+import pickle; pickle.dump(out,open(D+'matched.pkl','wb'))

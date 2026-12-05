@@ -1,0 +1,19 @@
+<script>
+(function(){var strip=document.getElementById('strip'),btns=[].slice.call(document.querySelectorAll('.picker button')),cards=[].slice.call(document.querySelectorAll('.card'));
+function draw(){var on={};btns.forEach(function(b){on[b.dataset.p]=b.getAttribute('aria-pressed')==='true'});strip.textContent='';var n=0;
+cards.forEach(function(c){var show=!!on[c.dataset.pass];c.hidden=!show;if(!show)return;n++;var svg=c.querySelector('svg').cloneNode(true),vb=svg.viewBox.baseVal,a=document.createElement('a');
+a.href='#'+c.id;a.style.flexBasis=Math.round(190*vb.width/vb.height)+'px';a.style.flexGrow=(10*vb.width/vb.height).toFixed(1);svg.removeAttribute('role');svg.setAttribute('aria-hidden','true');
+var b=document.createElement('b');b.textContent=c.querySelector('h2').textContent;var i=document.createElement('i');i.textContent=c.querySelector('.pill').textContent.replace(' of ','/').replace(' trails open',' open');var cap=document.createElement('span');cap.className='cap';cap.appendChild(b);cap.appendChild(i);a.appendChild(cap);a.appendChild(svg);strip.appendChild(a)});
+[].forEach.call(document.querySelectorAll('tr[data-pass]'),function(r){r.hidden=!on[r.dataset.pass]});
+document.getElementById('indy-note').hidden=!on.indy;[].forEach.call(document.querySelectorAll('.wx'),function(r){r.hidden=!on[r.dataset.pass]});
+if(!n){var e=document.createElement('p');e.className='empty';e.textContent=on.indy?'No Indy Pass resort in Colorado has an open-terrain map today.':'Choose a pass to see its open resorts.';strip.appendChild(e)}}
+btns.forEach(function(b){b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');draw()})});draw();
+var tabs=[].slice.call(document.querySelectorAll('.tabs button'));
+function show(v){if(v!=='weather')v='terrain';tabs.forEach(function(t){t.setAttribute('aria-selected',t.dataset.v===v?'true':'false')});document.getElementById('view-terrain').hidden=v!=='terrain';document.getElementById('view-weather').hidden=v!=='weather'}
+tabs.forEach(function(t){t.addEventListener('click',function(){show(t.dataset.v);try{history.replaceState(null,'','#'+t.dataset.v)}catch(e){}})});
+function route(){var h=location.hash.slice(1);if(h==='weather'||h==='terrain')show(h);else if(h&&document.getElementById(h)){show('terrain');document.getElementById(h).scrollIntoView()}}
+window.addEventListener('hashchange',route);route();
+var tip=document.createElement('div');tip.id='tip';tip.hidden=true;document.body.appendChild(tip);
+document.addEventListener('pointermove',function(e){var t=e.target.closest&&e.target.closest('[data-tip]');if(!t){tip.hidden=true;return}tip.textContent=t.getAttribute('data-tip');tip.hidden=false;var x=Math.min(e.clientX+12,window.innerWidth-270),y=e.clientY+14;tip.style.left=Math.max(4,x)+'px';tip.style.top=y+'px'});
+document.addEventListener('pointerleave',function(){tip.hidden=true})})();
+</script>

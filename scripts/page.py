@@ -1,0 +1,93 @@
+import json
+TABS='<div class="tabs" role="tablist"><button type="button" role="tab" id="tab-terrain" data-v="terrain" aria-selected="true">Open terrain</button><button type="button" role="tab" id="tab-weather" data-v="weather" aria-selected="false">Snow forecast and history</button></div>\n'
+WEATHER='<div class="view" id="view-weather" hidden><div><h3>Snow forecast and history from OpenSnow</h3><p class="lede">Resorts are sorted by expected snow over the next five days. All bars are inches of snow on one shared scale, so rows compare directly. OpenSnow gives day-by-day forecast amounts only to subscribers, so the forecast appears in 5-day blocks. Forecast updated __FC__.</p>\n<div class="legend"><span><i class="sq o"></i>Observed snowfall</span><span><i class="sq f"></i>Forecast, expected</span><span><i class="wk"></i>Forecast low to high range</span></div></div>\n<div class="wxlist">__WX__</div></div>\n'
+p=json.load(open('data/parts.json'))
+FETCHED=json.load(open('data/fetched.json'))['label']
+FC=open('data/forecast_label.txt').read()
+PASS={'epic':['vail','beavercreek','breckenridge','keystone','crestedbutte'],'ikon':['arapahoebasin','aspenmountain','aspenhighlands','buttermilk','snowmass','copper','eldora','steamboat','winterpark'],'indy':['sunlight'],'other':['loveland','monarch','purgatory','wolfcreekcolorado']}
+for ps,keys in PASS.items():
+    for k in keys:
+        p['cards']=[c.replace(f'<section class="card" id="{k}"',f'<section class="card" data-pass="{ps}" id="{k}"') for c in p['cards']]
+        p['rows']=[r.replace(f'<tr><td><a href="#{k}"',f'<tr data-pass="{ps}"><td><a href="#{k}"') for r in p['rows']]
+p['cards']=[c if 'data-pass' in c else c.replace('<section class="card"','<section class="card" data-pass="other"') for c in p['cards']]
+p['rows']=[r if 'data-pass' in r else r.replace('<tr>','<tr data-pass="other">',1) for r in p['rows']]
+css='''
+:root{ /* layout: summary table first, then one full-width map card per resort */
+--bg:#f3f5f7;--panel:#ffffff;--ink:#16202b;--muted:#5d6b7a;--line:#d5dbe2;--accent:#c2410c;
+--map-bg:#eef2f5;--closed:#c3ccd5;--green:#1f9d55;--blue:#1d6fd6;--black:#161a1f;--lift:#b4231f;--halo:#ffffff;
+--obs:#2f6fde;--fc:#c9650a;--caption:#ffe27a;--caption-ink:#16202b;--display:"Barlow Condensed","Arial Narrow",sans-serif;--body:"Barlow","Helvetica Neue",Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f151b;--panel:#18212a;--ink:#e8edf2;--muted:#9aa8b6;--line:#2c3945;--accent:#fb923c;--map-bg:#121a22;--closed:#3a4856;--green:#3ecf7c;--blue:#5aa5ff;--black:#f1f4f7;--lift:#ff6b5e;--halo:#121a22;--obs:#4f8fe8;--fc:#d9822b}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f151b;--panel:#18212a;--ink:#e8edf2;--muted:#9aa8b6;--line:#2c3945;--accent:#fb923c;--map-bg:#121a22;--closed:#3a4856;--green:#3ecf7c;--blue:#5aa5ff;--black:#f1f4f7;--lift:#ff6b5e;--halo:#121a22;--obs:#4f8fe8;--fc:#d9822b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
+main{max-width:1100px;margin:0 auto;padding:32px 16px 64px;display:flex;flex-direction:column;gap:28px}
+h1{font-family:var(--display);font-weight:700;font-size:44px;line-height:1.05;margin:0 0 8px;text-wrap:balance;text-transform:uppercase;letter-spacing:.01em}
+h2{font-family:var(--display);font-weight:600;font-size:30px;line-height:1.1;margin:0;text-transform:uppercase;letter-spacing:.02em}
+h3{font-family:var(--display);font-weight:600;font-size:20px;margin:0 0 8px;text-transform:uppercase;letter-spacing:.04em}
+p{margin:0}.lede{max-width:65ch;color:var(--muted)}a{color:var(--accent)}a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:start}
+@media(max-width:760px){.top{grid-template-columns:1fr}h1{font-size:34px}}
+.panel,.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:20px}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:6px 10px 6px 0;border-bottom:1px solid var(--line);white-space:nowrap}th{font-size:13px;color:var(--muted);font-weight:500;text-transform:uppercase;letter-spacing:.05em}
+.num{text-align:right;padding-right:0}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--muted);margin-top:14px}.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{display:inline-block;width:26px;height:0;border-top:4px solid}.sw.g{border-color:var(--green)}.sw.b{border-color:var(--blue)}.sw.k{border-color:var(--black)}.sw.c{border-color:var(--closed);border-top-width:2px}.sw.l{border-color:var(--lift);border-top-width:2px}.sw.inf{border-top:3px dotted var(--accent)}.sw.lc{border-top:2px dashed var(--closed)}
+.card{display:flex;flex-direction:column;gap:14px}.meta{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:14px;color:var(--muted);margin-top:8px}
+.pill{background:var(--accent);color:var(--panel);font-weight:600;padding:2px 10px;border-radius:999px}
+.map{border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--map-bg)}svg{display:block;width:100%;height:auto}
+.bg{fill:var(--map-bg)}path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.c{stroke:var(--closed);stroke-width:1.3}.c.poly{fill:var(--closed);fill-opacity:.18;stroke-width:.6}
+.o{stroke-width:4.5}.dg{stroke:var(--green)}.db{stroke:var(--blue)}.dk{stroke:var(--black)}.du{stroke:var(--accent)}
+.o.poly{stroke-width:1.5;fill-opacity:.28}.dg.poly{fill:var(--green)}.db.poly{fill:var(--blue)}.dk.poly{fill:var(--black)}.du.poly{fill:var(--accent)}
+.inf{stroke:var(--accent);stroke-width:3;stroke-dasharray:1 6}.strip .inf{stroke-width:6;stroke-dasharray:1 11}.lo{stroke:var(--lift);stroke-width:2}.ls{fill:var(--lift)}.lc{stroke:var(--closed);stroke-width:1.3;stroke-dasharray:5 5}
+text{font-family:var(--body);fill:var(--ink);paint-order:stroke;stroke:var(--halo);stroke-width:3.5px;stroke-linejoin:round;font-weight:600}
+.ll{fill:var(--lift);font-style:italic;font-weight:500}.sb path{stroke:var(--ink);stroke-width:1.5}.sb text{font-weight:500}
+.note{font-size:14px;color:var(--muted);max-width:80ch}
+.closed{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px 20px}.closed span{color:var(--muted)}
+
+.picker{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.picker span{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-right:4px}
+.picker button{font:600 15px var(--body);padding:7px 16px;border-radius:999px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.picker button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}.picker button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.strip{display:flex;flex-wrap:wrap;gap:8px;background:var(--ink);padding:8px;border-radius:4px}
+.strip a{position:relative;display:block;height:215px;flex:1 1 auto;background:var(--map-bg);overflow:hidden;text-decoration:none;min-width:150px}
+.strip svg{width:100%;height:100%}.strip text,.strip .sb,.strip .lc{display:none}.strip .o{stroke-width:9}.strip .c{stroke-width:2}.strip .lo{stroke-width:3.5}.strip .ls{r:5px}
+.strip b{position:absolute;left:0;top:0;background:var(--caption);color:var(--caption-ink);font:700 17px/1 var(--display);text-transform:uppercase;letter-spacing:.03em;padding:5px 9px 4px;border-right:3px solid var(--ink);border-bottom:3px solid var(--ink)}
+.strip i{position:absolute;right:0;bottom:0;background:var(--panel);color:var(--ink);font:600 13px/1 var(--body);font-style:normal;padding:5px 8px;border-left:3px solid var(--ink);border-top:3px solid var(--ink);font-variant-numeric:tabular-nums}
+.strip .empty{flex:1;color:var(--bg);padding:18px;font-size:15px}
+@media(max-width:600px){.strip{gap:6px;padding:6px}.strip a{flex:1 1 44%!important;height:150px;min-width:0}.strip b{font-size:14px}.strip i{font-size:11px}.map{overflow-x:auto}.map svg{min-width:720px}main{padding-top:20px}.card,.panel{padding:14px}}
+.tabs{display:flex;gap:4px;border-bottom:3px solid var(--ink)}.tabs button{font:600 19px var(--display);text-transform:uppercase;letter-spacing:.04em;padding:9px 18px 7px;border:0;border-radius:6px 6px 0 0;background:transparent;color:var(--muted);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--bg)}.tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.view{display:flex;flex-direction:column;gap:28px}
+.strip a{display:flex;flex-direction:column;height:auto;position:static;color:var(--caption-ink)}
+.strip .cap{display:flex;justify-content:space-between;align-items:center;gap:8px;background:var(--caption);border-bottom:3px solid var(--ink);padding:5px 9px 4px}
+.strip b,.strip i{position:static;border:0;padding:0;background:none;color:var(--caption-ink)}.strip i{white-space:nowrap}
+.strip svg{height:190px;flex:none}
+.wxlist{display:flex;flex-direction:column;gap:10px}
+.wx{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px 18px;display:grid;grid-template-columns:minmax(170px,1.1fr) minmax(0,330px) minmax(0,200px) minmax(150px,.8fr);gap:8px 22px;align-items:center}
+.wx h2{font-size:24px}.wx .meta{margin-top:6px}.tag{border:1.5px solid var(--ink);color:var(--ink);border-radius:999px;padding:0 8px;font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+.cond{font-size:13px;color:var(--muted);margin-top:6px}
+.wxc h4{margin:0 0 2px;font:500 12px var(--body);color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.wxc svg{max-width:100%}.wx5{width:330px}.wxd{width:200px}
+.ob{fill:var(--obs);stroke:none}.fc{fill:var(--fc);stroke:none;fill-opacity:.55}.rng{stroke:var(--ink);stroke-width:1.5}.ax{stroke:var(--line);stroke-width:1}.now{stroke:var(--muted);stroke-width:1;stroke-dasharray:3 3}
+.hit{fill:transparent;stroke:none;cursor:default}.hit:hover{fill:var(--ink);fill-opacity:.07}
+.wx text{stroke:none;text-anchor:middle;font-weight:500}.wx .v{font-size:11px;fill:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}.wx .t{font-size:9.5px;fill:var(--muted)}.wx .t.s{text-anchor:start}.wx .t.e{text-anchor:end}.wx .g{font-size:9.5px;fill:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.wxs{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 14px}.wxs dt{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.wxs dd{margin:0;font:600 22px/1.1 var(--display);font-variant-numeric:tabular-nums}
+.sq{display:inline-block;width:12px;height:12px;border-radius:2px}.sq.o{background:var(--obs)}.sq.f{background:var(--fc);opacity:.6}.wk{display:inline-block;width:2px;height:14px;background:var(--ink);margin:0 5px}
+#tip{position:fixed;z-index:9;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:5px 9px;border-radius:4px;max-width:260px}
+@media(max-width:900px){.wx{grid-template-columns:1fr 1fr}}@media(max-width:600px){.wx{grid-template-columns:1fr}.strip svg{height:130px}.tabs button{font-size:16px;padding:8px 12px 6px}}
+[hidden]{display:none!important}
+footer{font-size:14px;color:var(--muted);max-width:80ch;display:flex;flex-direction:column;gap:8px}
+'''
+html=f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Colorado Open Terrain Maps</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;1,500&family=Barlow+Condensed:wght@600;700&display=swap"><style>{css}</style></head><body><main>
+<div><h1>Colorado open terrain and snow</h1><p class="lede">Open terrain maps and snow outlook for Colorado resorts, by pass. Terrain status was read from each resort's own page on {FETCHED}, by following the terrain status links on OpenSnow; snow data is OpenSnow's.</p></div>
+
+__TABS__<div class="view" id="view-terrain"><div class="strip" id="strip" aria-label="All selected resorts at a glance"></div>
+<div class="top"><div><h3>Reading the maps</h3><div class="legend" style="margin-top:0"><span><i class="sw g"></i>Open, easier</span><span><i class="sw b"></i>Open, intermediate</span><span><i class="sw k"></i>Open, advanced or expert</span><span><i class="sw inf"></i>Likely connection, inferred</span><span><i class="sw c"></i>Closed or no status</span><span><i class="sw l"></i>Lift open or scheduled</span><span><i class="sw lc"></i>Lift closed</span></div><p class="note" style="margin-top:14px">Each panel in the strip is one resort at its own scale. Select a panel to jump to its full map with trail and lift names.</p><p class="note" id="indy-note" style="margin-top:10px" hidden>No Indy Pass resort in Colorado has a mappable open-terrain list right now.</p></div>
+<div class="panel"><h3>Open resorts</h3><div class="tw"><table><thead><tr><th>Resort</th><th class="num">OpenSnow</th><th class="num">Trails open</th><th class="num">Listed</th></tr></thead><tbody>{''.join(p['rows'])}</tbody></table></div></div></div>
+{''.join(p['cards'])}
+<section class="panel"><h3>Not mapped</h3><ul class="closed">{''.join(p['closed'])}</ul><p class="note" style="margin-top:12px">A resort listed here as open has no terrain status link on OpenSnow, or its page could not be read, so there is no trail list to map.</p></section>
+</div>__WEATHER__<footer><p>Trail and lift geometry comes from OpenStreetMap contributors through OpenSkiMap; difficulty colors follow OpenStreetMap's ratings, which can differ from the resort's. Pass groupings (Epic, Ikon, Indy) are from general knowledge of pass membership, not from the resort pages, so confirm access and blackout dates with your pass. Trails are matched to the map by name. Dotted orange links are inferred, not reported: where an open trail starts or ends away from a lift or other open terrain, the map follows mapped trails downhill or uphill to the nearest one. Where a resort reports upper and lower sections separately and the map has one line for the whole run, the whole line is drawn open if any section is open.</p><p>Lifts marked open or scheduled are the ones each resort listed to run when the page was read; some resorts list no lift status overnight. Trail status changes daily, so check the resort link on each map before you go.</p></footer>
+</main>__JS__</body></html>'''
+TABS=TABS+'<div class="picker" role="group" aria-label="Filter by pass"><span>Pass</span><button type="button" id="pass-epic" data-p="epic" aria-pressed="true">Epic</button><button type="button" id="pass-ikon" data-p="ikon" aria-pressed="true">Ikon</button><button type="button" id="pass-indy" data-p="indy" aria-pressed="false">Indy</button><button type="button" id="pass-other" data-p="other" aria-pressed="false">Independent</button></div>'
+html=html.replace('__JS__',open('scripts/strip.html').read()).replace('__TABS__',TABS).replace('__WEATHER__',WEATHER.replace('__FC__',FC).replace('__WX__',open('data/weather_rows.html').read())); open('dist/index.html','w').write(html); print(len(html))
