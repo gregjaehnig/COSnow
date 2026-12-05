@@ -31,7 +31,20 @@ with ThreadPoolExecutor(4) as ex:
     for k,rc,err in ex.map(cap,CAP.items()):
         if rc: print('WARN capture',k,err)
 # OpenSnow: terrain status links, resort report, snow forecast and history
-def slim(x): return [dict(l=e['display_at_local_label'],s=e.get('precip_snow'),lo=e.get('precip_snow_min'),hi=e.get('precip_snow_max'),d=e.get('snow_depth')) for e in (x or [])]
+def lvl(e): return max([a.get('level_id',0) for a in (e.get('alerts') or []) if a.get('alert_id')==1] or [0])
+def slim(x): return [dict(l=e['display_at_local_label'],s=e.get('precip_snow'),lo=e.get('precip_snow_min'),hi=e.get('precip_snow_max'),d=e.get('snow_depth'),lv=lvl(e)) for e in (x or [])]
+def days(fd,semi):
+    """Per-day forecast: OpenSnow's snow flag plus high, low, precipitation chance, sky and wind from the half-day forecast."""
+    out=slim(fd)
+    for o in out:
+        parts=[e for e in (semi or []) if e.get('display_at_local_label')==o['l']]
+        day=[e for e in parts if e.get('day_period')=='day'] or parts
+        if not parts: continue
+        o['tmax']=max((e['temp_max'] for e in parts if e.get('temp_max') is not None),default=None)
+        o['tmin']=min((e['temp_min'] for e in parts if e.get('temp_min') is not None),default=None)
+        o['pop']=max((e['pop'] for e in parts if e.get('pop') is not None),default=None)
+        o['cond']=day[0].get('conditions_label'); o['wind']=max((e['wind_speed'] for e in parts if e.get('wind_speed') is not None),default=None)
+    return out
 locs={};W={}
 for s in SLUGS:
     try:
@@ -43,7 +56,7 @@ for s in SLUGS:
         a=nuxt.load(D+f'os/sum_{s}.html')
         i=next(i for i,v in enumerate(a) if isinstance(v,dict) and 'forecast_snow_daily' in v)
         d=nuxt.res(a,i); c=d.get('forecast_current') or {}
-        W[s]=dict(name=d['name'],elev=d.get('elevation'),updated=d.get('forecast_updated_at'),fd=slim(d['forecast_snow_daily']),fs=slim(d['forecast_snow_summary']),hd=slim(d['history_snow_daily']),hs=slim(d['history_snow_summary']),
+        W[s]=dict(name=d['name'],elev=d.get('elevation'),updated=d.get('forecast_updated_at'),fd=days(d['forecast_snow_daily'],d.get('forecast_semi_daily')),fs=slim(d['forecast_snow_summary']),hd=slim(d['history_snow_daily']),hs=slim(d['history_snow_summary']),
             now=dict(t=c.get('temp'),cond=c.get('conditions_label'),wind=c.get('wind_speed'),gust=c.get('wind_gust_speed'),dir=c.get('wind_dir_label'),at=c.get('display_at_local_label')),rr=d.get('resort_report'),
             season=hs[0].get('precip_snow') if hs else None,bva=sd.get('base_vs_average'))
     except Exception as e: print('WARN opensnow',s,e)

@@ -1,55 +1,59 @@
-import json,html
+import json,html,datetime,zoneinfo
 esc=html.escape
 W=json.load(open('data/weather.json'))
 PASS={'epic':['vail','beavercreek','breckenridge','keystone','crestedbutte'],'ikon':['arapahoebasin','aspenmountain','aspenhighlands','buttermilk','snowmass','copper','eldora','steamboat','winterpark'],'indy':['sunlight']}
 P={k:p for p,ks in PASS.items() for k in ks}
 PL={'epic':'Epic','ikon':'Ikon','indy':'Indy','other':'Independent'}
-M5=max((e['hi'] or 0) for w in W.values() for e in w['fs']+w['hs']); M5=max(M5,1)
-MD=max((e['s'] or 0) for w in W.values() for e in w['hd']); MD=max(MD,1)
-def bar(x,y,w,h,cls,tip):
-    r=min(3,h/2) if h>0 else 0
-    d=f'M{x},{y+h} v{-(h-r):.1f} q0,{-r} {r},{-r} h{w-2*r} q{r},0 {r},{r} v{h-r:.1f}z' if h>0.5 else f'M{x},{y+h-1} h{w} v1 h{-w}z'
-    return f'<path class="{cls}" d="{d}"/>'
+MD=max([(e['s'] or 0) for w in W.values() for e in w['hd']]+[1])
 def n(v): return '–' if v is None else (f'{v:g}' if isinstance(v,(int,float)) else str(v))
+def deg(v): return '–' if v is None else f'{round(v)}°'
+def bar(x,y,w,h,cls):
+    r=min(3,h/2)
+    return f'<path class="{cls}" d="M{x},{y+h} v{-(h-r):.1f} q0,{-r} {r},{-r} h{w-2*r} q{r},0 {r},{r} v{h-r:.1f}z"/>'
+CW=26;BW=20;X0=6;CEN=124;TOP=40;BASE=96;H=BASE-TOP
+XH=X0; XC=XH+15*CW+6; XF=XC+CEN+6; WIDTH=XF+15*CW+6
+def daylab(x,l,bold=False):
+    a,b=(l.split(' ')+[''])[:2]; wk=a[:1] in ('S',)
+    return f'<text class="dl{" wk" if wk else ""}" x="{x}" y="110">{esc(a[:1])}</text><text class="dn{" wk" if wk else ""}" x="{x}" y="122">{esc(b)}</text>'
+def bracket(x0,x1,title,val):
+    m=(x0+x1)/2
+    return f'<text class="bt" x="{m}" y="11">{esc(title)}</text><path class="br" d="M{x0+3},20 v8 M{x1-3},20 v8 M{x0+3},24 H{m-34} M{m+34},24 H{x1-3}"/><text class="bv" x="{m}" y="28">{esc(val)}</text>'
 rows=[]
-for k,w in sorted(W.items(),key=lambda kv:-(kv[1]['fs'][0]['s'] or 0)):
-    ps=P.get(k,'other'); rr=w.get('rr') or {}
-    # 5-day chart
-    X0=8;BW=40;G=3;GAP=26;TOP=18;BASE=70;H=BASE-TOP
-    s=[f'<svg viewBox="0 0 330 98" class="wx5" role="img" aria-label="{esc(w["name"])}: snowfall in 5-day blocks, past 15 days observed and next 15 days forecast">']
-    s.append(f'<path class="ax" d="M{X0-4},{BASE} H326"/>')
-    hl=['11–15','6–10','1–5']; fl=['1–5','6–10','11–15']
-    for i,e in enumerate(w['hs']):
-        x=X0+i*(BW+G); v=e['s'] or 0; h=H*v/M5
-        s.append(bar(x,BASE-h,BW,h,'ob',''))
-        s.append(f'<text class="v" x="{x+BW/2}" y="{BASE-h-4:.1f}">{n(e["s"])}″</text><text class="t" x="{x+BW/2}" y="82">{hl[i]}</text>')
-        s.append(f'<rect class="hit" x="{x}" y="{TOP-10}" width="{BW}" height="{H+10}" data-tip="{esc(w["name"])} · {hl[i]} days ago: {n(e["s"])}″ observed"/>')
-    xt=X0+3*(BW+G)+GAP/2-G/2-1
-    s.append(f'<path class="now" d="M{xt},{TOP-12} V{BASE+14}"/>')
-    for i,e in enumerate(w['fs']):
-        x=X0+3*(BW+G)+GAP+i*(BW+G)-G; v=e['s'] or 0; h=H*v/M5
-        s.append(bar(x,BASE-h,BW,h,'fc',''))
-        lo,hi=e['lo'] or 0,e['hi'] or 0; cx=x+BW/2
-        s.append(f'<path class="rng" d="M{cx},{BASE-H*lo/M5:.1f} V{BASE-H*hi/M5:.1f} M{cx-5},{BASE-H*hi/M5:.1f} h10 M{cx-5},{BASE-H*lo/M5:.1f} h10"/>')
-        s.append(f'<text class="v" x="{cx}" y="{BASE-H*hi/M5-4:.1f}">{n(e["s"])}″</text><text class="t" x="{cx}" y="82">{fl[i]}</text>')
-        s.append(f'<rect class="hit" x="{x}" y="{TOP-10}" width="{BW}" height="{H+10}" data-tip="{esc(w["name"])} · next {fl[i]} days: {n(e["s"])}″ expected, range {n(e["lo"])}–{n(e["hi"])}″"/>')
-    s.append(f'<text class="g" x="{X0+1.5*BW+G}" y="95">days ago</text><text class="g" x="{X0+3*(BW+G)+GAP-G+1.5*BW+G}" y="95">days ahead</text></svg>')
-    # daily strip
-    d=[f'<svg viewBox="0 0 200 98" class="wxd" role="img" aria-label="{esc(w["name"])}: daily snowfall, past 15 days">','<path class="ax" d="M4,70 H196"/>']
-    mx=max((e['s'] or 0) for e in w['hd']) if w['hd'] else 0; lab=False
-    for i,e in enumerate(w['hd']):
-        x=8+i*12.4; v=e['s'] or 0; h=H*v/MD
-        d.append(bar(x,70-h,9.4,h,'ob',''))
-        if v and v==mx and not lab: d.append(f'<text class="v" x="{x+4.7:.1f}" y="{70-h-4:.1f}">{n(v)}″</text>'); lab=True
-        d.append(f'<rect class="hit" x="{x-1.5:.1f}" y="8" width="12.4" height="62" data-tip="{esc(w["name"])} · {esc(e["l"])}: {n(e["s"])}″ new, {n(round(e["d"]) if e["d"] is not None else None)}″ base"/>')
-    if w['hd']: d.append(f'<text class="t s" x="8" y="82">{esc(w["hd"][0]["l"])}</text><text class="t e" x="192" y="82">{esc(w["hd"][-1]["l"])}</text>')
-    d.append('</svg>')
-    depth=w['hd'][-1]['d'] if w['hd'] else None; now=w['now']; bva=w.get('bva')
+for k,w in sorted(W.items(),key=lambda kv:-((kv[1]['fs'][0]['s'] if kv[1]['fs'] else 0) or 0)):
+    ps=P.get(k,'other'); rr=w.get('rr') or {}; now=w['now']; hd=w['hd'][-15:]; fd=w['fd'][:15]
+    s=[f'<svg viewBox="0 0 {WIDTH} 162" width="{WIDTH}" class="tl" role="img" aria-label="{esc(w["name"])}: daily snowfall for the past 15 days and the daily outlook for the next 15">']
+    s.append(f'<path class="ax" d="M{XH},{BASE} H{XC-6} M{XF},{BASE} H{WIDTH-6}"/>')
+    ht=['Prev 11–15 days','Prev 6–10 days','Prev 1–5 days']; ft=['Next 1–5 days','Next 6–10 days','Next 11–15 days']
+    for i,e in enumerate(w['hs'][:3]): s.append(bracket(XH+i*5*CW,XH+(i+1)*5*CW,ht[i],f'{n(e["s"])}″'))
+    for i,e in enumerate(w['fs'][:3]): s.append(bracket(XF+i*5*CW,XF+(i+1)*5*CW,ft[i],f'{n(e["s"])}″ ({n(e["lo"])}–{n(e["hi"])})'))
+    for i,e in enumerate(hd):
+        cx=XH+i*CW+CW/2; v=e['s'] or 0; h=H*min(v,MD)/MD
+        if v>0: s.append(bar(cx-BW/2,BASE-h,BW,max(h,3),'big' if e.get('lv')==102 else 'sn')); s.append(f'<text class="v" x="{cx}" y="{BASE-max(h,3)-3:.1f}">{n(v)}″</text>')
+        else: s.append(f'<path class="zero" d="M{cx-BW/2},{BASE-1.5} h{BW}"/>')
+        s.append(daylab(cx,e['l']))
+        s.append(f'<rect class="hit" x="{cx-CW/2}" y="{TOP-8}" width="{CW}" height="92" data-tip="{esc(w["name"])} · {esc(e["l"])}: {n(e["s"])}″ new snow reported, {n(round(e["d"]) if e.get("d") is not None else None)}″ base"/>')
+    last=hd[-1] if hd else {}
+    s.append(f'<rect class="cbox" x="{XC}" y="2" width="{CEN}" height="158" rx="6"/><text class="ct" x="{XC+CEN/2}" y="20">Last 24 hours</text><rect class="cin" x="{XC+12}" y="30" width="{CEN-24}" height="58" rx="5"/><text class="cv" x="{XC+CEN/2}" y="71">{n(last.get("s"))}″</text>')
+    s.append(f'<text class="cs" x="{XC+CEN/2}" y="106">Base {n(round(last["d"]) if last.get("d") is not None else None)}″</text>')
+    for yy,t in ((134,'High'),(145,'Low'),(156,'Precip chance')): s.append(f'<text class="rl" x="{XC+CEN-8}" y="{yy}">{t} ›</text>')
+    for i,e in enumerate(fd):
+        cx=XF+i*CW+CW/2; lv=e.get('lv') or 0
+        if lv>=102: s.append(bar(cx-BW/2,BASE-40,BW,40,'big fc'))
+        elif lv>=101: s.append(bar(cx-BW/2,BASE-17,BW,17,'sn fc'))
+        else: s.append(f'<path class="zero" d="M{cx-BW/2},{BASE-1.5} h{BW}"/>')
+        s.append(daylab(cx,e['l']))
+        pop=e.get('pop')
+        s.append(f'<text class="tx" x="{cx}" y="134">{deg(e.get("tmax"))}</text><text class="tn" x="{cx}" y="145">{deg(e.get("tmin"))}</text><text class="tn" x="{cx}" y="156">{("%d%%"%round(pop*100)) if pop is not None else "–"}</text>')
+        flag={0:'no snow flagged',101:'snow',102:'bigger snow day'}.get(lv,'snow')
+        tip=f'{w["name"]} · {e["l"]}: {flag}; {e.get("cond") or "–"}, high {deg(e.get("tmax"))}, low {deg(e.get("tmin"))}, precip chance {("%d%%"%round(pop*100)) if pop is not None else "–"}, wind to {n(round(e["wind"]) if e.get("wind") is not None else None)} mph'
+        s.append(f'<rect class="hit" x="{cx-CW/2}" y="{TOP-8}" width="{CW}" height="126" data-tip="{esc(tip)}"/>')
+    s.append('</svg>')
+    bva=w.get('bva'); depth=last.get('d')
     stat=lambda a,b:f'<div><dt>{a}</dt><dd>{b}</dd></div>'
     stats=stat('Base',f'{round(depth)}″' if depth is not None else '–')+stat('Vs. average',f'{round(bva*100)}%' if bva is not None else '–')+stat('Season',f'{n(w.get("season"))}″')+stat('Now',f'{round(now["t"])}°F' if now.get('t') is not None else '–')
-    rows.append(f'<article class="wx" data-pass="{ps}"><div class="wxh"><h2>{esc(w["name"])}</h2><p class="meta"><span class="tag">{PL[ps]}</span><span>{esc(rr.get("status_display_detail") or "No report")}</span></p><p class="cond">{esc(now.get("cond") or "")}, wind {esc(now.get("dir") or "")} {round(now.get("wind") or 0)} mph, gusts {round(now.get("gust") or 0)}</p></div><div class="wxc"><h4>5-day totals</h4>{"".join(s)}</div><div class="wxc"><h4>Daily, past 15 days</h4>{"".join(d)}</div><dl class="wxs">{stats}</dl></article>')
+    rows.append(f'<article class="wx" data-pass="{ps}"><div class="wxtop"><div class="wxh"><h2>{esc(w["name"])}</h2><p class="meta"><span class="tag">{PL[ps]}</span><span>{esc(rr.get("status_display_detail") or "No report")}</span><span>{esc(now.get("cond") or "")}, wind {esc(now.get("dir") or "")} {round(now.get("wind") or 0)} mph, gusts {round(now.get("gust") or 0)}</span></p></div><dl class="wxs">{stats}</dl></div><div class="tlwrap">{"".join(s)}</div></article>')
 open('data/weather_rows.html','w').write(''.join(rows))
-import datetime,zoneinfo
 u=max(w['updated'] for w in W.values() if w.get('updated'))
 t=datetime.datetime.fromisoformat(u.replace('Z','+00:00')).astimezone(zoneinfo.ZoneInfo('America/Denver'))
-open('data/forecast_label.txt','w').write(t.strftime('%A, %B %-d, %-I:%M %p %Z').replace('AM','am').replace('PM','pm')); print(len(rows),M5,MD,sum(map(len,rows)))
+open('data/forecast_label.txt','w').write(t.strftime('%A, %B %-d, %-I:%M %p %Z').replace('AM','am').replace('PM','pm'))
+print(len(rows),'weather rows')

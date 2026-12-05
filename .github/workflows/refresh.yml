@@ -5,6 +5,8 @@ on:
     - cron: "17 12 * * *"   # 5:17 am MST daily, after resorts post morning reports
 permissions:
   contents: write
+  pages: write
+  id-token: write
 jobs:
   refresh:
     runs-on: ubuntu-latest
@@ -30,10 +32,18 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dist/index.html
+          git add dist
           git diff --cached --quiet || git commit -m "Refresh page $(TZ=America/Denver date '+%Y-%m-%d %H:%M %Z')"
           git push
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-pages-artifact@v3
         with:
-          name: page
-          path: dist/index.html
+          path: dist
+  deploy:
+    needs: refresh
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

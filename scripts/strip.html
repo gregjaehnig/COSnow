@@ -16,4 +16,6 @@ window.addEventListener('hashchange',route);route();
 var tip=document.createElement('div');tip.id='tip';tip.hidden=true;document.body.appendChild(tip);
 document.addEventListener('pointermove',function(e){var t=e.target.closest&&e.target.closest('[data-tip]');if(!t){tip.hidden=true;return}tip.textContent=t.getAttribute('data-tip');tip.hidden=false;var x=Math.min(e.clientX+12,window.innerWidth-270),y=e.clientY+14;tip.style.left=Math.max(4,x)+'px';tip.style.top=y+'px'});
 document.addEventListener('pointerleave',function(){tip.hidden=true})})();
+
+if('serviceWorker' in navigator && /github\.io$/.test(location.hostname)){navigator.serviceWorker.register('sw.js').catch(function(){})}
 </script>

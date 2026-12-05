@@ -1,6 +1,6 @@
 import json
 TABS='<div class="tabs" role="tablist"><button type="button" role="tab" id="tab-terrain" data-v="terrain" aria-selected="true">Open terrain</button><button type="button" role="tab" id="tab-weather" data-v="weather" aria-selected="false">Snow forecast and history</button></div>\n'
-WEATHER='<div class="view" id="view-weather" hidden><div><h3>Snow forecast and history from OpenSnow</h3><p class="lede">Resorts are sorted by expected snow over the next five days. All bars are inches of snow on one shared scale, so rows compare directly. OpenSnow gives day-by-day forecast amounts only to subscribers, so the forecast appears in 5-day blocks. Forecast updated __FC__.</p>\n<div class="legend"><span><i class="sq o"></i>Observed snowfall</span><span><i class="sq f"></i>Forecast, expected</span><span><i class="wk"></i>Forecast low to high range</span></div></div>\n<div class="wxlist">__WX__</div></div>\n'
+WEATHER='<div class="view" id="view-weather" hidden><div><h3>Snow forecast and history from OpenSnow</h3><p class="lede">Each row runs left to right through the past 15 days, the last 24 hours, and the next 15 days; resorts with the most snow expected in the next five days come first. Past bars are reported inches on one shared scale. OpenSnow gives day-by-day forecast inches only to subscribers, so future days show its snow flag at two fixed heights, with expected inches and the low to high range for each 5-day block above. Forecast updated __FC__.</p>\n<div class="legend"><span><i class="sq o"></i>Reported snow</span><span><i class="sq f"></i>Reported, bigger day</span><span><i class="sq of"></i>Forecast: snow flagged</span><span><i class="sq ff"></i>Forecast: bigger snow day flagged</span></div></div>\n<div class="wxlist">__WX__</div></div>\n'
 p=json.load(open('data/parts.json'))
 FETCHED=json.load(open('data/fetched.json'))['label']
 FC=open('data/forecast_label.txt').read()
@@ -63,22 +63,27 @@ text{font-family:var(--body);fill:var(--ink);paint-order:stroke;stroke:var(--hal
 .strip b,.strip i{position:static;border:0;padding:0;background:none;color:var(--caption-ink)}.strip i{white-space:nowrap}
 .strip svg{height:190px;flex:none}
 .wxlist{display:flex;flex-direction:column;gap:10px}
-.wx{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px 18px;display:grid;grid-template-columns:minmax(170px,1.1fr) minmax(0,330px) minmax(0,200px) minmax(150px,.8fr);gap:8px 22px;align-items:center}
+.wx{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px 18px;display:flex;flex-direction:column;gap:10px}
+.wxtop{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:10px 28px}
 .wx h2{font-size:24px}.wx .meta{margin-top:6px}.tag{border:1.5px solid var(--ink);color:var(--ink);border-radius:999px;padding:0 8px;font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.05em}
-.cond{font-size:13px;color:var(--muted);margin-top:6px}
-.wxc h4{margin:0 0 2px;font:500 12px var(--body);color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
-.wxc svg{max-width:100%}.wx5{width:330px}.wxd{width:200px}
-.ob{fill:var(--obs);stroke:none}.fc{fill:var(--fc);stroke:none;fill-opacity:.55}.rng{stroke:var(--ink);stroke-width:1.5}.ax{stroke:var(--line);stroke-width:1}.now{stroke:var(--muted);stroke-width:1;stroke-dasharray:3 3}
-.hit{fill:transparent;stroke:none;cursor:default}.hit:hover{fill:var(--ink);fill-opacity:.07}
-.wx text{stroke:none;text-anchor:middle;font-weight:500}.wx .v{font-size:11px;fill:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}.wx .t{font-size:9.5px;fill:var(--muted)}.wx .t.s{text-anchor:start}.wx .t.e{text-anchor:end}.wx .g{font-size:9.5px;fill:var(--muted);text-transform:uppercase;letter-spacing:.05em}
-.wxs{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 14px}.wxs dt{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.wxs dd{margin:0;font:600 22px/1.1 var(--display);font-variant-numeric:tabular-nums}
-.sq{display:inline-block;width:12px;height:12px;border-radius:2px}.sq.o{background:var(--obs)}.sq.f{background:var(--fc);opacity:.6}.wk{display:inline-block;width:2px;height:14px;background:var(--ink);margin:0 5px}
+.wxs{margin:0;display:flex;gap:22px}.wxs dt{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;white-space:nowrap}.wxs dd{margin:0;font:600 22px/1.1 var(--display);font-variant-numeric:tabular-nums}
+.tlwrap{overflow-x:auto}.tl{display:block;width:auto;max-width:none;height:auto}
+.sn{fill:var(--obs);stroke:none}.big{fill:var(--fc);stroke:none}.fc{fill-opacity:.5}.sn.fc{stroke:var(--obs);stroke-width:1.2}.big.fc{stroke:var(--fc);stroke-width:1.2}
+.zero{stroke:var(--closed);stroke-width:3}.ax{stroke:var(--line);stroke-width:1}.br{stroke:var(--muted);stroke-width:1}
+.cbox{fill:var(--bg);stroke:var(--line)}.cin{fill:var(--panel);stroke:var(--line)}
+.hit{fill:transparent;stroke:none}.hit:hover{fill:var(--ink);fill-opacity:.07}
+.wx text{stroke:none;text-anchor:middle;font-weight:500;font-variant-numeric:tabular-nums}
+.wx .v{font-size:10px;fill:var(--ink);font-weight:600}.wx .dl{font-size:11px;fill:var(--muted)}.wx .dn{font-size:10px;fill:var(--muted)}.wx .wk{fill:var(--ink);font-weight:700}
+.wx .bt{font-size:10px;fill:var(--muted);text-transform:uppercase;letter-spacing:.04em}.wx .bv{font-size:13px;fill:var(--ink);font-weight:700}
+.wx .ct{font-size:12px;fill:var(--ink);font-weight:700}.wx .cv{font-size:30px;fill:var(--ink);font-weight:700;font-family:var(--display)}.wx .cs{font-size:11px;fill:var(--muted)}
+.wx .rl{font-size:9.5px;fill:var(--muted);text-anchor:end}.wx .tx{font-size:10px;fill:var(--ink);font-weight:600}.wx .tn{font-size:10px;fill:var(--muted)}
+.sq{display:inline-block;width:12px;height:12px;border-radius:2px}.sq.o{background:var(--obs)}.sq.f{background:var(--fc)}.sq.of{background:var(--obs);opacity:.5;outline:1.2px solid var(--obs)}.sq.ff{background:var(--fc);opacity:.5;outline:1.2px solid var(--fc)}.wk{display:inline-block;width:2px;height:14px;background:var(--ink);margin:0 5px}
 #tip{position:fixed;z-index:9;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:5px 9px;border-radius:4px;max-width:260px}
-@media(max-width:900px){.wx{grid-template-columns:1fr 1fr}}@media(max-width:600px){.wx{grid-template-columns:1fr}.strip svg{height:130px}.tabs button{font-size:16px;padding:8px 12px 6px}}
+@media(max-width:600px){.strip svg{height:130px}.tabs button{font-size:16px;padding:8px 12px 6px}}
 [hidden]{display:none!important}
 footer{font-size:14px;color:var(--muted);max-width:80ch;display:flex;flex-direction:column;gap:8px}
 '''
-html=f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Colorado Open Terrain Maps</title>
+html=f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Colorado Open Terrain Maps</title><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="CO Snow"><meta name="theme-color" content="#16202b">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;1,500&family=Barlow+Condensed:wght@600;700&display=swap"><style>{css}</style></head><body><main>
 <div><h1>Colorado open terrain and snow</h1><p class="lede">Open terrain maps and snow outlook for Colorado resorts, by pass. Terrain status was read from each resort's own page on {FETCHED}, by following the terrain status links on OpenSnow; snow data is OpenSnow's.</p></div>
 
