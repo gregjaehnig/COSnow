@@ -44,6 +44,8 @@ def days(fd,semi):
         o['tmin']=min((e['temp_min'] for e in parts if e.get('temp_min') is not None),default=None)
         o['pop']=max((e['pop'] for e in parts if e.get('pop') is not None),default=None)
         o['cond']=day[0].get('conditions_label'); o['wind']=max((e['wind_speed'] for e in parts if e.get('wind_speed') is not None),default=None)
+        o['gust']=max((e['wind_gust_speed'] for e in day if e.get('wind_gust_speed') is not None),default=None)
+        cc=[e['cloud_cover'] for e in day if e.get('cloud_cover') is not None]; o['cloud']=sum(cc)/len(cc) if cc else None
     return out
 locs={};W={}
 for s in SLUGS:

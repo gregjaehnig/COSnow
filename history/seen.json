@@ -1,0 +1,467 @@
+{
+"arapahoebasin": {
+"lifts": [
+"Black Mountain Express Lift",
+"Lenawee Express Lift",
+"Molly Hogan Lift",
+"Pika Place Carpet "
+],
+"trails": [
+"High Noon",
+"Lenawee Face",
+"Molly Hogan",
+"Pika Place"
+]
+},
+"aspenhighlands": {
+"lifts": [],
+"trails": []
+},
+"aspenmountain": {
+"lifts": [
+"Silver Queen Gondola",
+"Ajax Express",
+"Nell Bell"
+],
+"trails": [
+"Bellissimo (Upper)",
+"Blondie's",
+"Buckhorn (Lower)",
+"Buckhorn (Upper)",
+"Buckhorn Cutoff",
+"Deer Park",
+"Dipsy Doodle (Lower)",
+"Dipsy Doodle (Upper)",
+"Easy Chair",
+"Midnight",
+"North American",
+"Pumphouse Hill",
+"Pussyfoot Flats",
+"Pussyfoot Steeps",
+"Silver Bell",
+"Silver Dip",
+"Kleenex Corner",
+"Little Nell",
+"Copper (Upper)",
+"Spar Gulch"
+]
+},
+"beavercreek": {
+"lifts": [
+"Haymeadow Express",
+"Centennial Express: Chair 6",
+"Bibber Bahn",
+"Snowflake",
+"Cinch Express",
+"Red Buffalo Express"
+],
+"trails": [
+"Haymeadow",
+"Gold Dust",
+"Latigo Flats",
+"Cinch - Lower",
+"Powell"
+]
+},
+"breckenridge": {
+"lifts": [
+"BreckConnect Gondola",
+"Colorado SuperChair",
+"Five SuperChair",
+"Peak 8 SuperConnect",
+"Rip's Ride",
+"Snowflake",
+"Trygve's Platter",
+"Admin Carpet 1",
+"Admin Carpet 2",
+"Peak 8 Kids Carpet 1",
+"Peak 8 Kids Carpet 2",
+"Tweener Carpet",
+"Beaver Run SuperChair",
+"Mercury SuperChair",
+"Quicksilver SuperChair",
+"Camelback Platter",
+"BR Adult Carpet",
+"BR Kids Carpet",
+"Camelback Carpet",
+"Village Carpet A",
+"Village Carpet B"
+],
+"trails": [
+"Middle 4 O'Clock",
+"Trygve's",
+"4 O'Clock",
+"Crosscut",
+"Springmeier",
+"King's Way",
+"Lower American",
+"Red Rover",
+"Silverthorne",
+"Columbia",
+"Sundown"
+]
+},
+"buttermilk": {
+"lifts": [],
+"trails": []
+},
+"copper": {
+"lifts": [
+"American Flyer",
+"Easy Rider",
+"Excelerator",
+"Pitchfork",
+"Super Bee",
+"Gem",
+"Woodward Express"
+],
+"trails": [
+"Bouncer (L)",
+"Carefree (U)",
+"EZ Rider/Learning Area",
+"Fair Play",
+"Green Acres",
+"High Point",
+"Loverly",
+"Main Vein",
+"Ptarmigan",
+"Rhapsody",
+"Skid Road",
+"Vein Glory (L)",
+"Vein Glory (U)"
+]
+},
+"crestedbutte": {
+"lifts": [
+"Teocalli Lift",
+"Red Lady Express",
+"Aspen Carpet",
+"Peachtree Lift"
+],
+"trails": [
+"Bubba's Shortcut",
+"Lower Ruby Chief",
+"Upper Conundrum",
+"Bubba's Way Jib Park",
+"Houston",
+"Lower Keystone",
+"Lower Twister",
+"Peanut",
+"Warming House Hill",
+"Augusta",
+"Beginner Area - Aspen Conveyor",
+"High Tide"
+]
+},
+"eldora": {
+"lifts": [
+"Alpenglow",
+"EZ",
+"Little Hawk",
+"Race",
+"Sunkid",
+"Caribou",
+"Tenderfoot"
+],
+"trails": [
+"Bunnyfair",
+"Foxtail",
+"Hornblower",
+"International",
+"Klondike",
+"Little Hawk",
+"Sunkid",
+"Windmill",
+"Chute",
+"Uncle Bob's"
+]
+},
+"keystone": {
+"lifts": [
+"River Run Gondola",
+"Montezuma Express",
+"Peru Express",
+"Ruby Express",
+"Summit Express",
+"Discovery",
+"Ranger",
+"Double Barrel 1",
+"Double Barrel 2",
+"Kokomo",
+"Mid-Station Ski School",
+"Sun Kid",
+"Triangle",
+"Tubing Hill",
+"Outpost Gondola",
+"Santiago Express"
+],
+"trails": [
+"Acapulco Road",
+"Endeavor",
+"Ina's Way",
+"Jaybird",
+"Schoolmarm",
+"Scout",
+"Silverspoon",
+"Dercum's Dash",
+"Mozart",
+"Orfint Boy",
+"Paymaster",
+"River Run",
+"Silvermaster",
+"Spring Dipper",
+"The Edge",
+"Discovery",
+"Lower Prospector",
+"Prospector"
+]
+},
+"loveland": {
+"lifts": [
+"Rainbow Magic Carpet",
+"Chet's Dream",
+"Lift 2",
+"Lift 7"
+],
+"trails": [
+"Take Off",
+"Catwalk",
+"Mambo",
+"Home Run",
+"Spillway",
+"Tango Road",
+"Take Off",
+"Lower Richards Run"
+]
+},
+"monarch": {
+"lifts": [
+"Caterpillar",
+"Garfield",
+"Panorama",
+"Tumbelina",
+"Pioneer",
+"Breezeway"
+],
+"trails": [
+"Drifter",
+"Glade",
+"KC Cutoff",
+"Little Jo",
+"Lower Tango",
+"Rookie",
+"Roundabout",
+"Serendipity",
+"Sidewinder",
+"Sleepy Hollow",
+"Tenderfoot",
+"Beeline",
+"Berry\u2019s",
+"Freeway",
+"North Forty",
+"Powderline",
+"Romp",
+"Tele Alley",
+"Toddler",
+"Ajax",
+"Christmas Tree",
+"Cleanzer",
+"Examiner",
+"Gunbarrel",
+"Kanonen",
+"Lobo",
+"Pinball",
+"Short Circuit",
+"Upper Tango",
+"Zoro",
+"Ricochet",
+"Tilt",
+"Butterfly (Lessons Only)",
+"Snowflake",
+"Skywalker",
+"Great Divide",
+"Quickdraw",
+"Short N Sweet",
+"Snowburn",
+"Ticaboo",
+"Turbo",
+"Dire Straits",
+"High Anxiety",
+"JR\u2019s",
+"Mirage",
+"Picante",
+"Sheer-Rocko",
+"Zipper",
+"Little Mo",
+"Ramble On",
+"Geno\u2019s Meadow"
+]
+},
+"purgatory": {
+"lifts": [],
+"trails": [
+"Cherub",
+"Upper Hades",
+"Paradise",
+"Styx",
+"Lower Hades",
+"666 (formerly No Mercy)",
+"Upper Catharsis",
+"Upper Pandemonium",
+"Animas City",
+"The Bank",
+"Mercy",
+"Sa\u2019s Psyche",
+"Walk-a-lot",
+"El Diablo",
+"Limbo",
+"Westfork",
+"What",
+"Limbo Alley",
+"Lower Demon",
+"Upper Demon",
+"Pitchfork",
+"Lower BD&M",
+"Hermosa Parkway",
+"Nirvana",
+"Silvertip",
+"Airmail",
+"Upper Bank",
+"Boogie",
+"Harris Hill Run",
+"Peace",
+"Harris Park (glades)",
+"Salvation",
+"Where",
+"Zinfandel",
+"Cool It",
+"Snag",
+"Deadspike",
+"Path to Peace",
+"Upper Bull Run",
+"Crazy Joe\u2019s",
+"Lower Deadspike",
+"Grizzly Gulley",
+"Gunsight",
+"Wapiti",
+"Yote\u2019s Chute",
+"Elevator Shaft",
+"Legends",
+"Graduate",
+"Skiway",
+"Exodus",
+"Pandemonium"
+]
+},
+"snowmass": {
+"lifts": [
+"Sky Cab Gondola",
+"Village Express",
+"Elk Camp Gondola",
+"Meadows Carpet",
+"Meadows Chairlift"
+],
+"trails": [
+"Fanny Hill",
+"Hal's Hollow (Lower)",
+"Hal's Hollow (Upper)",
+"Lunchline (Lower)",
+"Scooper (Upper)",
+"Elk Camp Meadows (Beginner)",
+"Sam's Knob Uphill Route",
+"Max Park",
+"Lunchline (Upper)"
+]
+},
+"steamboat": {
+"lifts": [
+"Wild Blue Gondola Lower",
+"Wild Blue Gondola Upper",
+"Greenhorn Ranch Express",
+"South Peak",
+"Sundown Express",
+"Sunshine Express",
+"Bonanza",
+"Two Whoops 1",
+"Two Whoops 2",
+"Easy Rider"
+],
+"trails": [
+"Barrows' Bend",
+"High Noon",
+"Lower High Noon",
+"Right-O-Way",
+"Rough Rider",
+"Spike"
+]
+},
+"vail": {
+"lifts": [
+"Eagle Bahn Gondola #19",
+"Avanti Express #2",
+"Born Free Express #8",
+"Little Eagle #15",
+"Thunder Cat Carpet #35",
+"Mountaintop Express #4",
+"Wildwood Express #3",
+"Gondola One"
+],
+"trails": [
+"Chair 15",
+"Coyote Crossing",
+"Cub's Way - Lower",
+"Ski School Ledges",
+"Columbine - Lower",
+"Lodgepole Gulch",
+"Lodgepole Gulch Cutoff",
+"Eagle's Nest Ridge",
+"Gitalong Road - Middle",
+"Lionsway - Upper",
+"Meadows - Lower",
+"Meadows - Upper",
+"Swingsville",
+"Swingsville Ridge",
+"Hunky Dory",
+"Ramshorn - Lower",
+"Ramshorn - Upper",
+"Kangaroo Cornice",
+"Bear Tree - Lower",
+"Bear Tree - Middle",
+"Bear Tree - Upper",
+"Lindsey's - Upper",
+"Powerline",
+"South Look Ma"
+]
+},
+"winterpark": {
+"lifts": [
+"Arrow",
+"Cabriolet",
+"Discovery",
+"Endeavour",
+"Gemini Express",
+"Gondola",
+"Prospector Express"
+],
+"trails": [
+"Re-railer",
+"Allan Phipps",
+"Bill Wilsons Way",
+"Bobcat",
+"Larry Sale",
+"Lower Hughes",
+"Lower Parkway",
+"March Hare Upper",
+"Marmot Flats",
+"Parkway",
+"Porcupine",
+"Turnpike",
+"Turnpike - Parkway Bypass",
+"Village Way - Mountain Road",
+"Village Way - Parkway Bypass",
+"Village Way - Switchyard to Mountain Road",
+"Village Way - Tunnel to Parkway",
+"Vista Dome"
+]
+}
+}

@@ -1,9 +1,7 @@
 import json,html,datetime,zoneinfo
 esc=html.escape
 W=json.load(open('data/weather.json'))
-PASS={'epic':['vail','beavercreek','breckenridge','keystone','crestedbutte'],'ikon':['arapahoebasin','aspenmountain','aspenhighlands','buttermilk','snowmass','copper','eldora','steamboat','winterpark'],'indy':['sunlight']}
-P={k:p for p,ks in PASS.items() for k in ks}
-PL={'epic':'Epic','ikon':'Ikon','indy':'Indy','other':'Independent'}
+from passes import P,PL
 MD=max([(e['s'] or 0) for w in W.values() for e in w['hd']]+[1])
 def n(v): return '–' if v is None else (f'{v:g}' if isinstance(v,(int,float)) else str(v))
 def deg(v): return '–' if v is None else f'{round(v)}°'

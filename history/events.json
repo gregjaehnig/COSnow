@@ -1,0 +1,250 @@
+[
+{
+"t": "2026-12-05T09:10:16.186143-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "lift",
+"item": "Easy Rider",
+"diff": null
+},
+{
+"t": "2026-12-05T09:10:16.186143-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Discovery",
+"diff": "g"
+},
+{
+"t": "2026-12-05T09:10:16.186143-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Lower Prospector",
+"diff": "g"
+},
+{
+"t": "2026-12-05T09:10:16.186143-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Prospector",
+"diff": "b"
+},
+{
+"t": "2026-12-05T09:10:16.186143-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "lift",
+"item": "Cinch Express",
+"diff": null
+},
+{
+"t": "2026-12-05T09:10:16.186143-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "lift",
+"item": "Red Buffalo Express",
+"diff": null
+},
+{
+"t": "2026-12-05T09:10:16.186143-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Cinch - Lower",
+"diff": "g"
+},
+{
+"t": "2026-12-05T09:10:16.186143-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Powell",
+"diff": "g"
+},
+{
+"t": "2026-12-05T09:10:16.186143-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "lift",
+"item": "Gem",
+"diff": null
+},
+{
+"t": "2026-12-05T09:10:16.186143-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "lift",
+"item": "Woodward Express",
+"diff": null
+},
+{
+"t": "2026-12-05T09:10:16.186143-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Vein Glory (L)",
+"diff": "g"
+},
+{
+"t": "2026-12-05T09:10:16.186143-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Vein Glory (U)",
+"diff": "g"
+},
+{
+"t": "2026-12-05T09:10:16.186143-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "lift",
+"item": "Nell Bell",
+"diff": null
+},
+{
+"t": "2026-12-05T09:10:16.186143-07:00",
+"resort": "loveland",
+"rname": "Loveland",
+"kind": "trail",
+"item": "Lower Richards Run",
+"diff": "b"
+},
+{
+"t": "2026-12-05T09:10:16.186143-07:00",
+"resort": "monarch",
+"rname": "Monarch",
+"kind": "lift",
+"item": "Pioneer",
+"diff": null
+},
+{
+"t": "2026-12-05T09:10:16.186143-07:00",
+"resort": "purgatory",
+"rname": "Purgatory",
+"kind": "trail",
+"item": "Graduate",
+"diff": "g"
+},
+{
+"t": "2026-12-05T09:10:16.186143-07:00",
+"resort": "purgatory",
+"rname": "Purgatory",
+"kind": "trail",
+"item": "Skiway",
+"diff": "b"
+},
+{
+"t": "2026-12-05T11:58:58.725853-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Powerline",
+"diff": "b"
+},
+{
+"t": "2026-12-05T11:58:58.725853-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "South Look Ma",
+"diff": "k"
+},
+{
+"t": "2026-12-05T11:58:58.725853-07:00",
+"resort": "eldora",
+"rname": "Eldora",
+"kind": "lift",
+"item": "Caribou",
+"diff": null
+},
+{
+"t": "2026-12-05T11:58:58.725853-07:00",
+"resort": "eldora",
+"rname": "Eldora",
+"kind": "lift",
+"item": "Tenderfoot",
+"diff": null
+},
+{
+"t": "2026-12-05T11:58:58.725853-07:00",
+"resort": "eldora",
+"rname": "Eldora",
+"kind": "trail",
+"item": "Chute",
+"diff": "b"
+},
+{
+"t": "2026-12-05T11:58:58.725853-07:00",
+"resort": "eldora",
+"rname": "Eldora",
+"kind": "trail",
+"item": "Uncle Bob's",
+"diff": "g"
+},
+{
+"t": "2026-12-05T11:58:58.725853-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Max Park",
+"diff": "b"
+},
+{
+"t": "2026-12-05T11:58:58.725853-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Lunchline (Upper)",
+"diff": "g"
+},
+{
+"t": "2026-12-05T11:58:58.725853-07:00",
+"resort": "monarch",
+"rname": "Monarch",
+"kind": "lift",
+"item": "Breezeway",
+"diff": null
+},
+{
+"t": "2026-12-05T11:58:58.725853-07:00",
+"resort": "monarch",
+"rname": "Monarch",
+"kind": "trail",
+"item": "Little Mo",
+"diff": "b"
+},
+{
+"t": "2026-12-05T11:58:58.725853-07:00",
+"resort": "monarch",
+"rname": "Monarch",
+"kind": "trail",
+"item": "Ramble On",
+"diff": "b"
+},
+{
+"t": "2026-12-05T11:58:58.725853-07:00",
+"resort": "monarch",
+"rname": "Monarch",
+"kind": "trail",
+"item": "Geno\u2019s Meadow",
+"diff": "k"
+},
+{
+"t": "2026-12-05T11:58:58.725853-07:00",
+"resort": "purgatory",
+"rname": "Purgatory",
+"kind": "trail",
+"item": "Exodus",
+"diff": "b"
+},
+{
+"t": "2026-12-05T11:58:58.725853-07:00",
+"resort": "purgatory",
+"rname": "Purgatory",
+"kind": "trail",
+"item": "Pandemonium",
+"diff": "k"
+}
+]
