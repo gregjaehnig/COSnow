@@ -270,5 +270,45 @@
 "kind": "trail",
 "item": "Catharsis",
 "diff": "k"
+},
+{
+"t": "2026-12-05T13:30:53.579353-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Cappuccino",
+"diff": "b"
+},
+{
+"t": "2026-12-05T13:30:53.579353-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Christmas",
+"diff": "b"
+},
+{
+"t": "2026-12-05T13:30:53.579353-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Slifer Express",
+"diff": "b"
+},
+{
+"t": "2026-12-05T13:30:53.579353-07:00",
+"resort": "purgatory",
+"rname": "Purgatory",
+"kind": "trail",
+"item": "Lower Pandemonium",
+"diff": "g"
+},
+{
+"t": "2026-12-05T13:30:53.579353-07:00",
+"resort": "purgatory",
+"rname": "Purgatory",
+"kind": "trail",
+"item": "Bottom Catharsis",
+"diff": "b"
 }
 ]
