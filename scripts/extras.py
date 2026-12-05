@@ -4,11 +4,16 @@ from passes import of,PL
 esc=html.escape
 # --- webcams
 C=json.load(open('data/cams.json')); out=[]
-for k,r in sorted(C.items(),key=lambda kv:kv[1]['name']):
-    for c in r['cams']:
-        ps=of(k); off='' if c.get('status')=='current' else '<span class="chip mid">image may be stale</span>'
-        src=f' · <a href="{esc(c["by_url"])}">{esc(c.get("by") or "source")}</a>' if c.get('by_url') else ''
-        out.append(f'<figure class="cam" data-pass="{ps}"><a href="{esc(c["share"] or "")}"><img data-src="{esc(c["img"])}" alt="{esc(r["name"])} {esc(c["name"])}" loading="lazy" width="640" height="360"></a><figcaption><h2>{esc(r["name"])}</h2><p class="meta"><span class="tag">{PL[ps]}</span><span>{esc(c["name"])}</span>{off}</p><p class="note"><a href="{esc(c["share"] or "")}">Open on OpenSnow</a>{src}</p></figcaption></figure>')
+# OpenSnow refuses its mirrored cam images to other sites, so only the resorts' own YouTube streams are shown in the page;
+# the rest are links to the cam on OpenSnow and on the resort's site.
+rows=[(k,r,c) for k,r in C.items() for c in r['cams']]
+for k,r,c in sorted(rows,key=lambda x:(not x[2].get('yt'),x[1]['name'])):
+    ps=of(k); by=c.get('by_url') or ''
+    if by and not by.startswith('http'): by='https://'+by
+    src=f'<a class="btn" href="{esc(by)}">{esc(c.get("by") or "Resort")} cams</a>' if by else ''
+    if c.get('yt'): media=f'<button type="button" class="yt" data-yt="{esc(c["yt"])}" aria-label="Play the live {esc(r["name"])} snow stake stream"><img src="https://i.ytimg.com/vi/{esc(c["yt"])}/hqdefault_live.jpg" alt="" loading="lazy" width="480" height="360" onerror="this.remove()"><span>Play live stream</span></button>'
+    else: media=''
+    out.append(f'<figure class="cam{"" if c.get("yt") else " link"}" data-pass="{ps}">{media}<figcaption><h2>{esc(r["name"])}</h2><p class="meta"><span class="tag">{PL[ps]}</span><span>{esc(c["name"])}</span></p><p class="cambtns"><a class="btn" href="{esc(c["share"] or "")}">{"Open on OpenSnow" if c.get("yt") else "See the stake on OpenSnow"}</a>{src}</p></figcaption></figure>')
 cams=''.join(out)
 # --- traffic
 # Free-flow minutes from the resort lot to the point where eastbound backups usually start:

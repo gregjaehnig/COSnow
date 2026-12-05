@@ -68,7 +68,7 @@ cams={}
 for s in SLUGS:
     try:
         a=nuxt.load(D+f'os/cams_{s}.html'); i=next(i for i,v in enumerate(a) if isinstance(v,dict) and 'cams' in v); d=nuxt.res(a,i)
-        cams[s]=dict(name=d['name'],cams=[dict(id=c['id'],name=c['name'],img=c['image_url'].split('?')[0],status=c.get('image_status'),share=c.get('share_url'),by=c.get('provider_name'),by_url=c.get('provider_url')) for c in d['cams'] if 'stake' in (c.get('name') or '').lower()])
+        cams[s]=dict(name=d['name'],cams=[dict(id=c['id'],name=c['name'],img=c['image_url'].split('?')[0],status=c.get('image_status'),share=c.get('share_url'),by=c.get('provider_name'),by_url=c.get('provider_url'),yt=(c.get('stream') or {}).get('external_id') if c.get('tech')=='youtube_stream' else None) for c in d['cams'] if 'stake' in (c.get('name') or '').lower()])
     except Exception as e: print('WARN cams',s,e)
 json.dump(cams,open(D+'cams.json','w'))
 json.dump(locs,open(D+'os/locs.json','w'),indent=1); json.dump(W,open(D+'weather.json','w'))
