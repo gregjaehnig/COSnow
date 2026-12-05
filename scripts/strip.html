@@ -13,7 +13,7 @@ function cmap(){cards.forEach(function(c){var m=c.querySelector('.map');if(c.hid
 function center(){[].forEach.call(document.querySelectorAll('.tlwrap'),function(w){if(w.clientWidth)w.scrollLeft=(w.scrollWidth-w.clientWidth)/2})}
 btns.forEach(function(b){b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');draw()})});draw();
 var tabs=[].slice.call(document.querySelectorAll('.tabs button'));
-var V=['terrain','openings','weather','best','cams','traffic'];function loadcams(){[].forEach.call(document.querySelectorAll('.cam img'),function(i){i.src=i.dataset.src+'?t='+Math.floor(Date.now()/3e5)})}
+var V=['terrain','openings','weather','best','cams','traffic'];function loadcams(){[].forEach.call(document.querySelectorAll('.cam img'),function(i){i.onerror=function(){var n=document.createElement('p');n.className='camerr';n.textContent='This image is blocked here. Tap to see it on OpenSnow, or use the GitHub page.';i.replaceWith(n)};i.src=i.dataset.src+'?t='+Math.floor(Date.now()/3e5)})}
 function show(v){if(V.indexOf(v)<0)v='terrain';tabs.forEach(function(t){t.setAttribute('aria-selected',t.dataset.v===v?'true':'false')});V.forEach(function(x){document.getElementById('view-'+x).hidden=x!==v});if(v==='weather')center();if(v==='terrain')cmap();if(v==='cams')loadcams()}
 document.getElementById('opres').addEventListener('change',draw);window.addEventListener('resize',center);cmap();
 var dayb=[].slice.call(document.querySelectorAll('.dayb'));function day(d){dayb.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.d===d?'true':'false')});document.getElementById('bb0').hidden=d!=='0';document.getElementById('bb1').hidden=d!=='1';draw()}
