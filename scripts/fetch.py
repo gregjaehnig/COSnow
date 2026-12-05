@@ -14,9 +14,11 @@ jobs=[]
 for s in SLUGS:
     jobs.append((f'https://opensnow.com/location/{s}/snow-report',D+f'os/loc_{s}.html'))
     jobs.append((f'https://opensnow.com/location/{s}/snow-summary',D+f'os/sum_{s}.html'))
+    jobs.append((f'https://opensnow.com/location/{s}/cams',D+f'os/cams_{s}.html'))
 EPIC={'epic_vail':'www.vail.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx','epic_breckenridge':'www.breckenridge.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx','epic_keystoneresort':'www.keystoneresort.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx','epic_beavercreek':'www.beavercreek.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx','crestedbutte':'www.skicb.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx'}
 for k,u in EPIC.items(): jobs.append(('https://'+u,D+f'rs/{k}.html'))
 jobs+= [('https://skiloveland.com/trail-lift-report/',D+'rs/loveland.html'),('https://mtnpowder.com/feed?resortId=5',D+'rs/winterpark.json'),('https://mtnpowder.com/feed?resortId=6',D+'rs/steamboat.json')]
+jobs.append(('https://goi70.com/travel/',D+'rs/goi70.html'))   # I-70 weekend travel forecast
 with ThreadPoolExecutor(8) as ex:
     for url,code in ex.map(lambda j:curl(*j),jobs):
         if code!='200': print('WARN',code,url)
@@ -62,6 +64,13 @@ for s in SLUGS:
             now=dict(t=c.get('temp'),cond=c.get('conditions_label'),wind=c.get('wind_speed'),gust=c.get('wind_gust_speed'),dir=c.get('wind_dir_label'),at=c.get('display_at_local_label')),rr=d.get('resort_report'),
             season=hs[0].get('precip_snow') if hs else None,bva=sd.get('base_vs_average'))
     except Exception as e: print('WARN opensnow',s,e)
+cams={}
+for s in SLUGS:
+    try:
+        a=nuxt.load(D+f'os/cams_{s}.html'); i=next(i for i,v in enumerate(a) if isinstance(v,dict) and 'cams' in v); d=nuxt.res(a,i)
+        cams[s]=dict(name=d['name'],cams=[dict(id=c['id'],name=c['name'],img=c['image_url'].split('?')[0],status=c.get('image_status'),share=c.get('share_url'),by=c.get('provider_name'),by_url=c.get('provider_url')) for c in d['cams'] if 'stake' in (c.get('name') or '').lower()])
+    except Exception as e: print('WARN cams',s,e)
+json.dump(cams,open(D+'cams.json','w'))
 json.dump(locs,open(D+'os/locs.json','w'),indent=1); json.dump(W,open(D+'weather.json','w'))
 t=datetime.datetime.now(zoneinfo.ZoneInfo('America/Denver'))
 json.dump(dict(at=t.isoformat(),label=t.strftime('%A, %B %-d, %Y, %-I:%M %p %Z').replace('AM','am').replace('PM','pm')),open(D+'fetched.json','w'))

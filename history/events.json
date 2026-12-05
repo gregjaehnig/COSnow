@@ -310,5 +310,37 @@
 "kind": "trail",
 "item": "Bottom Catharsis",
 "diff": "b"
+},
+{
+"t": "2026-12-05T15:24:11.777527-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Silver Spoon",
+"diff": "g"
+},
+{
+"t": "2026-12-05T15:24:11.777527-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Red Buffalo",
+"diff": "g"
+},
+{
+"t": "2026-12-05T15:24:11.777527-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Solitude",
+"diff": "g"
+},
+{
+"t": "2026-12-05T15:24:11.777527-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Lazy Boy",
+"diff": "b"
 }
 ]
