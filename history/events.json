@@ -246,5 +246,29 @@
 "kind": "trail",
 "item": "Pandemonium",
 "diff": "k"
+},
+{
+"t": "2026-12-05T12:01:57.282862-07:00",
+"resort": "purgatory",
+"rname": "Purgatory",
+"kind": "trail",
+"item": "Tinker\u2019s Dam",
+"diff": "b"
+},
+{
+"t": "2026-12-05T12:01:57.282862-07:00",
+"resort": "purgatory",
+"rname": "Purgatory",
+"kind": "trail",
+"item": "Tinker\u2019s Dam Detour",
+"diff": "b"
+},
+{
+"t": "2026-12-05T12:01:57.282862-07:00",
+"resort": "purgatory",
+"rname": "Purgatory",
+"kind": "trail",
+"item": "Catharsis",
+"diff": "k"
 }
 ]
