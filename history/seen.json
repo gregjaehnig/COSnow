@@ -69,7 +69,10 @@
 "Cinch - Lower",
 "Powell",
 "Red Buffalo",
-"Solitude"
+"Solitude",
+"Mystic Island",
+"Piney",
+"Sheephorn - Upper"
 ]
 },
 "breckenridge": {
@@ -146,7 +149,8 @@
 "Teocalli Lift",
 "Red Lady Express",
 "Aspen Carpet",
-"Peachtree Lift"
+"Peachtree Lift",
+"Paradise Express"
 ],
 "trails": [
 "Bubba's Shortcut",
@@ -160,7 +164,10 @@
 "Warming House Hill",
 "Augusta",
 "Beginner Area - Aspen Conveyor",
-"High Tide"
+"High Tide",
+"Houston's Access",
+"Lower Forest Queen",
+"Paradise Bowl"
 ]
 },
 "eldora": {
@@ -183,7 +190,8 @@
 "Sunkid",
 "Windmill",
 "Chute",
-"Uncle Bob's"
+"Uncle Bob's",
+"Crewcut"
 ]
 },
 "keystone": {
@@ -224,7 +232,9 @@
 "Discovery",
 "Lower Prospector",
 "Prospector",
-"Silver Spoon"
+"Silver Spoon",
+"Ski-Daddle",
+"Tornado Alley"
 ]
 },
 "loveland": {
@@ -305,7 +315,11 @@
 "Zipper",
 "Little Mo",
 "Ramble On",
-"Geno\u2019s Meadow"
+"Geno\u2019s Meadow",
+"Doc\u2019s Run",
+"Lower Hall\u2019s Alley",
+"B\u2019s Bash",
+"Upper Hall\u2019s Alley"
 ]
 },
 "purgatory": {
@@ -368,7 +382,8 @@
 "Lower Pandemonium",
 "Bottom Catharsis",
 "Mark\u2019s Park",
-"Who"
+"Who",
+"Lower Bank"
 ]
 },
 "snowmass": {
@@ -388,7 +403,9 @@
 "Elk Camp Meadows (Beginner)",
 "Sam's Knob Uphill Route",
 "Max Park",
-"Lunchline (Upper)"
+"Lunchline (Upper)",
+"Velvet Falls (Lower)",
+"Velvet Falls (Upper)"
 ]
 },
 "steamboat": {
@@ -451,7 +468,10 @@
 "South Look Ma",
 "Cappuccino",
 "Christmas",
-"Slifer Express"
+"Slifer Express",
+"Born Free - Lower",
+"Lionshead Catwalk - Lower",
+"Lionshead Catwalk - Upper"
 ]
 },
 "winterpark": {
@@ -462,7 +482,8 @@
 "Endeavour",
 "Gemini Express",
 "Gondola",
-"Prospector Express"
+"Prospector Express",
+"Explorer Express"
 ],
 "trails": [
 "Re-railer",

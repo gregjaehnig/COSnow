@@ -422,5 +422,173 @@
 "kind": "trail",
 "item": "Who",
 "diff": "g"
+},
+{
+"t": "2026-12-06T13:29:03.502895-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "lift",
+"item": "Explorer Express",
+"diff": null
+},
+{
+"t": "2026-12-06T13:29:03.502895-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Born Free - Lower",
+"diff": "g"
+},
+{
+"t": "2026-12-06T13:29:03.502895-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Lionshead Catwalk - Lower",
+"diff": "g"
+},
+{
+"t": "2026-12-06T13:29:03.502895-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Lionshead Catwalk - Upper",
+"diff": "g"
+},
+{
+"t": "2026-12-06T13:29:03.502895-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Ski-Daddle",
+"diff": "g"
+},
+{
+"t": "2026-12-06T13:29:03.502895-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Tornado Alley",
+"diff": "g"
+},
+{
+"t": "2026-12-06T13:29:03.502895-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Mystic Island",
+"diff": "g"
+},
+{
+"t": "2026-12-06T13:29:03.502895-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Piney",
+"diff": "g"
+},
+{
+"t": "2026-12-06T13:29:03.502895-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Sheephorn - Upper",
+"diff": "g"
+},
+{
+"t": "2026-12-06T13:29:03.502895-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "lift",
+"item": "Paradise Express",
+"diff": null
+},
+{
+"t": "2026-12-06T13:29:03.502895-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Houston's Access",
+"diff": "b"
+},
+{
+"t": "2026-12-06T13:29:03.502895-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Lower Forest Queen",
+"diff": "b"
+},
+{
+"t": "2026-12-06T13:29:03.502895-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Paradise Bowl",
+"diff": "b"
+},
+{
+"t": "2026-12-06T13:29:03.502895-07:00",
+"resort": "eldora",
+"rname": "Eldora",
+"kind": "trail",
+"item": "Crewcut",
+"diff": "b"
+},
+{
+"t": "2026-12-06T13:29:03.502895-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Velvet Falls (Lower)",
+"diff": "b"
+},
+{
+"t": "2026-12-06T13:29:03.502895-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Velvet Falls (Upper)",
+"diff": "b"
+},
+{
+"t": "2026-12-06T13:29:03.502895-07:00",
+"resort": "monarch",
+"rname": "Monarch",
+"kind": "trail",
+"item": "Doc\u2019s Run",
+"diff": "b"
+},
+{
+"t": "2026-12-06T13:29:03.502895-07:00",
+"resort": "monarch",
+"rname": "Monarch",
+"kind": "trail",
+"item": "Lower Hall\u2019s Alley",
+"diff": "b"
+},
+{
+"t": "2026-12-06T13:29:03.502895-07:00",
+"resort": "monarch",
+"rname": "Monarch",
+"kind": "trail",
+"item": "B\u2019s Bash",
+"diff": "k"
+},
+{
+"t": "2026-12-06T13:29:03.502895-07:00",
+"resort": "monarch",
+"rname": "Monarch",
+"kind": "trail",
+"item": "Upper Hall\u2019s Alley",
+"diff": "k"
+},
+{
+"t": "2026-12-06T13:29:03.502895-07:00",
+"resort": "purgatory",
+"rname": "Purgatory",
+"kind": "trail",
+"item": "Lower Bank",
+"diff": "b"
 }
 ]
