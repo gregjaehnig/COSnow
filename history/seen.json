@@ -44,7 +44,13 @@
 "Little Nell",
 "Copper (Upper)",
 "Spar Gulch",
-"Lazy Boy"
+"Lazy Boy",
+"Copper (Lower)",
+"Copper Bowl",
+"Copper Connector",
+"Knowlton's",
+"Seibert's",
+"Sunrise/Sunset"
 ]
 },
 "beavercreek": {
@@ -131,7 +137,8 @@
 "Rhapsody",
 "Skid Road",
 "Vein Glory (L)",
-"Vein Glory (U)"
+"Vein Glory (U)",
+"Leap Frog (L)"
 ]
 },
 "crestedbutte": {
@@ -359,7 +366,9 @@
 "Tinker\u2019s Dam Detour",
 "Catharsis",
 "Lower Pandemonium",
-"Bottom Catharsis"
+"Bottom Catharsis",
+"Mark\u2019s Park",
+"Who"
 ]
 },
 "snowmass": {
@@ -473,7 +482,8 @@
 "Village Way - Parkway Bypass",
 "Village Way - Switchyard to Mountain Road",
 "Village Way - Tunnel to Parkway",
-"Vista Dome"
+"Vista Dome",
+"Dormouse"
 ]
 }
 }
