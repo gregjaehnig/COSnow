@@ -32,6 +32,7 @@ def cap(kv):
 with ThreadPoolExecutor(4) as ex:
     for k,rc,err in ex.map(cap,CAP.items()):
         if rc: print('WARN capture',k,err)
+r=subprocess.run(['node','scripts/resortcams.js'],capture_output=True,text=True,timeout=240); print(r.stdout.strip() or 'WARN resort cams '+r.stderr[-200:])
 # OpenSnow: terrain status links, resort report, snow forecast and history
 def lvl(e): return max([a.get('level_id',0) for a in (e.get('alerts') or []) if a.get('alert_id')==1] or [0])
 def slim(x): return [dict(l=e['display_at_local_label'],s=e.get('precip_snow'),lo=e.get('precip_snow_min'),hi=e.get('precip_snow_max'),d=e.get('snow_depth'),lv=lvl(e)) for e in (x or [])]

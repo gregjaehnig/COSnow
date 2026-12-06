@@ -6,14 +6,25 @@ esc=html.escape
 C=json.load(open('data/cams.json')); out=[]
 # OpenSnow refuses its mirrored cam images to other sites, so only the resorts' own YouTube streams are shown in the page;
 # the rest are links to the cam on OpenSnow and on the resort's site.
-rows=[(k,r,c) for k,r in C.items() for c in r['cams']]
-for k,r,c in sorted(rows,key=lambda x:(not x[2].get('yt'),x[1]['name'])):
+import os
+RC=json.load(open('data/resort_cams.json')) if os.path.exists('data/resort_cams.json') else {}
+rows=[]
+for k,r in C.items():
+    rc=(RC.get(k) or {}).get('cams') or []
+    if rc and not any(c.get('yt') for c in r['cams']):
+        # the resort's own stake camera, read from its webcam page
+        first=r['cams'][0] if r['cams'] else {}
+        rows+= [(k,r,dict(name=x.get('title') or 'Snow stake',share=first.get('share'),by=first.get('by'),by_url=RC[k]['page'],media=x)) for x in rc]
+    else: rows+=[(k,r,c) for c in r['cams']]
+for k,r,c in sorted(rows,key=lambda x:(not (x[2].get('yt') or x[2].get('media')),x[1]['name'])):
     ps=of(k); by=c.get('by_url') or ''
     if by and not by.startswith('http'): by='https://'+by
     src=f'<a class="btn" href="{esc(by)}">{esc(c.get("by") or "Resort")} cams</a>' if by else ''
     if c.get('yt'): media=f'<button type="button" class="yt" data-yt="{esc(c["yt"])}" aria-label="Play the live {esc(r["name"])} snow stake stream"><img src="https://i.ytimg.com/vi/{esc(c["yt"])}/hqdefault_live.jpg" alt="" loading="lazy" width="480" height="360" onerror="this.remove()"><span>Play live stream</span></button>'
+    elif c.get('media') and c['media']['kind']=='img': media=f'<img class="rimg" data-src="{esc(c["media"]["src"])}" alt="{esc(r["name"])} snow stake" width="640" height="360">'
+    elif c.get('media'): media=f'<button type="button" class="yt" data-frame="{esc(c["media"]["src"])}" aria-label="Play the {esc(r["name"])} snow stake camera"><span>Play resort cam</span></button>'
     else: media=''
-    out.append(f'<figure class="cam{"" if c.get("yt") else " link"}" data-pass="{ps}">{media}<figcaption><h2>{esc(r["name"])}</h2><p class="meta"><span class="tag">{PL[ps]}</span><span>{esc(c["name"])}</span></p><p class="cambtns"><a class="btn" href="{esc(c["share"] or "")}">{"Open on OpenSnow" if c.get("yt") else "See the stake on OpenSnow"}</a>{src}</p></figcaption></figure>')
+    out.append(f'<figure class="cam{"" if (c.get("yt") or c.get("media")) else " link"}" data-pass="{ps}">{media}<figcaption><h2>{esc(r["name"])}</h2><p class="meta"><span class="tag">{PL[ps]}</span><span>{esc(c["name"])}</span></p><p class="cambtns"><a class="btn" href="{esc(c["share"] or "")}">{"Open on OpenSnow" if (c.get("yt") or c.get("media")) else "See the stake on OpenSnow"}</a>{src}</p></figcaption></figure>')
 cams=''.join(out)
 # --- traffic
 # Free-flow minutes from the resort lot to the point where eastbound backups usually start:
