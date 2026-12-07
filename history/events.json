@@ -590,5 +590,77 @@
 "kind": "trail",
 "item": "Lower Bank",
 "diff": "b"
+},
+{
+"t": "2026-12-07T08:03:02.516239-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Arc",
+"diff": "g"
+},
+{
+"t": "2026-12-07T08:03:02.516239-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Spur Run",
+"diff": "g"
+},
+{
+"t": "2026-12-07T08:03:02.516239-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Tower",
+"diff": "b"
+},
+{
+"t": "2026-12-07T08:03:02.516239-07:00",
+"resort": "breckenridge",
+"rname": "Breckenridge",
+"kind": "trail",
+"item": "Little Burn",
+"diff": "b"
+},
+{
+"t": "2026-12-07T08:03:02.516239-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Gold Rush",
+"diff": "b"
+},
+{
+"t": "2026-12-07T08:03:02.516239-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Fools Gold",
+"diff": "k"
+},
+{
+"t": "2026-12-07T08:03:02.516239-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Booth Gardens",
+"diff": "g"
+},
+{
+"t": "2026-12-07T08:03:02.516239-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "One And Two Leaf",
+"diff": "b"
+},
+{
+"t": "2026-12-07T08:03:02.516239-07:00",
+"resort": "purgatory",
+"rname": "Purgatory",
+"kind": "trail",
+"item": "Yellow Brick Road",
+"diff": "g"
 }
 ]
