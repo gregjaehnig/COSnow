@@ -2,7 +2,13 @@ name: Refresh page
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 12 * * *"   # 5:17 am MST daily, after resorts post morning reports
+    # GitHub starts scheduled runs late (hours, at times) and can skip one, so ask several times:
+    # every half hour from 4:07 to 7:37 am MST, then every two hours until 4:37 pm MST.
+    - cron: "7,37 11-14 * * *"
+    - cron: "37 16-23/2 * * *"
+concurrency:
+  group: refresh
+  cancel-in-progress: false
 permissions:
   contents: write
   pages: write
