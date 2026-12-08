@@ -662,5 +662,93 @@
 "kind": "trail",
 "item": "Yellow Brick Road",
 "diff": "g"
+},
+{
+"t": "2026-12-07T21:59:24.253651-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "lift",
+"item": "Steamboat Gondola",
+"diff": null
+},
+{
+"t": "2026-12-07T21:59:24.253651-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "lift",
+"item": "Elkhead Express",
+"diff": null
+},
+{
+"t": "2026-12-07T21:59:24.253651-07:00",
+"resort": "arapahoebasin",
+"rname": "Arapahoe Basin",
+"kind": "trail",
+"item": "Dercum's Gulch",
+"diff": "b"
+},
+{
+"t": "2026-12-07T21:59:24.253651-07:00",
+"resort": "arapahoebasin",
+"rname": "Arapahoe Basin",
+"kind": "trail",
+"item": "Sundance",
+"diff": "g"
+},
+{
+"t": "2026-12-07T21:59:24.253651-07:00",
+"resort": "arapahoebasin",
+"rname": "Arapahoe Basin",
+"kind": "trail",
+"item": "Upper Chisholm Trail",
+"diff": "g"
+},
+{
+"t": "2026-12-07T21:59:24.253651-07:00",
+"resort": "arapahoebasin",
+"rname": "Arapahoe Basin",
+"kind": "trail",
+"item": "Wrangler",
+"diff": "g"
+},
+{
+"t": "2026-12-07T21:59:24.253651-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Centennial - Hohum",
+"diff": "g"
+},
+{
+"t": "2026-12-07T21:59:24.253651-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Cinch - Upper",
+"diff": "g"
+},
+{
+"t": "2026-12-07T21:59:24.253651-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Upper Canaan",
+"diff": "b"
+},
+{
+"t": "2026-12-07T21:59:24.253651-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Tourtelotte Park",
+"diff": "b"
+},
+{
+"t": "2026-12-07T21:59:24.253651-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Aspen Mountain Uphill Route",
+"diff": "b"
 }
 ]

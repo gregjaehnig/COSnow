@@ -10,7 +10,11 @@
 "High Noon",
 "Lenawee Face",
 "Molly Hogan",
-"Pika Place"
+"Pika Place",
+"Dercum's Gulch",
+"Sundance",
+"Upper Chisholm Trail",
+"Wrangler"
 ]
 },
 "aspenhighlands": {
@@ -51,7 +55,9 @@
 "Knowlton's",
 "Seibert's",
 "Sunrise/Sunset",
-"One And Two Leaf"
+"One And Two Leaf",
+"Tourtelotte Park",
+"Aspen Mountain Uphill Route"
 ]
 },
 "beavercreek": {
@@ -76,7 +82,9 @@
 "Sheephorn - Upper",
 "Gold Rush",
 "Fools Gold",
-"Booth Gardens"
+"Booth Gardens",
+"Centennial - Hohum",
+"Cinch - Upper"
 ]
 },
 "breckenridge": {
@@ -172,7 +180,8 @@
 "High Tide",
 "Houston's Access",
 "Lower Forest Queen",
-"Paradise Bowl"
+"Paradise Bowl",
+"Upper Canaan"
 ]
 },
 "eldora": {
@@ -425,7 +434,9 @@
 "Bonanza",
 "Two Whoops 1",
 "Two Whoops 2",
-"Easy Rider"
+"Easy Rider",
+"Steamboat Gondola",
+"Elkhead Express"
 ],
 "trails": [
 "Barrows' Bend",
