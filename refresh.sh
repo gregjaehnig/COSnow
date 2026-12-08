@@ -11,6 +11,7 @@ python3 scripts/render.py    # one cropped SVG map per open resort
 python3 scripts/weather.py   # snow forecast and history rows
 python3 scripts/best.py      # best-bet ranking for today and tomorrow
 python3 scripts/extras.py    # snow stake webcams and I-70 traffic tab
+python3 scripts/historytab.py # resort histories from content/history.json
 python3 scripts/page.py      # assemble dist/index.html
 cp site/manifest.webmanifest site/sw.js site/icon-180.png site/icon-192.png site/icon-512.png dist/
 echo "Built dist/index.html"
