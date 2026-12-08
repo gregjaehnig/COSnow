@@ -1882,5 +1882,943 @@
     "url": "https://www.aspentimes.com/news/sunlight-mountain-gears-up-for-60th-anniversary-season/"
    }
   ]
+ },
+ "steamboat": {
+  "name": "Steamboat (Storm Mountain / Mount Werner)",
+  "opened": "1963",
+  "founders": [
+   "Jim Temple",
+   "John Fetcher"
+  ],
+  "summary": "Steamboat Resort is a ski area on Mount Werner, formerly Storm Mountain, in the Park Range above Steamboat Springs, Colorado. James Temple, a rancher's son who had worked on the ski patrol at Sun Valley, scouted the mountain in the late 1950s and broke ground on July 6, 1958. A beginners' Pomalift started running on December 22, 1961, but the Swiss-built Christie double chairlift was delayed, and its first day, January 12, 1963, is treated as the official opening of Storm Mountain Ski Area. After hometown Olympian Buddy Werner died in an avalanche in Switzerland in April 1964, the mountain and ski area were renamed Mount Werner in February 1965. The Dallas conglomerate LTV bought the area in 1969, renamed it Steamboat and built a gondola in 1970. Subsequent owners included Kamori Kanko (1989), American Skiing Company (1997) and Intrawest (2007); since 2017 it has belonged to Alterra Mountain Company. The Full Steam Ahead project, finished in January 2024, added the Wild Blue Gondola and 650 acres on Mahogany Ridge and in Fish Creek Canyon.",
+  "timeline": [
+   {
+    "year": "1958",
+    "event": "Jim Temple's Storm Mountain Ski Corporation broke ground on July 6; a few trails and a lift line were cleared on Christie Peak, then called Bear Claw.",
+    "source": "https://coloradoskihistory.com/areahistory/steamboat.html"
+   },
+   {
+    "year": "1961",
+    "event": "Lift service began on December 22 with a Pomalift on the Headwall beginners' slope (formerly Cub Claw).",
+    "source": "https://coloradoskihistory.com/areahistory/steamboat.html"
+   },
+   {
+    "year": "1963",
+    "event": "The delayed Christie double chairlift opened on January 12, the date used as the area's official opening; an A-frame warming hut stood at the base.",
+    "source": "https://coloradoskihistory.com/areahistory/steamboat.html"
+   },
+   {
+    "year": "1964",
+    "event": "Steamboat ski racer Buddy Werner was killed by an avalanche in Switzerland on April 12 while filming a movie.",
+    "source": "https://coloradoskihistory.com/areahistory/steamboat.html"
+   },
+   {
+    "year": "1965",
+    "event": "Storm Mountain was renamed Mt. Werner on February 15 during Winter Carnival. That summer Thunderhead Peak was developed with a Miner-Denver double chairlift, the first major expansion.",
+    "source": "https://coloradoskihistory.com/areahistory/steamboat.html"
+   },
+   {
+    "year": "1969",
+    "event": "LTV Aerospace, a subsidiary of Ling-Temco-Vought of Dallas, bought the Mt. Werner ski area in September; Colorado Ski History gives the price as $4 million, while a Steamboat Pilot account reportedly says $8 million. The area was rebranded Steamboat the following summer and Billy Kidd was hired as director of skiing.",
+    "source": "https://coloradoskihistory.com/history/timelines/1960.html"
+   },
+   {
+    "year": "1970",
+    "event": "A Bell bi-cable gondola with 90 six-passenger cabins was built to the top of Thunderhead Peak, and a Pomalift reached the summit of Storm Peak.",
+    "source": "https://coloradoskihistory.com/areahistory/steamboat.html"
+   },
+   {
+    "year": "1972",
+    "event": "In January gale-force winds dislodged an empty descending gondola cabin at Tower Three. That summer Heron-Poma built three double chairs: Christie II, Priest Creek and Elkhead.",
+    "source": "https://coloradoskihistory.com/areahistory/steamboat.html"
+   },
+   {
+    "year": "1977-80",
+    "event": "Snow droughts closed the area for a few weeks in 1977 and led to the installation of snowmaking after 1980.",
+    "source": "https://coloradoskihistory.com/areahistory/steamboat.html"
+   },
+   {
+    "year": "1983-85",
+    "event": "Storm Peak and Sundown triple chairs were added in 1983, Sunshine Bowl runs were cleared in 1984 and a triple chair for the bowl followed in 1985.",
+    "source": "https://coloradoskihistory.com/areahistory/steamboat.html"
+   },
+   {
+    "year": "1986",
+    "event": "Doppelmayr installed a new mono-cable gondola with 128 eight-passenger cabins, described as a world first.",
+    "source": "https://coloradoskihistory.com/areahistory/steamboat.html"
+   },
+   {
+    "year": "1989",
+    "event": "Kamori Kanko Company of Japan took ownership (1989-1997), following Northwest Colorado Ski Corporation (1979-1989).",
+    "source": "https://coloradoskihistory.com/areahistory/steamboat.html"
+   },
+   {
+    "year": "1992",
+    "event": "High-speed detachable quads replaced the Storm Peak and Sundown triples, and extreme terrain on Mt. Werner (Chutes Two and Three, Christmas Tree Bowl, East Face) was brought inside the boundary.",
+    "source": "https://coloradoskihistory.com/areahistory/steamboat.html"
+   },
+   {
+    "year": "1996-98",
+    "event": "Morningside Park opened in 1996 with a fixed-grip triple; Pioneer Ridge opened for hike-in skiing in 1997 and gained the Pony Express high-speed quad the next year. American Skiing Company became owner in 1997.",
+    "source": "https://coloradoskihistory.com/areahistory/steamboat.html"
+   },
+   {
+    "year": "2007",
+    "event": "Intrawest bought the resort from American Skiing Company at the end of the 2006-07 season.",
+    "source": "https://en.wikipedia.org/wiki/Steamboat_Ski_Resort"
+   },
+   {
+    "year": "2017",
+    "event": "Steamboat passed from Intrawest to Alterra Mountain Company.",
+    "source": "https://en.wikipedia.org/wiki/Steamboat_Ski_Resort"
+   },
+   {
+    "year": "2019",
+    "event": "A $15 million replacement gondola opened on November 23, broke down the next day when a driveshaft sheared, and reopened on December 5.",
+    "source": "https://en.wikipedia.org/wiki/Steamboat_Ski_Resort"
+   },
+   {
+    "year": "2021-24",
+    "event": "The $220 million Full Steam Ahead project rebuilt the base area, added the Greenhorn Ranch learning area and the two-stage Wild Blue Gondola to Sunshine Peak, and opened 650 acres on Mahogany Ridge and in Fish Creek Canyon; it concluded on January 15, 2024.",
+    "source": "https://en.wikipedia.org/wiki/Steamboat_Ski_Resort"
+   }
+  ],
+  "places": [
+   {
+    "name": "Mount Werner",
+    "note": "Formerly Storm Mountain; renamed in February 1965 for Buddy Werner. Its ski terrain spans Christie, Thunderhead, Sunshine and Storm peaks.",
+    "source": "https://en.wikipedia.org/wiki/Mount_Werner"
+   },
+   {
+    "name": "Christie Peak",
+    "note": "Formerly Bear Claw; site of the first trails and of the Christie double chairlift whose 1963 opening marks the area's official start.",
+    "source": "https://coloradoskihistory.com/areahistory/steamboat.html"
+   },
+   {
+    "name": "'Champagne Powder'",
+    "note": "Promotional phrase Jim Temple got permission to use; it was coined by Kremmling rancher Joe McElroy, who ran a rope-tow hill on Baker Mountain.",
+    "source": "https://coloradoskihistory.com/areahistory/steamboat.html"
+   },
+   {
+    "name": "Thunderhead",
+    "note": "Peak developed in summer 1965 with trails from Vagabond to Heavenly Daze; later the top terminal of the 1970 and 1986 gondolas.",
+    "source": "https://coloradoskihistory.com/areahistory/steamboat.html"
+   },
+   {
+    "name": "Why Not",
+    "note": "The resort's longest run at about three miles, a green trail descending from Thunderhead.",
+    "source": "https://en.wikipedia.org/wiki/Steamboat_Ski_Resort"
+   },
+   {
+    "name": "Morningside Park",
+    "note": "1996 expansion on the east slope of Mt. Werner with 'morning'-themed trail names such as Hot Cakes, Cowboy Coffee and Alarm Clock.",
+    "source": "https://coloradoskihistory.com/areahistory/steamboat.html"
+   },
+   {
+    "name": "Pioneer Ridge",
+    "note": "1997-98 expansion whose trails follow a western theme, with several named for the 'pioneers' who built the area.",
+    "source": "https://coloradoskihistory.com/areahistory/steamboat.html"
+   },
+   {
+    "name": "Mahogany Ridge and Fish Creek Canyon",
+    "note": "650-acre expansion served by a high-speed quad, opened in the 2023-24 season; Fish Creek Canyon holds the resort's double-black terrain outside the Mt. Werner summit.",
+    "source": "https://en.wikipedia.org/wiki/Steamboat_Ski_Resort"
+   }
+  ],
+  "photos": [
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Buddy_Werner_1963.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Buddy_Werner_1963.jpg",
+    "institution": "Wikimedia Commons",
+    "caption": "Press photo of Olympic downhill racer Buddy Werner training at Boulder, Colorado; the mountain was renamed for him in 1965.",
+    "date": "1963",
+    "credit": "Associated Press",
+    "rights": "Public domain"
+   },
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Mount_Werner.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_Werner.JPG",
+    "institution": "Wikimedia Commons",
+    "caption": "Mount Werner (formerly Storm Mountain) and the ski area seen from Lincoln Avenue in Steamboat Springs.",
+    "date": "2016",
+    "credit": "Jeffrey Beall",
+    "rights": "CC BY 4.0"
+   },
+   {
+    "image": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:36300:36335/full/pct:12.5/0/default.jpg",
+    "page": "https://www.loc.gov/item/2017686818/",
+    "institution": "Library of Congress, Carol M. Highsmith Archive",
+    "caption": "Activity at the base lodge of the Steamboat ski resort.",
+    "date": "2016",
+    "credit": "Carol M. Highsmith; Gates Frontiers Fund Colorado Collection",
+    "rights": "No known restrictions on publication."
+   },
+   {
+    "image": null,
+    "page": "https://photos.treadofpioneers.org/detail/2745",
+    "institution": "Tread of Pioneers Museum",
+    "caption": "Groundbreaking for the Storm Mountain ski area; those listed include Jim Temple, Buddy Werner, Marvin Crawford, Bill Sayre and John Fetcher.",
+    "date": "July 6, 1958",
+    "credit": "not confirmed",
+    "rights": "All photos property of the Tread of Pioneers Museum. No duplication, reprinting, or use permitted without written consent of the Tread of Pioneers Museum."
+   },
+   {
+    "image": null,
+    "page": "https://photos.treadofpioneers.org/detail/2199",
+    "institution": "Tread of Pioneers Museum",
+    "caption": "The area's first lift, opened December 22, 1961, with operator Martin Kleinsorge.",
+    "date": "1962",
+    "credit": "not confirmed",
+    "rights": "All photos property of the Tread of Pioneers Museum. No duplication, reprinting, or use permitted without written consent of the Tread of Pioneers Museum."
+   },
+   {
+    "image": null,
+    "page": "https://photos.treadofpioneers.org/detail/6717",
+    "institution": "Tread of Pioneers Museum",
+    "caption": "Riders on a chair during the first year Thunderhead was open, with the Vagabond run below.",
+    "date": "not given (mid-1960s)",
+    "credit": "Ken Maul; Ski Corp",
+    "rights": "All photos property of the Tread of Pioneers Museum. No duplication, reprinting, or use permitted without written consent of the Tread of Pioneers Museum."
+   },
+   {
+    "image": null,
+    "page": "https://photos.treadofpioneers.org/detail/2372",
+    "institution": "Tread of Pioneers Museum",
+    "caption": "Color postcard of the Bell 'Stage Coach' gondola at Mt. Werner, with the Headwall Poma at the bottom of the view.",
+    "date": "circa 1970s",
+    "credit": "Al Lechman",
+    "rights": "All photos property of the Tread of Pioneers Museum. No duplication, reprinting, or use permitted without written consent of the Tread of Pioneers Museum."
+   }
+  ],
+  "sources": [
+   {
+    "title": "History of the Steamboat Ski Area (Bill Fetcher), Colorado Ski History",
+    "url": "https://coloradoskihistory.com/areahistory/steamboat.html"
+   },
+   {
+    "title": "1960-1969 timeline, Colorado Ski History",
+    "url": "https://coloradoskihistory.com/history/timelines/1960.html"
+   },
+   {
+    "title": "Steamboat Ski Resort, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Steamboat_Ski_Resort"
+   },
+   {
+    "title": "Mount Werner, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mount_Werner"
+   },
+   {
+    "title": "Buddy Werner, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Buddy_Werner"
+   },
+   {
+    "title": "Tread of Pioneers Museum photo database (not opened; records seen via search only)",
+    "url": "https://photos.treadofpioneers.org/"
+   }
+  ]
+ },
+ "howelsenhill": {
+  "name": "Howelsen Hill (Steamboat Springs)",
+  "opened": "1914",
+  "founders": [
+   "Carl Howelsen"
+  ],
+  "summary": "Howelsen Hill is a city-owned ski area and ski-jumping complex across the Yampa River from downtown Steamboat Springs, Colorado, with a vertical rise of 440 feet. It is regarded as the oldest continuously operating ski area in North America. Norwegian skier Carl Howelsen (Karl Hovelsen), who arrived in 1913, organized the Steamboat Springs Winter Sports Club and the first Winter Carnival in early 1914; that autumn a jump was built on the hill beside the town's Elk Park for the second carnival. The slope was named for him in 1917, the year a world-record jump of 203 feet was set there. A slalom course was cleared in 1931 and a cable-drawn 'boat tow' built in 1934 became the first lift. A long T-bar and chair lift to the top of Emerald Mountain ran from 1948 but was cut back in 1954. After a fire in 1972 the jumping complex was rebuilt and rededicated in 1978. The hill has trained 89 Winter Olympians according to Wikipedia and was listed on the Colorado State Register of Historic Places in 2000.",
+  "timeline": [
+   {
+    "year": "1913",
+    "event": "Norwegian ski champion Carl Howelsen arrived in Steamboat Springs, where he worked as a mason and bricklayer.",
+    "source": "https://coloradoskihistory.com/history/open/howelsen.html"
+   },
+   {
+    "year": "1914",
+    "event": "Early in the year Howelsen organized the Winter Sports Club's youth training and the first Winter Carnival, with a jumping exhibition on Woodchuck Hill. That fall brush was cleared and a jump built on the steeper hill beside Elk Park for the second carnival.",
+    "source": "https://coloradoskihistory.com/history/open/howelsen.html"
+   },
+   {
+    "year": "1916-17",
+    "event": "Ragnar Omtvedt set a world record of 192.9 feet on the hill on February 18, 1916, and Henry Hall raised it to 203 feet on March 2, 1917; the slope was named Howelsen Hill in 1917.",
+    "source": "https://en.wikipedia.org/wiki/Howelsen_Hill_Ski_Area"
+   },
+   {
+    "year": "1931",
+    "event": "A slalom course was cleared on the east flank and the first slalom events were held, the start of alpine skiing on the hill.",
+    "source": "https://coloradoskihistory.com/history/open/howelsen.html"
+   },
+   {
+    "year": "1934",
+    "event": "The first lift, a 'boat tow' (a sled pulled by cable), was built to haul materials for the jumps; in 1937 it was extended to the top as a two-sled 'jigback' carrying ten passengers per sled.",
+    "source": "https://coloradoskihistory.com/history/open/howelsen.html"
+   },
+   {
+    "year": "1935",
+    "event": "The first Winter Carnival Night Show, with torchlight parades, jumping through a fiery hoop and fireworks, was staged; the 'Lighted Man' followed in 1936. History Colorado says the city has owned the hill since 1935; other accounts date city ownership to 1937.",
+    "source": "https://www.historycolorado.org/location/howelsen-hill"
+   },
+   {
+    "year": "1937",
+    "event": "Night skiing was first offered.",
+    "source": "https://coloradoskihistory.com/history/open/howelsen.html"
+   },
+   {
+    "year": "1945-46",
+    "event": "A beginners' rope tow was built on Sulphur Cave Hill and the base lodge was completed in 1946.",
+    "source": "https://coloradoskihistory.com/history/open/howelsen.html"
+   },
+   {
+    "year": "1948",
+    "event": "The Emerald Mountain lift, an 8,850-foot combination T-bar and single-chair line billed as the world's longest single-span ski lift, began service at the end of January. Rapid cable wear led to its being shortened in 1954 to serve only Howelsen Hill.",
+    "source": "https://coloradoskihistory.com/history/open/howelsen.html"
+   },
+   {
+    "year": "1970",
+    "event": "After the state tramway board condemned the old lift in 1969, the present Pomalift replaced it and the boat tow was removed.",
+    "source": "https://coloradoskihistory.com/history/open/howelsen.html"
+   },
+   {
+    "year": "1972",
+    "event": "A fire in May destroyed the landing platform of the largest (H.S.127) jump, prompting a decision to rebuild the whole complex.",
+    "source": "https://coloradoskihistory.com/history/open/howelsen.html"
+   },
+   {
+    "year": "1977-78",
+    "event": "Reconstruction was completed in fall 1977 and the Howelsen Hill Ski Jumping Complex was dedicated in January 1978.",
+    "source": "https://coloradoskihistory.com/history/open/howelsen.html"
+   },
+   {
+    "year": "1989",
+    "event": "A Heron-Poma double chairlift moved from the defunct Steamboat Lake area was installed, and a Pony handle tow gave the beginners' hill the name Ponyland.",
+    "source": "https://coloradoskihistory.com/history/open/howelsen.html"
+   },
+   {
+    "year": "1991-99",
+    "event": "The lodge was expanded in 1991 with Olympian Hall, the enclosed Howelsen Ice Arena was finished in December 1996 and the 'Howler' alpine slide was built in 1999.",
+    "source": "https://coloradoskihistory.com/history/open/howelsen.html"
+   },
+   {
+    "year": "2000",
+    "event": "Howelsen Hill was listed on the Colorado State Register of Historic Places on December 13 (site 5RT.1048).",
+    "source": "https://www.historycolorado.org/location/howelsen-hill"
+   }
+  ],
+  "places": [
+   {
+    "name": "Ski jumps",
+    "note": "Seven jumps rated H.S.127, 100, 75, 42, 28, 20 and 10; the H.S.75 has had a plastic surface for year-round training since 2005.",
+    "source": "https://coloradoskihistory.com/history/open/howelsen.html"
+   },
+   {
+    "name": "Elk Park",
+    "note": "The town's small wildlife preserve at the foot of the hill before skiing arrived; the elk herd was relocated a few years after 1917.",
+    "source": "https://coloradoskihistory.com/history/open/howelsen.html"
+   },
+   {
+    "name": "Woodchuck Hill",
+    "note": "Site of the 1914 Winter Carnival jumping exhibition, now occupied by Colorado Mountain College.",
+    "source": "https://coloradoskihistory.com/history/open/howelsen.html"
+   },
+   {
+    "name": "Tow House",
+    "note": "Log building erected for the 1948 Emerald Mountain lift's drive machinery and the boat tow winch; later restored.",
+    "source": "https://coloradoskihistory.com/history/open/howelsen.html"
+   },
+   {
+    "name": "Emerald Mountain lift",
+    "note": "1948 lift of 120 T-bars and 60 single chairs on 22 wooden towers rising 1,440 feet over Howelsen Hill to Emerald Mountain; its old line and ski runs can still be seen.",
+    "source": "https://coloradoskihistory.com/history/open/howelsen.html"
+   },
+   {
+    "name": "Ponyland",
+    "note": "Beginners' slope named for the Pony wire-rope handle tow of 1989, since replaced by conveyor lifts.",
+    "source": "https://coloradoskihistory.com/history/open/howelsen.html"
+   },
+   {
+    "name": "Howelsen Lodge and Olympian Hall",
+    "note": "Base lodge completed in 1946; the 1991 expansion added the Olympian Hall meeting room, offices and training facilities.",
+    "source": "https://coloradoskihistory.com/history/open/howelsen.html"
+   }
+  ],
+  "photos": [
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Ragnar_Omtvedt_1916.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Ragnar_Omtvedt_1916.png",
+    "institution": "Wikimedia Commons",
+    "caption": "Newspaper photograph of Ragnar Omtvedt at the time of his 1916 world-record jump on Howelsen Hill.",
+    "date": "February 17, 1916",
+    "credit": "Oak Creek Times (via Colorado Historic Newspapers Collection)",
+    "rights": "Public domain"
+   },
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/85/Karl_Hovelsen_1920.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Karl_Hovelsen_1920.png",
+    "institution": "Wikimedia Commons",
+    "caption": "Newspaper portrait of Carl Howelsen (Karl Hovelsen) at the 1920 Steamboat Springs ski festival.",
+    "date": "March 10, 1920",
+    "credit": "Steamboat Pilot (via Colorado Historic Newspapers Collection)",
+    "rights": "Public domain"
+   },
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Henry_Hall_1920.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Henry_Hall_1920.png",
+    "institution": "Wikimedia Commons",
+    "caption": "Newspaper portrait of jumper Henry Hall, 1917 world-record holder on Howelsen Hill, at the 1920 Steamboat Springs ski festival.",
+    "date": "March 10, 1920",
+    "credit": "Steamboat Pilot (via Colorado Historic Newspapers Collection)",
+    "rights": "Public domain"
+   },
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Winter_Sports_Activities%2C_at_Steamboat_Springs_%28NBY_273%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Winter_Sports_Activities,_at_Steamboat_Springs_(NBY_273).jpg",
+    "institution": "Wikimedia Commons",
+    "caption": "Postcard titled 'Winter Sports Activities, at Steamboat Springs' (exact location in town not stated in the record).",
+    "date": "1956",
+    "credit": "Curt Teich postcard, Newberry Library collection (NBY 273)",
+    "rights": "Public domain"
+   },
+   {
+    "image": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:36900:36900/full/pct:12.5/0/default.jpg",
+    "page": "https://www.loc.gov/item/2017687059/",
+    "institution": "Library of Congress, Carol M. Highsmith Archive",
+    "caption": "Ski jumpers open the Winter Carnival night show at Howelsen Hill.",
+    "date": "2016",
+    "credit": "Carol M. Highsmith; Gates Frontiers Fund Colorado Collection",
+    "rights": "No known restrictions on publication."
+   },
+   {
+    "image": null,
+    "page": "https://photos.treadofpioneers.org/detail/2256",
+    "institution": "Tread of Pioneers Museum",
+    "caption": "Howelsen Hill during the Winter Carnival.",
+    "date": "February 1947",
+    "credit": "not confirmed",
+    "rights": "All photos property of the Tread of Pioneers Museum. No duplication, reprinting, or use permitted without written consent of the Tread of Pioneers Museum."
+   },
+   {
+    "image": null,
+    "page": "https://photos.treadofpioneers.org/detail/8133",
+    "institution": "Tread of Pioneers Museum",
+    "caption": "Ski jumper in the air at Howelsen Hill with spectators, viewed from near the top of the hill toward town.",
+    "date": "not given",
+    "credit": "Arthur Anderson; Catheryn Lykken",
+    "rights": "All photos property of the Tread of Pioneers Museum. No duplication, reprinting, or use permitted without written consent of the Tread of Pioneers Museum."
+   },
+   {
+    "image": null,
+    "page": "https://digital.denverlibrary.org/nodes/view/1032502",
+    "institution": "Denver Public Library, Western History photographs",
+    "caption": "'The take off, Steamboat Spgs. ski course, Moffat Road' (glass negative; record page could not be opened, site returns a human-verification challenge).",
+    "date": "1916-1923",
+    "credit": "Louis Charles McClure",
+    "rights": "not stated"
+   }
+  ],
+  "sources": [
+   {
+    "title": "The History of Howelsen Hill Ski Area (Bill Fetcher), Colorado Ski History",
+    "url": "https://coloradoskihistory.com/history/open/howelsen.html"
+   },
+   {
+    "title": "Howelsen Hill Ski Area, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Howelsen_Hill_Ski_Area"
+   },
+   {
+    "title": "Karl Hovelsen, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Karl_Hovelsen"
+   },
+   {
+    "title": "Howelsen Hill, History Colorado register listing",
+    "url": "https://www.historycolorado.org/location/howelsen-hill"
+   },
+   {
+    "title": "Library of Congress, Highsmith item 2017687059",
+    "url": "https://www.loc.gov/item/2017687059/"
+   }
+  ]
+ },
+ "crestedbutte": {
+  "name": "Crested Butte Mountain Resort",
+  "opened": "1961",
+  "founders": [
+   "Fred Rice",
+   "Dick Eflin"
+  ],
+  "summary": "Crested Butte Mountain Resort is a ski area on Mount Crested Butte in Gunnison County, Colorado, above the old mining town of Crested Butte. It began in 1960, when Fred Rice and Dick Eflin bought a ranch on the mountain; a Forest Service permit followed the next year, and the area opened on Thanksgiving Day 1961 with a Doppelmayr T-bar and a rope tow. In 1963 it became the second Colorado resort, after Vail, with a gondola: the three-person Silver Queen, replaced by a bubble-covered double chair in 1973. The resort struggled through its first decade before a long period of lift building that added the Twister, Teocalli, Paradise, Keystone, Gold Link and Painter Boy lifts. Surface lifts opened the steep North Face chutes in 1987 and the Headwall in 1991, giving the mountain its reputation for extreme terrain. Triple Peaks, LLC acquired the resort in 2004, and Vail Resorts announced its purchase in June 2018.",
+  "timeline": [
+   {
+    "year": "1960",
+    "event": "Fred Rice and Dick Eflin bought a ranch on Mt. Crested Butte; the Forest Service approved an operating permit the following year.",
+    "source": "https://en.wikipedia.org/wiki/Crested_Butte_Mountain_Resort"
+   },
+   {
+    "year": "1961",
+    "event": "The area opened on Thanksgiving Day with a 2,300-foot Doppelmayr T-bar and a rope tow on the northern flank of the mountain.",
+    "source": "https://coloradoskihistory.com/history/timelines/1960.html"
+   },
+   {
+    "year": "1963",
+    "event": "A 7,500-foot gondola was inaugurated in January and the rope tow gave way to a J-bar. The three-person Silver Queen, built by Carlevaro-Savio, was Colorado's second gondola after Vail's.",
+    "source": "https://coloradoskihistory.com/history/timelines/1960.html"
+   },
+   {
+    "year": "1969",
+    "event": "Riblet built the Twister double chairlift on the west slope to supplement the gondola.",
+    "source": "https://en.wikipedia.org/wiki/Crested_Butte_Mountain_Resort"
+   },
+   {
+    "year": "1973",
+    "event": "A bubble double chairlift replaced the gondola, and the Peachtree double was added at the base.",
+    "source": "https://en.wikipedia.org/wiki/Crested_Butte_Mountain_Resort"
+   },
+   {
+    "year": "1979",
+    "event": "Riblet built the Teocalli double on the north side, and double chairs opened Paradise Bowl and the East River area.",
+    "source": "https://en.wikipedia.org/wiki/Crested_Butte_Mountain_Resort"
+   },
+   {
+    "year": "1982-83",
+    "event": "Poma triple chairs replaced the Keystone double (1982) and opened the Gold Link and Painter Boy terrain (1983).",
+    "source": "https://en.wikipedia.org/wiki/Crested_Butte_Mountain_Resort"
+   },
+   {
+    "year": "1987",
+    "event": "A Poma platter lift began serving the North Face chutes above East River.",
+    "source": "https://en.wikipedia.org/wiki/Crested_Butte_Mountain_Resort"
+   },
+   {
+    "year": "1991-92",
+    "event": "The High Lift T-bar opened the Headwall chutes in 1991, and in 1992 a high-speed quad replaced the Silver Queen bubble double. The first U.S. Extreme Skiing Championships are reported to have been held here in 1992.",
+    "source": "https://en.wikipedia.org/wiki/Crested_Butte_Mountain_Resort"
+   },
+   {
+    "year": "2004",
+    "event": "Triple Peaks, LLC (the Mueller family of Okemo, Vermont) acquired the resort; the Keystone Express was renamed Red Lady Express and the North Face platter was replaced by a T-bar.",
+    "source": "https://en.wikipedia.org/wiki/Crested_Butte_Mountain_Resort"
+   },
+   {
+    "year": "2008-16",
+    "event": "CNL Lifestyle Properties bought the Triple Peaks resorts in 2008 and leased them back; in 2016 CNL sold them to Och-Ziff Capital Management.",
+    "source": "https://en.wikipedia.org/wiki/Crested_Butte_Mountain_Resort"
+   },
+   {
+    "year": "2018",
+    "event": "Vail Resorts announced on June 4 that it would acquire Crested Butte Mountain Resort; the sale is reported to have closed in late September.",
+    "source": "https://en.wikipedia.org/wiki/Crested_Butte_Mountain_Resort"
+   }
+  ],
+  "places": [
+   {
+    "name": "Silver Queen",
+    "note": "Name of the cramped three-person 1963 gondola and of its successors on the main line: a bubble double (1973) and a high-speed quad (1992).",
+    "source": "https://en.wikipedia.org/wiki/Crested_Butte_Mountain_Resort"
+   },
+   {
+    "name": "North Face",
+    "note": "Chutes above East River reached by a platter lift from 1987 and a T-bar from 2004; the core of the resort's extreme terrain.",
+    "source": "https://en.wikipedia.org/wiki/Crested_Butte_Mountain_Resort"
+   },
+   {
+    "name": "High Lift and the Headwall",
+    "note": "1991 Doppelmayr T-bar giving access to the Headwall chutes above Paradise Bowl.",
+    "source": "https://en.wikipedia.org/wiki/Crested_Butte_Mountain_Resort"
+   },
+   {
+    "name": "Twister",
+    "note": "1969 Riblet double serving expert trails on the west slope; it ran only sporadically in later years and was removed from service in 2013.",
+    "source": "https://en.wikipedia.org/wiki/Crested_Butte_Mountain_Resort"
+   },
+   {
+    "name": "Red Lady Express",
+    "note": "The base-area Keystone lift line (double, then 1982 triple, then 1997 high-speed quad), renamed Red Lady Express in 2004.",
+    "source": "https://en.wikipedia.org/wiki/Crested_Butte_Mountain_Resort"
+   },
+   {
+    "name": "Buckley and West Wall",
+    "note": "Site of the original Doppelmayr T-bar training hill; the T-bar was replaced by the West Wall fixed-grip quad in 2005.",
+    "source": "https://en.wikipedia.org/wiki/Crested_Butte_Mountain_Resort"
+   }
+  ],
+  "photos": [
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/Mount_crested_butte_1988.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_crested_butte_1988.jpg",
+    "institution": "Wikimedia Commons",
+    "caption": "Mount Crested Butte and its ski runs in winter.",
+    "date": "January 21, 1988",
+    "credit": "Larry D. Moore",
+    "rights": "CC BY 4.0"
+   },
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Crested_Butte_Ski_Area.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Crested_Butte_Ski_Area.jpg",
+    "institution": "Wikimedia Commons",
+    "caption": "Crested Butte ski area.",
+    "date": "2007",
+    "credit": "Corey Leopold",
+    "rights": "CC BY 2.0"
+   },
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Silver_Queen_Chair%2C_CBMR.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Silver_Queen_Chair,_CBMR.jpg",
+    "institution": "Wikimedia Commons",
+    "caption": "The Silver Queen chairlift looking up at the peak.",
+    "date": "2008",
+    "credit": "Peter from Wellesley",
+    "rights": "CC BY 2.0"
+   },
+   {
+    "image": null,
+    "page": "https://europa.marmot.org/islandora/object/western%3A1376",
+    "institution": "Western Colorado University, Western Historical Photograph Collection (Marmot Digital Repository)",
+    "caption": "Skiers standing in the (gondola?) lift line at Crested Butte.",
+    "date": "circa 1965",
+    "credit": "not confirmed",
+    "rights": "not stated"
+   },
+   {
+    "image": null,
+    "page": "https://europa.marmot.org/islandora/object/western%3A384",
+    "institution": "Western Colorado University, Western Historical Photograph Collection (Marmot Digital Repository)",
+    "caption": "View from a covered ('bubble') chairlift at Crested Butte.",
+    "date": "circa 1970",
+    "credit": "not confirmed",
+    "rights": "not stated"
+   },
+   {
+    "image": null,
+    "page": "https://digital.denverlibrary.org/nodes/view/1132601",
+    "institution": "Denver Public Library, Western History photographs (call no. X-5109)",
+    "caption": "Ski area with Mt. Whetstone at left and Crested Butte in the distance (record page could not be opened).",
+    "date": "1960-1970",
+    "credit": "Muriel Sibell Wolle",
+    "rights": "not stated"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Crested Butte Mountain Resort, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Crested_Butte_Mountain_Resort"
+   },
+   {
+    "title": "1960-1969 timeline, Colorado Ski History",
+    "url": "https://coloradoskihistory.com/history/timelines/1960.html"
+   }
+  ]
+ },
+ "monarch": {
+  "name": "Monarch Mountain",
+  "opened": "1939",
+  "founders": [
+   "Salida Winter Sports Club",
+   "James Kane",
+   "City of Salida"
+  ],
+  "summary": "Monarch Mountain is a ski area on Monarch Pass at the Continental Divide, about twenty miles west of Salida, Colorado. In 1936 James Kane and the Salida Winter Sports Club hauled a truck engine and an oil-derrick gearbox up the pass to drive a rope tow on what is now the Gunbarrel run. The area officially dates from 1939, when the club obtained a Forest Service permit issued to the town of Salida and the Works Progress Administration funded construction with a grant of about $26,000; the first season was 1939-40. Salida sold the area to its manager Ray Berry for $100 in the 1950s. The Berry family added a T-bar and a home-built chairlift, and Elmo Bevington, who took control in 1967-68, built the Breezeway and Garfield double chairs. Later owner Gerald Rogers was prosecuted for fraud and the area went through bankruptcy in the 1980s. PowderMonarch LLC, a group led by Bob Nicolls, bought Monarch in 2002 and opened the No Name Basin expansion for the 2025-26 season.",
+  "timeline": [
+   {
+    "year": "1936",
+    "event": "James Kane and the Salida Winter Sports Club powered a rope tow with a Chevrolet truck engine and an old oil-derrick gearbox on what is now Gunbarrel.",
+    "source": "https://en.wikipedia.org/wiki/Monarch_Mountain_(ski_area)"
+   },
+   {
+    "year": "1939",
+    "event": "The Forest Service issued a permit to the town of Salida, with the Winter Sports Club as operator, and the WPA granted about $26,000 for construction. In the first season, 1939-40, 64 season passes were sold at $1 each.",
+    "source": "https://coloradoskihistory.com/areahistory/monarch.html"
+   },
+   {
+    "year": "1951 or 1955",
+    "event": "Salida sold the ski area to Ray Berry, its manager, for $100. Monarch's own history dates the sale to 1955; Colorado Ski History says Ray and Josephine Berry bought it by 1951.",
+    "source": "https://skimonarch.com/our-history/"
+   },
+   {
+    "year": "1957",
+    "event": "A used Constam T-bar, from the defunct Tenderfoot area near Cripple Creek and Victor, was installed on log A-frame towers; the Little Joe and Freeway trails were cut. (Colorado Ski History dates the T-bar to 1961.)",
+    "source": "https://skimonarch.com/our-history/"
+   },
+   {
+    "year": "1960",
+    "event": "The first chairlift, built by Texan Gus Irvin from oil-field scrap steel, was installed on the present Garfield line after a near-disastrous load test; the area then opened full time.",
+    "source": "https://skimonarch.com/our-history/"
+   },
+   {
+    "year": "1967-68",
+    "event": "Elmo Bevington took control (1967 per Colorado Ski History, 1968 per Monarch) and built the Breezeway double chair in 1968 and a new Garfield double in 1969.",
+    "source": "https://skimonarch.com/our-history/"
+   },
+   {
+    "year": "1979",
+    "event": "Westlake Mortgage and Investment Corporation, represented by Gerald Rogers, bought Monarch; the Panorama double chair was added, the lodge doubled and the skiable acreage roughly doubled.",
+    "source": "https://skimonarch.com/our-history/"
+   },
+   {
+    "year": "1981",
+    "event": "The Tumbelina double chair replaced the old Poma lift.",
+    "source": "https://skimonarch.com/our-history/"
+   },
+   {
+    "year": "1985-90",
+    "event": "With Rogers facing federal fraud charges, Monarch went into bankruptcy (Colorado Ski History dates the Chapter 11 filing to July 1985, Monarch to 1987); a creditor, the 7th Elect Church, acquired it, and after emerging in 1990 it was sold to Japanese businessman Hidiuki Nakamura. Snowcat skiing began in the 1990 season.",
+    "source": "https://coloradoskihistory.com/areahistory/monarch.html"
+   },
+   {
+    "year": "1996",
+    "event": "Nakamura sold Monarch to Goodwin Gaw; the Pioneer quad chairlift was installed in summer 1999 during his ownership.",
+    "source": "https://skimonarch.com/our-history/"
+   },
+   {
+    "year": "2002",
+    "event": "PowderMonarch LLC, a group of individuals led by Bob Nicolls, bought the area from Gaw, reportedly for $5.5 million.",
+    "source": "https://skimonarch.com/our-history/"
+   },
+   {
+    "year": "2006",
+    "event": "Mirkwood Basin, 130 acres of hike-to terrain with a 650-foot drop beside the Breezeway lift, was opened.",
+    "source": "https://coloradoskihistory.com/areahistory/monarch.html"
+   },
+   {
+    "year": "2012",
+    "event": "A 16,000-square-foot expansion of the base lodge began after the Forest Service accepted the master development plan in 2011.",
+    "source": "https://skimonarch.com/our-history/"
+   },
+   {
+    "year": "2022",
+    "event": "In October Monarch bought the Monarch Crest property and scenic tramway at the top of Monarch Pass.",
+    "source": "https://skimonarch.com/our-history/"
+   },
+   {
+    "year": "2024-26",
+    "event": "The Forest Service approved expansion into No Name Basin on July 8, 2024; the 377-acre project, with a fixed-grip chairlift and ten trails on the west side of the Divide, opened for the 2025-26 season.",
+    "source": "https://skimonarch.com/our-history/"
+   }
+  ],
+  "places": [
+   {
+    "name": "Gunbarrel",
+    "note": "The first run, a steep expert trail originally cut only half its present length and once nicknamed 'Bloody Ridge'; the original rope-tow cabin still stands at its base.",
+    "source": "https://en.wikipedia.org/wiki/Monarch_Mountain_(ski_area)"
+   },
+   {
+    "name": "Inn Ferno",
+    "note": "Nickname of the first 30-by-30-foot log day lodge near the Snowflake run, a play on the name of Salida mayor Claude Ferno; it had no running water or electricity.",
+    "source": "https://skimonarch.com/our-history/"
+   },
+   {
+    "name": "Garfield lift",
+    "note": "Line of the first chairlift (1960), replaced by a Hall double in 1969; it shares its name with the old mining town of Garfield three miles east, largely owned by Elmo Bevington.",
+    "source": "https://skimonarch.com/original-garfield/"
+   },
+   {
+    "name": "Breezeway",
+    "note": "Double chair built in 1968 that greatly enlarged the ski area; its original motor drive was replaced in 2014.",
+    "source": "https://skimonarch.com/our-history/"
+   },
+   {
+    "name": "Mirkwood Basin",
+    "note": "Hike-to extreme-terrain area opened in 2006.",
+    "source": "https://en.wikipedia.org/wiki/Monarch_Mountain_(ski_area)"
+   },
+   {
+    "name": "Monarch name",
+    "note": "The ski area is named for Monarch Pass and Monarch Mountain, themselves named for the 19th-century town of Monarch.",
+    "source": "https://en.wikipedia.org/wiki/Monarch_Mountain_(ski_area)"
+   }
+  ],
+  "photos": [
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/MonarchSkiAreaLodge.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:MonarchSkiAreaLodge.JPG",
+    "institution": "Wikimedia Commons",
+    "caption": "Monarch Ski Area lodge during the 1991-92 season.",
+    "date": "winter 1991-92",
+    "credit": "Xnatedawgx",
+    "rights": "CC BY-SA 3.0"
+   },
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Monarch_Ski_Resort.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Monarch_Ski_Resort.jpg",
+    "institution": "Wikimedia Commons",
+    "caption": "Monarch ski area outside Salida.",
+    "date": "not given",
+    "credit": "EpicV27",
+    "rights": "CC BY-SA 4.0"
+   },
+   {
+    "image": null,
+    "page": "https://islandora.marmot.org/islandora/object/salida%3A1501",
+    "institution": "Salida Regional Library, Salida Museum Negatives Collection (Marmot Digital Repository)",
+    "caption": "'Heading into Gunbarrel Run at Monarch Ski Resort' (record seen via search only).",
+    "date": "not given",
+    "credit": "not given",
+    "rights": "not stated"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Our History, Monarch Mountain",
+    "url": "https://skimonarch.com/our-history/"
+   },
+   {
+    "title": "Original Garfield, Monarch Mountain",
+    "url": "https://skimonarch.com/original-garfield/"
+   },
+   {
+    "title": "History of Monarch Ski and Snowboard Area, Colorado Ski History",
+    "url": "https://coloradoskihistory.com/areahistory/monarch.html"
+   },
+   {
+    "title": "Monarch Mountain (ski area), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Monarch_Mountain_(ski_area)"
+   }
+  ]
+ },
+ "powderhorn": {
+  "name": "Powderhorn (Grand Mesa)",
+  "opened": "1966",
+  "founders": [
+   "Colorado Grand Mesa Ski Corporation",
+   "Grand Mesa Ski Club (Jack Force, Jerry Pesman, Frank Kreps)"
+  ],
+  "summary": "Powderhorn Mountain Resort is a ski area on the north side of the Grand Mesa near the community of Mesa, Colorado, about 45 minutes east of Grand Junction. Skiing on the mesa started with a rope tow at Land's End, and a Grand Junction ski club later ran the small Mesa Creek area, now remembered as 'Old Powderhorn'. Club members and Forest Service staff began surveying a larger site two miles below in 1958. The Colorado Grand Mesa Ski Corporation secured a $380,000 Small Business Administration loan in 1964, built a Riblet double chairlift in summer 1966 and opened that winter. A second double chair created the West End in the early 1970s. Texan Jim Scott bought the area in 1986 and added a quad chair, but it fell into bankruptcy in 1990 and passed through several owners. Andy Daly and Tom and Kent Gart bought Powderhorn at auction in 2011 and built the Flat Top Flyer high-speed quad in 2015.",
+  "timeline": [
+   {
+    "year": "1930s-40s",
+    "event": "Skiing on the Grand Mesa began with a rope tow at Land's End (1930s per Colorado Ski History; Wikipedia says the 1940s).",
+    "source": "https://coloradoskihistory.com/areahistory/powderhorn.html"
+   },
+   {
+    "year": "1940-61",
+    "event": "The Mesa Creek area was run by the Grand Junction ski club; Colorado Ski History gives its dates as 1940-1966, though other accounts start it after World War II or in the 1950s. Its tows were upgraded to Poma lifts in 1956 and 1961 (the Lions Lift).",
+    "source": "https://coloradoskihistory.com/lost/mesacreek.html"
+   },
+   {
+    "year": "1958",
+    "event": "Survey tours of the Powderhorn site began; club members, Forest Service staff and outside evaluators Gordy Wren and Whip Jones all recommended development.",
+    "source": "https://coloradoskihistory.com/areahistory/powderhorn.html"
+   },
+   {
+    "year": "1964",
+    "event": "In March the Small Business Administration issued a $380,000 loan to the Colorado Grand Mesa Ski Corporation, which also sold 225,000 shares at a dollar each.",
+    "source": "https://coloradoskihistory.com/areahistory/powderhorn.html"
+   },
+   {
+    "year": "1966",
+    "event": "A Riblet double chairlift was built over the summer and Powderhorn opened for the winter with the double chair, Poma lifts and a two-story lodge; a Denver Post preview gave Thanksgiving as the opening. The first season drew 21,000 skiers and lost $57,000. Mesa Creek closed.",
+    "source": "https://coloradoskihistory.com/history/timelines/1960.html"
+   },
+   {
+    "year": "1972",
+    "event": "The West End double chairlift was installed, doubling the terrain.",
+    "source": "https://en.wikipedia.org/wiki/Powderhorn_Resort"
+   },
+   {
+    "year": "1986",
+    "event": "Powderhorn was sold to Jim Scott of Texas for $2 million; snowmaking began, and a Poma quad chair and the EZ Rider beginner double followed for 1987-88.",
+    "source": "https://coloradoskihistory.com/areahistory/powderhorn.html"
+   },
+   {
+    "year": "1988",
+    "event": "The name was changed from Powderhorn Ski Area to Powderhorn Resort.",
+    "source": "https://en.wikipedia.org/wiki/Powderhorn_Resort"
+   },
+   {
+    "year": "1990-91",
+    "event": "The resort entered Chapter 11 bankruptcy in Dallas; a 1990 court decision returned operating rights to the Grand Mesa Ski Corporation and its 400-plus shareholders, and a $6.25 million purchase by Japan's Marufuku Group, approved in 1991, fell through.",
+    "source": "https://coloradoskihistory.com/areahistory/powderhorn.html"
+   },
+   {
+    "year": "1995",
+    "event": "Telluride land developer Ted Martin bought the resort in October.",
+    "source": "https://coloradoskihistory.com/areahistory/powderhorn.html"
+   },
+   {
+    "year": "1998",
+    "event": "Martin sold in November to the High West Group of Ridgway, Colorado; Wikipedia names the new owners as Steve Bailey and Dean Skalla.",
+    "source": "https://coloradoskihistory.com/areahistory/powderhorn.html"
+   },
+   {
+    "year": "2011",
+    "event": "Bailey put the resort up for auction on August 4; Andy Daly, former president of Vail Resorts, and partners Tom and Kent Gart bought it for $1.4 million and invested $800,000 in upgrades.",
+    "source": "https://en.wikipedia.org/wiki/Powderhorn_Resort"
+   },
+   {
+    "year": "2015",
+    "event": "Construction began in June on the high-speed quad later named the Flat Top Flyer, and lift-served mountain bike trails opened.",
+    "source": "https://en.wikipedia.org/wiki/Powderhorn_Resort"
+   },
+   {
+    "year": "2025-26",
+    "event": "In September 2025 Powderhorn announced that the 1972 West End double would be replaced by a high-speed quad, the Wild West Express, planned for installation in summer 2026 and service by December 2026.",
+    "source": "https://en.wikipedia.org/wiki/Powderhorn_Resort"
+   }
+  ],
+  "places": [
+   {
+    "name": "Mesa Creek ('Old Powderhorn')",
+    "note": "Club-run predecessor area above the present resort; it closed when Powderhorn was developed and its runs are still skied by tourers.",
+    "source": "https://coloradoskihistory.com/lost/mesacreek.html"
+   },
+   {
+    "name": "Lions Lift",
+    "note": "Poma lift installed at Mesa Creek in 1961, later moved to Powderhorn and removed in 2005.",
+    "source": "https://coloradoskihistory.com/lost/mesacreek.html"
+   },
+   {
+    "name": "West End",
+    "note": "West-side terrain, noted for glade skiing, opened by the second double chair in 1972.",
+    "source": "https://coloradoskihistory.com/areahistory/powderhorn.html"
+   },
+   {
+    "name": "Take Four",
+    "note": "The fixed-grip Poma quad installed for 1987-88 that replaced the original Riblet double as the main lift.",
+    "source": "https://coloradoskihistory.com/areahistory/powderhorn.html"
+   },
+   {
+    "name": "Flat Top Flyer",
+    "note": "High-speed detachable quad begun in 2015; the name echoes the Grand Mesa, described as the world's largest flat-top mountain.",
+    "source": "https://en.wikipedia.org/wiki/Powderhorn_Resort"
+   },
+   {
+    "name": "Land's End",
+    "note": "Area on the Grand Mesa where the first rope tow operated.",
+    "source": "https://coloradoskihistory.com/areahistory/powderhorn.html"
+   }
+  ],
+  "photos": [
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Powderhorn_Mountain_Resort.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Powderhorn_Mountain_Resort.JPG",
+    "institution": "Wikimedia Commons",
+    "caption": "Entrance sign of Powderhorn Mountain Resort, Mesa County (modern; no historic image with a confirmed URL was found).",
+    "date": "2021",
+    "credit": "Jeffrey Beall",
+    "rights": "CC BY 4.0"
+   },
+   {
+    "image": null,
+    "page": "https://digital.denverlibrary.org/nodes/view/1764947",
+    "institution": "Denver Public Library, Western History",
+    "caption": "Record titled 'Powderhorn Mountain'; subject and date not confirmed (record page could not be opened).",
+    "date": "not given",
+    "credit": "not given",
+    "rights": "not stated"
+   }
+  ],
+  "sources": [
+   {
+    "title": "History of Powderhorn Ski Area, Colorado Ski History",
+    "url": "https://coloradoskihistory.com/areahistory/powderhorn.html"
+   },
+   {
+    "title": "Mesa Creek Ski Area, Colorado Ski History",
+    "url": "https://coloradoskihistory.com/lost/mesacreek.html"
+   },
+   {
+    "title": "1960-1969 timeline, Colorado Ski History",
+    "url": "https://coloradoskihistory.com/history/timelines/1960.html"
+   },
+   {
+    "title": "Powderhorn Resort, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Powderhorn_Resort"
+   }
+  ]
  }
 }
