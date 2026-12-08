@@ -806,5 +806,61 @@
 "kind": "trail",
 "item": "Woodwinds Traverse",
 "diff": "g"
+},
+{
+"t": "2026-12-08T14:39:08.982252-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Spring Catwalk",
+"diff": "g"
+},
+{
+"t": "2026-12-08T14:39:08.982252-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Born Free - Lower Middle",
+"diff": "b"
+},
+{
+"t": "2026-12-08T14:39:08.982252-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Look Ma",
+"diff": "k"
+},
+{
+"t": "2026-12-08T14:39:08.982252-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "The Skipper",
+"diff": "k"
+},
+{
+"t": "2026-12-08T14:39:08.982252-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Windows Road",
+"diff": "k"
+},
+{
+"t": "2026-12-08T14:39:08.982252-07:00",
+"resort": "purgatory",
+"rname": "Purgatory",
+"kind": "trail",
+"item": "Sheol",
+"diff": "k"
+},
+{
+"t": "2026-12-08T14:39:08.982252-07:00",
+"resort": "purgatory",
+"rname": "Purgatory",
+"kind": "trail",
+"item": "Tribulation",
+"diff": "k"
 }
 ]
