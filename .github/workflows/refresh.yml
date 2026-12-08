@@ -6,21 +6,28 @@ on:
         description: Send a test phone alert
         type: boolean
         default: false
+      mode:
+        description: refresh, or relay (only keeps the hourly chain alive overnight)
+        type: string
+        default: refresh
   schedule:
-    # GitHub starts scheduled runs late (hours, at times) and can skip one, so ask several times:
-    # every half hour from 4:07 am to 4:37 pm MST. That also keeps trail-opening alerts prompt.
-    - cron: "7,37 11-23 * * *"
-concurrency:
-  group: refresh
-  cancel-in-progress: false
+    # GitHub starts this repository's scheduled runs many hours late, so the timing does not rely on them.
+    # Each run ends with a "next" job that waits for the next half-hour slot and starts the following run.
+    # These cron lines only restart that chain if it ever breaks.
+    - cron: "37 11-23/3 * * *"
 permissions:
+  actions: write
   contents: write
   issues: write
   pages: write
   id-token: write
 jobs:
   refresh:
+    if: inputs.mode != 'relay'
     runs-on: ubuntu-latest
+    concurrency:
+      group: refresh
+      cancel-in-progress: false
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
@@ -71,3 +78,30 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+  next:
+    # Keeps the page updating on time without GitHub's scheduler: wait for the next slot
+    # (:07 and :37 past the hour, 4:07 am to 4:37 pm MST), then start the next run.
+    # A newer run cancels an older waiting one, so there is only ever one chain.
+    needs: refresh
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    concurrency:
+      group: chain
+      cancel-in-progress: true
+    steps:
+      - name: Wait for the next slot, then start the next run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          read -r WAIT MODE <<< "$(python3 - <<'PY'
+          import datetime as d
+          now=d.datetime.now(d.timezone.utc); t=(now+d.timedelta(minutes=15)).replace(second=0,microsecond=0)
+          while not (t.minute in (7,37) and 11<=t.hour<=23): t+=d.timedelta(minutes=1)
+          wait=int((t-now).total_seconds()); cap=5*3600
+          print(min(wait,cap), 'refresh' if wait<=cap else 'relay')
+          PY
+          )"
+          echo "waiting $WAIT seconds, then starting a $MODE run"
+          sleep "$WAIT"
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/refresh.yml/dispatches" -f ref=main -f "inputs[mode]=$MODE"
