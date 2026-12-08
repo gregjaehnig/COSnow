@@ -3,6 +3,12 @@ import json,html,os,re
 from passes import of,PL
 esc=html.escape
 H=json.load(open('content/history.json')) if os.path.exists('content/history.json') else {}
+# extra openly licensed photos found later; shown after a resort's other embedded photos unless marked lead
+X=json.load(open('content/history_photos_extra.json')) if os.path.exists('content/history_photos_extra.json') else {}
+for k,ps in X.items():
+    if k in H:
+        old=H[k].get('photos',[])
+        H[k]['photos']=[p for p in ps if p.get('lead')]+[p for p in old if p.get('image')]+[p for p in ps if not p.get('lead')]+[p for p in old if not p.get('image')]
 def host(u): return re.sub(r'^www\.','',re.sub(r'^https?://([^/]+).*',r'\1',u or ''))
 def ref(u,refs):
     if not u: return ''
