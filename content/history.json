@@ -2820,5 +2820,751 @@
     "url": "https://en.wikipedia.org/wiki/Powderhorn_Resort"
    }
   ]
+ },
+ "telluride": {
+  "name": "Telluride",
+  "opened": "1972",
+  "founders": [
+   "Joseph T. Zoline"
+  ],
+  "summary": "Telluride Ski Resort occupies the mountain between the former mining town of Telluride and the purpose-built community of Mountain Village in the northwestern San Juan Mountains of Colorado. Telluride was founded in 1878 as a mining camp and had declined sharply by the 1950s and 1960s. Businessman Joseph T. Zoline bought two ranches on the mountain in 1968, engaged French Olympic skier Emile Allais to help lay out the terrain, and opened the ski area on December 22, 1972 with five lifts and a day lodge. Ron Allred and Jim Wells of the Benchmark companies bought the area in 1978 and oversaw snowmaking, the creation of Mountain Village, a regional airport and the free gondola that links the two towns, which opened in 1996. Later owners added Prospect Bowl in 2001-02, Black Iron Bowl in 2007-08 and Revelation Bowl in 2008. The resort has been owned by Chuck Horning since 2004 and today reports more than 2,000 skiable acres.",
+  "timeline": [
+   {
+    "year": "1878",
+    "event": "The town of Telluride was founded as a mining camp, originally under the name Columbia.",
+    "source": "https://coloradoskihistory.com/areahistory/telluride.html"
+   },
+   {
+    "year": "1968",
+    "event": "Joseph T. Zoline bought two ranches on the mountain, Adams Ranch and Gorrono Ranch, and began planning a ski area with French Olympic skier Emile Allais as a design consultant.",
+    "source": "https://en.wikipedia.org/wiki/Telluride_Ski_Resort"
+   },
+   {
+    "year": "1972",
+    "event": "Telluride Ski Area officially opened on December 22, 1972 with five chairlifts and a day lodge; all of the first lifts were on the Mountain Village side.",
+    "source": "https://en.wikipedia.org/wiki/Telluride_Ski_Resort"
+   },
+   {
+    "year": "1975",
+    "event": "The Coonskin lift was installed, giving the first lift link between the town of Telluride and the ski area.",
+    "source": "https://coloradoskihistory.com/areahistory/telluride.html"
+   },
+   {
+    "year": "1978",
+    "event": "Ron Allred and Jim Wells of the Benchmark companies in Avon, Colorado bought the ski area from Zoline. (ColoradoSkiHistory.com places the sale in the early 1980s.)",
+    "source": "https://en.wikipedia.org/wiki/Telluride_Ski_Resort"
+   },
+   {
+    "year": "1981",
+    "event": "The resort installed its first snowmaking system for the 1981-82 season, following a very dry Colorado winter the year before.",
+    "source": "https://coloradoskihistory.com/areahistory/telluride.html"
+   },
+   {
+    "year": "1985",
+    "event": "Two triple chairs (Lifts 4 and 9) were built and an older double relocated to become the Oak Street lift, a $3.5 million project adding about 180 acres; the first high-speed quad followed the next summer. The Plunge and neighbouring front-face runs date from this mid-1980s period.",
+    "source": "https://coloradoskihistory.com/areahistory/telluride.html"
+   },
+   {
+    "year": "1987",
+    "event": "Mountain Village was founded at the base of the ski area's west side; it was incorporated as a home rule municipality in 1995.",
+    "source": "https://en.wikipedia.org/wiki/Telluride_Ski_Resort"
+   },
+   {
+    "year": "1996",
+    "event": "The free gondola connecting Telluride, the ridge and Mountain Village opened on December 20, 1996, built as public transportation and partly financed by the Mountain Village Metro District.",
+    "source": "https://en.wikipedia.org/wiki/Telluride_Ski_Resort"
+   },
+   {
+    "year": "1999",
+    "event": "Hideo \"Joe\" Morita became a part-owner and the Village and Palmyra express quads were installed; by March 2001 Morita held 100 percent of Telluride Ski and Golf.",
+    "source": "https://coloradoskihistory.com/areahistory/telluride.html"
+   },
+   {
+    "year": "2001",
+    "event": "The Prospect Bowl expansion opened in stages between 2000 and 2002, adding 733 acres and three new express quads.",
+    "source": "https://en.wikipedia.org/wiki/Telluride_Ski_Resort"
+   },
+   {
+    "year": "2004",
+    "event": "Ownership passed in February 2004 to Chuck Horning, a real estate investor from Newport Beach, California.",
+    "source": "https://en.wikipedia.org/wiki/Telluride_Ski_Resort"
+   },
+   {
+    "year": "2007",
+    "event": "Black Iron Bowl opened for winter 2007-08, and Palmyra Peak and several Gold Hill Chutes opened to the public in January 2008; Revelation Bowl followed the next winter with a fixed-grip quad installed in summer 2008.",
+    "source": "https://en.wikipedia.org/wiki/Telluride_Ski_Resort"
+   },
+   {
+    "year": "2025",
+    "event": "The resort was shut down from December 27, 2025 to January 8, 2026 because of a ski patrol strike.",
+    "source": "https://en.wikipedia.org/wiki/Telluride_Ski_Resort"
+   }
+  ],
+  "places": [
+   {
+    "name": "The Plunge",
+    "note": "Steep front-face run above the town of Telluride, formally created in the mid-1980s along with neighbouring Kant-Mak-M and Mammoth.",
+    "source": "https://en.wikipedia.org/wiki/Telluride_Ski_Resort"
+   },
+   {
+    "name": "Gorrono Basin / Gorrono Ranch",
+    "note": "Named for one of the two ranches Zoline bought in 1968; the basin's lifts serve much of the resort's intermediate terrain.",
+    "source": "https://coloradoskihistory.com/areahistory/telluride.html"
+   },
+   {
+    "name": "Coonskin lift",
+    "note": "Installed in 1975, it was the first lift to connect the town of Telluride with the ski area, which had opened with lifts only on the Mountain Village side.",
+    "source": "https://coloradoskihistory.com/areahistory/telluride.html"
+   },
+   {
+    "name": "Telluride-Mountain Village Gondola",
+    "note": "Free public-transit gondola opened December 20, 1996; conceived by Ron Allred in the early 1980s and written into the master plan in 1986.",
+    "source": "https://coloradoskihistory.com/areahistory/telluride.html"
+   },
+   {
+    "name": "Prospect Bowl",
+    "note": "Expansion of 733 acres opened between 2000 and 2002 that nearly doubled the skiable terrain.",
+    "source": "https://en.wikipedia.org/wiki/Telluride_Ski_Resort"
+   },
+   {
+    "name": "Revelation Bowl",
+    "note": "Northeast-facing bowl on the back side of Gold Hill, opened in 2008 and served by a fixed-grip quad.",
+    "source": "https://en.wikipedia.org/wiki/Telluride_Ski_Resort"
+   },
+   {
+    "name": "Palmyra Peak and Black Iron Bowl",
+    "note": "Hike-to terrain adjacent to Prospect Bowl opened to the public in the 2007-08 season.",
+    "source": "https://en.wikipedia.org/wiki/Telluride_Ski_Resort"
+   },
+   {
+    "name": "Galloping Goose",
+    "note": "The resort's longest run at 4.6 miles.",
+    "source": "https://en.wikipedia.org/wiki/Telluride_Ski_Resort"
+   }
+  ],
+  "photos": [
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/AERIAL_VIEW_OF_TELLURIDE_SHOWING_NEWLY-CUT_SKI_TRAILS_%28IN_RIGHT_FOREGROUND_-_NARA_-_543746.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:AERIAL_VIEW_OF_TELLURIDE_SHOWING_NEWLY-CUT_SKI_TRAILS_(IN_RIGHT_FOREGROUND_-_NARA_-_543746.jpg",
+    "institution": "U.S. National Archives and Records Administration (via Wikimedia Commons)",
+    "caption": "Aerial view of Telluride showing newly-cut ski trails in the right foreground, months before the ski area opened.",
+    "date": "May 1972",
+    "credit": "Bill Gillette; Environmental Protection Agency records (DOCUMERICA), National Archives at College Park, NARA 543746",
+    "rights": "Public domain"
+   },
+   {
+    "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c30000/3c30400/3c30484r.jpg",
+    "page": "https://www.loc.gov/pictures/item/2017743134/",
+    "institution": "Library of Congress, Prints & Photographs Division",
+    "caption": "Ore being brought down from the gold mine by truck, Telluride, Colorado (mining-era Telluride, before the ski area).",
+    "date": "September 1940",
+    "credit": "Russell Lee; Farm Security Administration/Office of War Information Black-and-White Negatives",
+    "rights": "No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs http://www.loc.gov/rr/print/res/071_fsab.html"
+   },
+   {
+    "image": "https://tile.loc.gov/storage-services/service/pnp/cph/3a10000/3a19000/3a19500/3a19584r.jpg",
+    "page": "https://www.loc.gov/pictures/item/2012649628/",
+    "institution": "Library of Congress, Prints & Photographs Division",
+    "caption": "\"Gambling, Telluride, Colorado\": men playing cards and other games in a Telluride saloon (mining-era town).",
+    "date": "between ca. 1910 and ca. 1920",
+    "credit": "Byers photo; J. C. Anderson & Co.",
+    "rights": "No known restrictions on publication."
+   },
+   {
+    "image": null,
+    "page": "https://snowsportsmuseum.org/hall-of-fame/bill-mahoney/",
+    "institution": "Colorado Snowsports Museum and Hall of Fame",
+    "caption": "Hall of Fame portrait of Bill Mahoney, Telluride local who championed a ski area and became its first mountain manager in 1972.",
+    "date": "undated",
+    "credit": "Colorado Snowsports Hall of Fame, Class of 1997",
+    "rights": "not stated (site footer: ©2025 Colorado Snowsports Museum)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Telluride Ski Resort - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Telluride_Ski_Resort"
+   },
+   {
+    "title": "The History of Telluride Ski Area - ColoradoSkiHistory.com",
+    "url": "https://coloradoskihistory.com/areahistory/telluride.html"
+   },
+   {
+    "title": "Joseph T. Zoline - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Joseph_T._Zoline"
+   },
+   {
+    "title": "Telluride - Colorado Encyclopedia",
+    "url": "https://coloradoencyclopedia.org/article/telluride"
+   },
+   {
+    "title": "Bill Mahoney - Colorado Snowsports Hall of Fame",
+    "url": "https://snowsportsmuseum.org/hall-of-fame/bill-mahoney/"
+   },
+   {
+    "title": "Ron Allred - Colorado Snowsports Hall of Fame",
+    "url": "https://snowsportsmuseum.org/hall-of-fame/ron-allred/"
+   },
+   {
+    "title": "Library of Congress Prints & Photographs: Telluride search",
+    "url": "https://www.loc.gov/pictures/search/?q=telluride%20colorado"
+   }
+  ]
+ },
+ "purgatory": {
+  "name": "Purgatory (Durango Mountain Resort)",
+  "opened": "1965",
+  "founders": [
+   "Chester \"Chet\" Anderson",
+   "Ray Duncan"
+  ],
+  "summary": "Purgatory Resort is a ski area in the San Juan Mountains of southwest Colorado, about 25 miles north of Durango on U.S. 550. It was conceived by Chet Anderson, a U.S. Forest Service employee, and Ray Duncan, whose family was in the oil business; after snow-depth studies they chose Hermosa Park, announced plans in January 1965 and opened on December 4, 1965 with one Riblet double chairlift, about 1,500 vertical feet and a handful of trails. The Durango Ski Corporation ran the area under Duncan, with Anderson as general manager. Lifts and terrain were added steadily through the 1970s and 1980s, including the Legends area in 1985, and the first high-speed quad arrived in 1995 after a financial crisis in 1993. In 2000 the resort was sold to Chuck Cobb and Gary Engle and renamed Durango Mountain Resort; James Coleman bought it in 2015 and restored the Purgatory name. Its name comes from Purgatory Creek, which runs through the base area.",
+  "timeline": [
+   {
+    "year": "1965",
+    "event": "Plans for a ski area at Hermosa Park were made public in January; construction went ahead through a cold, wet summer and the area opened on December 4, 1965 with one Riblet double chair and adult tickets at $4.50.",
+    "source": "https://coloradoskihistory.com/areahistory/durango.html"
+   },
+   {
+    "year": "1965",
+    "event": "Anderson and Duncan formed the Durango Ski Corporation in December 1965, with Duncan heading the company and Anderson as general manager; about $70,000 in stock was offered to Durango residents.",
+    "source": "https://coloradoskihistory.com/areahistory/durango.html"
+   },
+   {
+    "year": "1966",
+    "event": "The grand opening was held on January 8, 1966, attended by Governor John Love; his wife Ann Love christened the chairlift.",
+    "source": "https://coloradoskihistory.com/areahistory/durango.html"
+   },
+   {
+    "year": "1969",
+    "event": "Riblet returned to install the Engineer double chair, serving additional beginner and intermediate terrain.",
+    "source": "https://coloradoskihistory.com/areahistory/durango.html"
+   },
+   {
+    "year": "1976",
+    "event": "The Twilight lift was built from the base to the bottom of the Engineer lift, and on-site condominiums and homes came into use.",
+    "source": "https://coloradoskihistory.com/areahistory/durango.html"
+   },
+   {
+    "year": "1980",
+    "event": "More expert terrain was cut and the Grizzly lift installed on the ridge west of Engineer.",
+    "source": "https://coloradoskihistory.com/areahistory/durango.html"
+   },
+   {
+    "year": "1982",
+    "event": "Poma installed the Needles chair parallel to the original double, the Graduate lift opened in the Columbine learning area, and Dick Peterson of Vail Associates became general manager.",
+    "source": "https://coloradoskihistory.com/areahistory/durango.html"
+   },
+   {
+    "year": "1985",
+    "event": "The Legends terrain opened with a new Poma triple chair, adding mogul and gladed runs for experts.",
+    "source": "https://coloradoskihistory.com/areahistory/durango.html"
+   },
+   {
+    "year": "1993",
+    "event": "Norwest Bank of Denver declined to fund the 1993-94 season; operations continued after Ray Duncan personally guaranteed the credit, and Vernon Greco was brought in to manage the resort.",
+    "source": "https://coloradoskihistory.com/areahistory/durango.html"
+   },
+   {
+    "year": "1995",
+    "event": "With skier numbers recovering, Doppelmayr installed the Hermosa Park Express, the resort's first high-speed quad, and snowmaking was expanded.",
+    "source": "https://coloradoskihistory.com/areahistory/durango.html"
+   },
+   {
+    "year": "2000",
+    "event": "The ski area was sold to Chuck Cobb and Gary Engle, with the Duncan family keeping a 20 percent stake; it was renamed Durango Mountain Resort and the original Riblet double was replaced by a six-seat express lift.",
+    "source": "https://coloradoskihistory.com/areahistory/durango.html"
+   },
+   {
+    "year": "2015",
+    "event": "James Coleman bought the resort and restored the original Purgatory name.",
+    "source": "https://en.wikipedia.org/wiki/Purgatory_Resort"
+   }
+  ],
+  "places": [
+   {
+    "name": "Purgatory Creek",
+    "note": "The creek through the base area gives the resort its name; ColoradoSkiHistory.com links the wider place-name to the Spanish \"Rio de las Animas Perdidas en Purgatorio\" tradition for the Animas River.",
+    "source": "https://en.wikipedia.org/wiki/Purgatory_Resort"
+   },
+   {
+    "name": "Chet's and Ray's Ridge",
+    "note": "Trails named for founders Chet Anderson and Ray Duncan.",
+    "source": "https://en.wikipedia.org/wiki/Purgatory_Resort"
+   },
+   {
+    "name": "Angel's Tread, Demon, Styx, Nirvana",
+    "note": "Because of the Purgatory name, many trails carry names drawn from Christianity and other belief systems.",
+    "source": "https://en.wikipedia.org/wiki/Purgatory_Resort"
+   },
+   {
+    "name": "Hermosa Park",
+    "note": "The site chosen for the ski area after snow-depth studies; the 1995 Hermosa Park Express was the resort's first high-speed quad.",
+    "source": "https://coloradoskihistory.com/areahistory/durango.html"
+   },
+   {
+    "name": "Legends",
+    "note": "Expert area of moguls and glades opened in 1985 with a Poma triple chair; runs include Paul's Park, Elliott's and Blackburn Bash.",
+    "source": "https://coloradoskihistory.com/areahistory/durango.html"
+   },
+   {
+    "name": "Engineer",
+    "note": "Second chairlift on the mountain, a Riblet double installed in 1969.",
+    "source": "https://coloradoskihistory.com/areahistory/durango.html"
+   },
+   {
+    "name": "Columbine learning area",
+    "note": "Beginner area below the main base, developed from 1982 with the Graduate chairlift.",
+    "source": "https://coloradoskihistory.com/areahistory/durango.html"
+   }
+  ],
+  "photos": [
+   {
+    "image": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b26000/8b26300/8b26332r.jpg",
+    "page": "https://www.loc.gov/pictures/item/2017787929/",
+    "institution": "Library of Congress, Prints & Photographs Division",
+    "caption": "Residential district of Durango, Colorado, the resort's home town, 25 years before Purgatory opened (context photo, not of the ski area).",
+    "date": "September 1940",
+    "credit": "Russell Lee; Farm Security Administration/Office of War Information Black-and-White Negatives",
+    "rights": "No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs http://www.loc.gov/rr/print/res/071_fsab.html"
+   },
+   {
+    "image": null,
+    "page": "https://snowsportsmuseum.org/hall-of-fame/ray-duncan/",
+    "institution": "Colorado Snowsports Museum and Hall of Fame",
+    "caption": "Hall of Fame portrait of Purgatory co-founder Ray Duncan.",
+    "date": "undated",
+    "credit": "Colorado Snowsports Hall of Fame, Class of 2006",
+    "rights": "not stated (site footer: ©2025 Colorado Snowsports Museum)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Purgatory Resort - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Purgatory_Resort"
+   },
+   {
+    "title": "History of Durango Mountain Resort (Purgatory Ski Area) - ColoradoSkiHistory.com",
+    "url": "https://coloradoskihistory.com/areahistory/durango.html"
+   },
+   {
+    "title": "Ray Duncan - Colorado Snowsports Hall of Fame",
+    "url": "https://snowsportsmuseum.org/hall-of-fame/ray-duncan/"
+   }
+  ]
+ },
+ "wolfcreekcolorado": {
+  "name": "Wolf Creek Ski Area",
+  "opened": "1938",
+  "founders": [
+   "Kelly Boyce",
+   "Charles Elliott",
+   "Wolf Creek Ski Club",
+   "Ed Sharp (1955 relocation)"
+  ],
+  "summary": "Wolf Creek Ski Area lies on Wolf Creek Pass in Mineral County, southwest Colorado, between Pagosa Springs and South Fork, and is known for the highest average snowfall of any Colorado ski area, about 430 inches a year. Skiing began beside the newly built pass highway in the 1930s, when San Luis Valley skiers including farmer Kelly Boyce and Charles Elliott set up a rope tow near the summit, driven by an old Chevrolet truck; the highway over the pass was completed in 1938 and the Civilian Conservation Corps built a warming shelter that year. In 1955 the volunteer Wolf Creek Ski Club, led by Ed Sharp of Monte Vista, formed a corporation, sold $25 shares and moved the area to its present site with a Poma lift. After two periods of Texas ownership, including a group with Dallas Cowboys players, Kingsbury Pitcher bought into the area in 1976; his family still owns it. A long-running proposal for a \"Village at Wolf Creek\" on adjacent private land has been contested in court for decades.",
+  "timeline": [
+   {
+    "year": "1938",
+    "event": "Highway construction over Wolf Creek Pass was completed and Kelly Boyce and fellow San Luis Valley skiers ran a rope tow near the summit, powered by an old Chevy truck, at $1 a day. (Another account in the same article dates the first tow and ski patrol to 1936.) The CCC built a warming shelter that summer.",
+    "source": "https://en.wikipedia.org/wiki/Wolf_Creek_ski_area"
+   },
+   {
+    "year": "1946",
+    "event": "Colorado Business Magazine listed the area on Thunder Mountain atop the Continental Divide with two rope tows, a warming hut and lunches; a third, portable tow was reported two years later.",
+    "source": "https://coloradoskihistory.com/areahistory/wolfcreek.html"
+   },
+   {
+    "year": "1955",
+    "event": "The Wolf Creek Development Corporation, selling stock at $25 a share, moved the ski area across the road to its present location and installed a platter (Poma) lift; Ed Sharp served as unpaid manager until 1959.",
+    "source": "https://coloradoskihistory.com/areahistory/wolfcreek.html"
+   },
+   {
+    "year": "1960",
+    "event": "The corporation sold the area to a Dallas-based investor group; after the buyers failed to make payments and did not open for a season, the original corporation repossessed it in 1963.",
+    "source": "https://en.wikipedia.org/wiki/Wolf_Creek_ski_area"
+   },
+   {
+    "year": "1967",
+    "event": "A Heron-Poma detachable platter lift was installed to the summit; Kelly Boyce went to Alta, Utah for guidance on controlling avalanches in the new terrain.",
+    "source": "https://coloradoskihistory.com/areahistory/wolfcreek.html"
+   },
+   {
+    "year": "1972",
+    "event": "A second Dallas group, organised by Ben Pinnell and including Dallas Cowboys players Mike Ditka and Dave Edwards, bought Wolf Creek for $275,000.",
+    "source": "https://coloradoskihistory.com/areahistory/wolfcreek.html"
+   },
+   {
+    "year": "1974",
+    "event": "The first chairlift, the Borvig-built Dickey double, opened with 702 feet of vertical.",
+    "source": "https://coloradoskihistory.com/areahistory/wolfcreek.html"
+   },
+   {
+    "year": "1976",
+    "event": "Kingsbury Pitcher, who also ran Ski Santa Fe, bought a stake in the ski area. Wikipedia and the Colorado Snowsports Museum say he took full control in the late 1970s (1978); ColoradoSkiHistory.com dates his full ownership to 1986.",
+    "source": "https://en.wikipedia.org/wiki/Wolf_Creek_ski_area"
+   },
+   {
+    "year": "1978",
+    "event": "The 1978-79 season brought a reported 807 inches of snow, cited as the Colorado record for a single season.",
+    "source": "https://en.wikipedia.org/wiki/Wolf_Creek_ski_area"
+   },
+   {
+    "year": "1983",
+    "event": "CTEC installed the Treasure chair parallel to the summit platter lift; the original lodge was replaced by a new one in 1985.",
+    "source": "https://coloradoskihistory.com/areahistory/wolfcreek.html"
+   },
+   {
+    "year": "1988",
+    "event": "The Bonanza triple chair was installed on the ridge between the Treasure and Dickey lifts.",
+    "source": "https://coloradoskihistory.com/areahistory/wolfcreek.html"
+   },
+   {
+    "year": "1993",
+    "event": "On January 23, 1993 a woman was critically injured when her chair on the Treasure lift struck a tower; the Colorado Tramway Board closed the lift pending inspection. Montezuma Bowl also began opening regularly that season.",
+    "source": "https://coloradoskihistory.com/areahistory/wolfcreek.html"
+   },
+   {
+    "year": "1999",
+    "event": "The Alberta quad chair opened bowls, glades and the Waterfall area that had previously relied on shuttle buses.",
+    "source": "https://coloradoskihistory.com/areahistory/wolfcreek.html"
+   },
+   {
+    "year": "2004",
+    "event": "A base-village proposal by Texas businessman B.J. \"Red\" McCombs was submitted to the Forest Service, starting years of lawsuits; the ski area did not endorse the plan.",
+    "source": "https://coloradoskihistory.com/areahistory/wolfcreek.html"
+   },
+   {
+    "year": "2006",
+    "event": "The Raven Express, Wolf Creek's first detachable quad, replaced the Dickey double.",
+    "source": "https://coloradoskihistory.com/areahistory/wolfcreek.html"
+   }
+  ],
+  "places": [
+   {
+    "name": "Wolf Creek Pass (original site)",
+    "note": "The first rope tows ran on the north side of the pass summit at the base of Thunder Mountain; the area moved to its present site in 1955.",
+    "source": "https://coloradoskihistory.com/areahistory/wolfcreek.html"
+   },
+   {
+    "name": "Alberta lift",
+    "note": "Quad chair added in 1999 that opened the area's largest block of bowls and glades; the neighbouring summit is Alberta Peak.",
+    "source": "https://coloradoskihistory.com/areahistory/wolfcreek.html"
+   },
+   {
+    "name": "Treasure chair",
+    "note": "Second chairlift, built by CTEC in 1983 parallel to the old summit platter lift; site of a serious 1993 lift accident.",
+    "source": "https://coloradoskihistory.com/areahistory/wolfcreek.html"
+   },
+   {
+    "name": "Raven Express",
+    "note": "First detachable quad (2006), replacing the 1974 Dickey double, the area's first chairlift.",
+    "source": "https://coloradoskihistory.com/areahistory/wolfcreek.html"
+   },
+   {
+    "name": "Knife Ridge and the Waterfall Area",
+    "note": "Hike-to chutes and tight glades regarded as the area's signature expert terrain.",
+    "source": "https://coloradoskihistory.com/areahistory/wolfcreek.html"
+   },
+   {
+    "name": "Montezuma Bowl",
+    "note": "Bowl east of the Treasure lift that opened regularly from the 1993 season after a winch snowcat was acquired.",
+    "source": "https://coloradoskihistory.com/areahistory/wolfcreek.html"
+   },
+   {
+    "name": "Navajo Trail",
+    "note": "Longest run at about two miles.",
+    "source": "https://en.wikipedia.org/wiki/Wolf_Creek_ski_area"
+   },
+   {
+    "name": "D. Boyce Poma",
+    "note": "Surface lift carrying the name of the Boyce family, who were among the area's pioneers.",
+    "source": "https://coloradoskihistory.com/areahistory/wolfcreek.html"
+   }
+  ],
+  "photos": [
+   {
+    "image": null,
+    "page": "https://snowsportsmuseum.org/hall-of-fame/charles-elliott/",
+    "institution": "Colorado Snowsports Museum and Hall of Fame",
+    "caption": "Hall of Fame portrait of Charles Elliott, who helped introduce skiing and the ski patrol at Wolf Creek Pass between 1936 and 1944.",
+    "date": "undated",
+    "credit": "Colorado Snowsports Hall of Fame, Class of 2011",
+    "rights": "not stated (site footer: ©2025 Colorado Snowsports Museum)"
+   },
+   {
+    "image": null,
+    "page": "https://snowsportsmuseum.org/hall-of-fame/ed-sharp/",
+    "institution": "Colorado Snowsports Museum and Hall of Fame",
+    "caption": "Hall of Fame portrait of Ed Sharp, who led the 1955 campaign to relocate and expand the ski area and managed it unpaid until 1959.",
+    "date": "undated",
+    "credit": "Colorado Snowsports Hall of Fame, Class of 1996",
+    "rights": "not stated (site footer: ©2025 Colorado Snowsports Museum)"
+   },
+   {
+    "image": null,
+    "page": "https://snowsportsmuseum.org/hall-of-fame/kingsbury-pitcher/",
+    "institution": "Colorado Snowsports Museum and Hall of Fame",
+    "caption": "Hall of Fame portrait of Kingsbury Pitcher, whose family has owned Wolf Creek since the late 1970s.",
+    "date": "undated",
+    "credit": "Colorado Snowsports Hall of Fame, Class of 2014",
+    "rights": "not stated (site footer: ©2025 Colorado Snowsports Museum)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wolf Creek ski area - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Wolf_Creek_ski_area"
+   },
+   {
+    "title": "History of the Wolf Creek Ski Area - ColoradoSkiHistory.com",
+    "url": "https://coloradoskihistory.com/areahistory/wolfcreek.html"
+   },
+   {
+    "title": "Charles Elliott - Colorado Snowsports Hall of Fame",
+    "url": "https://snowsportsmuseum.org/hall-of-fame/charles-elliott/"
+   },
+   {
+    "title": "Ed Sharp - Colorado Snowsports Hall of Fame",
+    "url": "https://snowsportsmuseum.org/hall-of-fame/ed-sharp/"
+   },
+   {
+    "title": "Kingsbury Pitcher - Colorado Snowsports Hall of Fame",
+    "url": "https://snowsportsmuseum.org/hall-of-fame/kingsbury-pitcher/"
+   },
+   {
+    "title": "Red McCombs - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Red_McCombs"
+   }
+  ]
+ },
+ "silverton": {
+  "name": "Silverton Mountain",
+  "opened": "2002",
+  "founders": [
+   "Aaron Brill",
+   "Jen Brill"
+  ],
+  "summary": "Silverton Mountain is an expert-only ski area on the north ridge of Storm Peak, about six miles from the old mining town of Silverton in San Juan County, Colorado. Founded by Aaron and Jen Brill, it opened on January 19, 2002 with a single double chairlift bought second-hand from Mammoth Mountain, and it has kept that one-lift format: there are no groomed runs and no cut trails, every skier must carry an avalanche beacon, shovel and probe, and for parts of the season skiing is allowed only with the area's guides. The lift serves about 1,819 acres, and the operation is also a base for helicopter skiing on more than 22,000 acres. With a top elevation given as 13,487 feet it is described as the highest ski area in North America. Silverton itself was established in 1874 around silver and gold mining, and the ski area's arrival is credited with starting the town's year-round tourism.",
+  "timeline": [
+   {
+    "year": "1874",
+    "event": "Silverton was established by mining entrepreneurs; the district boomed on the Sunnyside vein and, after 1882, gold. (Mining-district background.)",
+    "source": "https://en.wikipedia.org/wiki/Silverton,_Colorado"
+   },
+   {
+    "year": "1906",
+    "event": "The name Storm Peak, the mountain on whose north ridge the ski area sits, has appeared in publications since at least this year.",
+    "source": "https://en.wikipedia.org/wiki/Storm_Peak_(Colorado)"
+   },
+   {
+    "year": "1961",
+    "event": "Earlier local skiing: Kendall Mountain, the small town hill at Silverton first developed in 1954 by the Grand Imperial Hotel, began operating.",
+    "source": "https://coloradoskihistory.com/history/open/kendall.html"
+   },
+   {
+    "year": "1982",
+    "event": "The International Speed Skiing Championship was held on Storm Peak in 1982 and again in 1983.",
+    "source": "https://en.wikipedia.org/wiki/Storm_Peak_(Colorado)"
+   },
+   {
+    "year": "2002",
+    "event": "Silverton Mountain opened on January 19, 2002 with one double chair purchased from Mammoth Mountain Ski Area.",
+    "source": "https://en.wikipedia.org/wiki/Silverton_Mountain"
+   },
+   {
+    "year": "2006",
+    "event": "USA Today named the area in its \"Best of the West\" ski listings for extreme terrain.",
+    "source": "https://en.wikipedia.org/wiki/Silverton_Mountain"
+   },
+   {
+    "year": "2012",
+    "event": "On January 14, 2012 a 25-year-old skier died after falling and sliding about 1,500 feet on the Riff run while skiing with a guide; the fall was attributed to a binding failure.",
+    "source": "https://en.wikipedia.org/wiki/Silverton_Mountain"
+   }
+  ],
+  "places": [
+   {
+    "name": "Storm Peak",
+    "note": "13,495-foot summit north of Silverton on Bureau of Land Management land; the ski area occupies its north ridge above Cement Creek.",
+    "source": "https://en.wikipedia.org/wiki/Storm_Peak_(Colorado)"
+   },
+   {
+    "name": "The double chair",
+    "note": "The area's only lift, a second-hand double chair from Mammoth Mountain; the founders have said they do not plan high-speed lifts or condominiums.",
+    "source": "https://en.wikipedia.org/wiki/Silverton_Mountain"
+   },
+   {
+    "name": "Billboard",
+    "note": "Prominent face reached by hiking from the lift, described on Wikipedia as Silverton's iconic Billboard.",
+    "source": "https://en.wikipedia.org/wiki/Silverton_Mountain"
+   },
+   {
+    "name": "Riff",
+    "note": "Steep run that was the site of the fatal 2012 fall.",
+    "source": "https://en.wikipedia.org/wiki/Silverton_Mountain"
+   },
+   {
+    "name": "Kendall Mountain",
+    "note": "Silverton's separate town-run beginner hill, first developed in 1954; listed with a 400-foot vertical drop.",
+    "source": "https://coloradoskihistory.com/history/open/kendall.html"
+   }
+  ],
+  "photos": [
+   {
+    "image": "https://tile.loc.gov/storage-services/service/pnp/det/4a00000/4a09000/4a09100/4a09193r.jpg",
+    "page": "https://www.loc.gov/pictures/item/2016799132/",
+    "institution": "Library of Congress, Prints & Photographs Division",
+    "caption": "Silverton, Colorado: view of the mining town and surrounding San Juan Mountains (mining district, a century before the ski area).",
+    "date": "c1901",
+    "credit": "William Henry Jackson; Detroit Publishing Company collection (gift of the State Historical Society of Colorado, 1949)",
+    "rights": "No known restrictions on publication."
+   },
+   {
+    "image": "https://tile.loc.gov/storage-services/service/pnp/fsa/8a29000/8a29400/8a29456r.jpg",
+    "page": "https://www.loc.gov/pictures/item/2017743164/",
+    "institution": "Library of Congress, Prints & Photographs Division",
+    "caption": "People in town for the Labor Day parade, Silverton, Colorado (mining-era town life).",
+    "date": "September 1940",
+    "credit": "Russell Lee; Farm Security Administration/Office of War Information Black-and-White Negatives",
+    "rights": "No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs http://www.loc.gov/rr/print/res/071_fsab.html"
+   },
+   {
+    "image": "https://tile.loc.gov/storage-services/service/pnp/fsa/8a29000/8a29400/8a29444r.jpg",
+    "page": "https://www.loc.gov/pictures/item/2017743152/",
+    "institution": "Library of Congress, Prints & Photographs Division",
+    "caption": "Burros loaded with ore sacks in the burro-loading contest at Silverton's Labor Day celebration (mining-era town life).",
+    "date": "September 1940",
+    "credit": "Russell Lee; Farm Security Administration/Office of War Information Black-and-White Negatives",
+    "rights": "not confirmed on the item record (same FSA/OWI series as the item above, whose record reads: No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs http://www.loc.gov/rr/print/res/071_fsab.html)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Silverton Mountain - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Silverton_Mountain"
+   },
+   {
+    "title": "Storm Peak (Colorado) - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Storm_Peak_(Colorado)"
+   },
+   {
+    "title": "Silverton, Colorado - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Silverton,_Colorado"
+   },
+   {
+    "title": "Kendall Mountain Ski Area - ColoradoSkiHistory.com",
+    "url": "https://coloradoskihistory.com/history/open/kendall.html"
+   },
+   {
+    "title": "Library of Congress Prints & Photographs: Silverton search",
+    "url": "https://www.loc.gov/pictures/search/?q=silverton%20colorado%20lee"
+   }
+  ]
+ },
+ "hesperus": {
+  "name": "Hesperus Ski Area (near Durango)",
+  "opened": "1962",
+  "founders": [],
+  "summary": "Hesperus Ski Area, also known as Ski Hesperus, is a small ski hill on U.S. Highway 160 just west of the community of Hesperus in La Plata County, about 11 miles west of Durango, Colorado. It opened in 1962 with two surface tows and later added a second-hand Riblet double chairlift brought from Mount Bachelor, Oregon. The hill has roughly 700 feet of vertical between a base near 8,200 feet and a summit of about 8,880 feet, with around 60 acres of terrain, half of it rated expert, and it has long been known locally for night skiing and, more recently, a tubing hill. Its history has been intermittent: low-snow years and chairlift problems caused several closures in the 1980s and 1990s. It then ran every season from 2006 until December 2023, when a mechanical problem with its only chairlift ended the 2023-24 season, and in March 2024 the operator said it would stay closed for 2024-25. The founders' names were not found in the sources consulted.",
+  "timeline": [
+   {
+    "year": "1962",
+    "event": "Ski Hesperus opened, initially with two tows.",
+    "source": "https://coloradoskihistory.com/history/open/hesperus.html"
+   },
+   {
+    "year": "1983",
+    "event": "The first continuous run of seasons ended; ColoradoSkiHistory.com lists operation in 1962-83, 1984-85, 1987-2005 and from 2006.",
+    "source": "https://coloradoskihistory.com/history/open/hesperus.html"
+   },
+   {
+    "year": "1986",
+    "event": "The Riblet double chair, acquired second-hand from Mt. Bachelor, Oregon, was shut down because it needed metallurgical testing.",
+    "source": "https://coloradoskihistory.com/history/open/hesperus.html"
+   },
+   {
+    "year": "mid-1990s",
+    "event": "The Colorado Tramway Board reportedly found the lift running unattended and the area was shut for the rest of that season.",
+    "source": "https://coloradoskihistory.com/history/open/hesperus.html"
+   },
+   {
+    "year": "2004",
+    "event": "A for-sale sign was photographed at the ski area.",
+    "source": "https://coloradoskihistory.com/history/open/hesperus.html"
+   },
+   {
+    "year": "2006",
+    "event": "The area reopened and then operated every season through 2023.",
+    "source": "https://en.wikipedia.org/wiki/Hesperus_Ski_Area"
+   },
+   {
+    "year": "2010",
+    "event": "Parts for a second double chair, formerly a beginner lift at Aspen Highlands, were photographed stored on site.",
+    "source": "https://coloradoskihistory.com/history/open/hesperus.html"
+   },
+   {
+    "year": "2023",
+    "event": "On December 27, 2023 Ski Hesperus announced it was closed for the rest of the 2023-24 season because of a mechanical issue with its only chairlift.",
+    "source": "https://en.wikipedia.org/wiki/Hesperus_Ski_Area"
+   },
+   {
+    "year": "2024",
+    "event": "On March 12, 2024 the operator announced the mountain would remain closed for the 2024-25 season.",
+    "source": "https://en.wikipedia.org/wiki/Hesperus_Ski_Area"
+   }
+  ],
+  "places": [
+   {
+    "name": "Riblet double chair",
+    "note": "The hill's only chairlift, a centre-pole Riblet double relocated from Mt. Bachelor, Oregon; its mechanical failure closed the area in December 2023.",
+    "source": "https://coloradoskihistory.com/history/open/hesperus.html"
+   },
+   {
+    "name": "Night skiing",
+    "note": "Hesperus is listed with lights for night skiing, a long-standing feature of the hill.",
+    "source": "https://coloradoskihistory.com/history/open/hesperus.html"
+   },
+   {
+    "name": "Tubing hill",
+    "note": "Alongside the snack bar, rentals and lessons, the area has operated a tubing hill.",
+    "source": "https://en.wikipedia.org/wiki/Hesperus_Ski_Area"
+   },
+   {
+    "name": "Hesperus Mountain",
+    "note": "The community of Hesperus, and through it the ski area, takes its name from nearby Hesperus Mountain.",
+    "source": "https://en.wikipedia.org/wiki/Hesperus,_Colorado"
+   },
+   {
+    "name": "U.S. Highway 160",
+    "note": "The slopes rise directly from the highway west of Durango on the way to Cortez; the area sits on private land.",
+    "source": "https://coloradoskihistory.com/history/open/hesperus.html"
+   }
+  ],
+  "photos": [
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Hesperus_Ski_Area.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Hesperus_Ski_Area.JPG",
+    "institution": "Wikimedia Commons",
+    "caption": "Hesperus Ski Area from U.S. 160 in summer (modern photo, not historic; no archival photographs of the hill were located).",
+    "date": "9 August 2019",
+    "credit": "Jeffrey Beall (own work)",
+    "rights": "Creative Commons Attribution 4.0 International"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Hesperus Ski Area - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hesperus_Ski_Area"
+   },
+   {
+    "title": "Ski Hesperus - ColoradoSkiHistory.com",
+    "url": "https://coloradoskihistory.com/history/open/hesperus.html"
+   },
+   {
+    "title": "Hesperus, Colorado - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hesperus,_Colorado"
+   }
+  ]
  }
 }
