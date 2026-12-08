@@ -1883,6 +1883,1112 @@
    }
   ]
  },
+ "vail": {
+  "name": "Vail",
+  "opened": "1962",
+  "founders": [
+   "Pete Seibert",
+   "Earl Eaton"
+  ],
+  "summary": "Vail is a ski resort on Vail Mountain in Eagle County, Colorado, above the Gore Creek valley. It grew out of a March 1957 climb by Pete Seibert, a wounded veteran of the 10th Mountain Division, and Earl Eaton, an Eagle County native who had found the mountain's treeless south-facing bowls. With Denver backers they bought ranch land under the cover name Transmontane Rod and Gun Club, formed the Vail Corporation in 1959, and opened on December 15, 1962 with a Bell gondola, two chairlifts and five-dollar tickets. The Lionshead base and a second gondola followed in 1968-69. A 1976 gondola accident killed four people. After George Gillett bought the company in 1985 it installed four high-speed quads in one summer, and China Bowl opened in 1988-89. Vail hosted the Alpine World Ski Championships in 1989 and, with Beaver Creek, in 1999. Arson fires set by the Earth Liberation Front destroyed Two Elk Lodge in October 1998, shortly before the contested Category III expansion opened as Blue Sky Basin in January 2000. Vail Resorts owns and operates the mountain.",
+  "timeline": [
+   {
+    "year": "1957",
+    "event": "In March, Earl Eaton led Pete Seibert on a seven-hour climb to the top of the then-unnamed mountain; the open bowls on the back side convinced Seibert it was the place for a resort.",
+    "source": "https://snowsportsmuseum.org/the-history-of-vail-mountain/"
+   },
+   {
+    "year": "1959",
+    "event": "The Vail Corporation was formed in December with 26 shareholders, including the six members of the Transmontane Rod and Gun Club, the cover name used to buy the Hanson Ranch quietly.",
+    "source": "https://snowsportsmuseum.org/the-history-of-vail-mountain/"
+   },
+   {
+    "year": "1962",
+    "event": "Vail opened on December 15 with a Bell gondola from Vail Village to Mid-Vail, two chairlifts, nine runs and $5 lift tickets, after a warm autumn left marginal snow.",
+    "source": "https://www.coloradoskihistory.com/areahistory/vail.html"
+   },
+   {
+    "year": "1968",
+    "event": "Lionshead was developed and, for the 1968-69 season, a Bell six-passenger gondola was installed there.",
+    "source": "https://www.coloradoskihistory.com/areahistory/vail.html"
+   },
+   {
+    "year": "1972",
+    "event": "Vail and the planned Beaver Creek site were chosen for the alpine events of the 1976 Denver Winter Olympics; in November Colorado voters refused public funding and the Games went to Innsbruck.",
+    "source": "https://en.wikipedia.org/wiki/Vail_Ski_Resort"
+   },
+   {
+    "year": "1976",
+    "event": "On March 26 a gondola cable snagged at a tower and two Lionshead cabins fell, killing four people and injuring eight; the gondola stayed shut for the rest of the season.",
+    "source": "https://en.wikipedia.org/wiki/Vail_Ski_Resort"
+   },
+   {
+    "year": "1985",
+    "event": "George Gillett Jr. bought Vail and Beaver Creek; that summer Doppelmayr installed four detachable quads, including the bubble-covered Vista Bahn.",
+    "source": "https://www.coloradoskihistory.com/areahistory/vail.html"
+   },
+   {
+    "year": "1988",
+    "event": "China Bowl opened with a new quad chair for the 1988-89 season, making Vail the largest ski area in North America at the time.",
+    "source": "https://www.coloradoskihistory.com/areahistory/vail.html"
+   },
+   {
+    "year": "1989",
+    "event": "Vail hosted the Alpine World Ski Championships.",
+    "source": "https://en.wikipedia.org/wiki/Vail_Ski_Resort"
+   },
+   {
+    "year": "1992",
+    "event": "Under financial strain, Gillett gave up Vail Associates to Apollo Partners of New York.",
+    "source": "https://www.coloradoskihistory.com/areahistory/vail.html"
+   },
+   {
+    "year": "1997",
+    "event": "In January Vail Associates announced the purchase of Keystone and Breckenridge from Ralston Purina, making it Colorado's largest ski operator.",
+    "source": "https://www.coloradoskihistory.com/areahistory/vail.html"
+   },
+   {
+    "year": "1998",
+    "event": "In October, arson fires claimed by the Earth Liberation Front destroyed Two Elk Lodge and damaged patrol headquarters and several lifts, causing more than $12 million in damage.",
+    "source": "https://en.wikipedia.org/wiki/Vail_Ski_Resort"
+   },
+   {
+    "year": "2000",
+    "event": "The Category III expansion, opposed by environmental groups over lynx habitat, opened in January as Blue Sky Basin; a further quad in Pete's Bowl followed that summer.",
+    "source": "https://www.coloradoskihistory.com/areahistory/vail.html"
+   },
+   {
+    "year": "2012",
+    "event": "For the resort's 50th anniversary the Vista Bahn Express out of Vail Village was replaced by a Leitner-Poma gondola.",
+    "source": "https://en.wikipedia.org/wiki/Vail_Ski_Resort"
+   },
+   {
+    "year": "2022",
+    "event": "For the 60th anniversary season (2022-23) the Game Creek Express six-pack and the Sun Down Express quad were built.",
+    "source": "https://en.wikipedia.org/wiki/Vail_Ski_Resort"
+   }
+  ],
+  "places": [
+   {
+    "name": "Back Bowls",
+    "note": "The treeless, south-facing bowls behind the ridge (Sun Up, Sun Down, China and others) that persuaded Seibert in 1957; the original High Noon chair served Sun Up and Sun Down.",
+    "source": "https://snowsportsmuseum.org/the-history-of-vail-mountain/"
+   },
+   {
+    "name": "Riva Ridge",
+    "note": "One of the trails open on the first day in 1962. Riva Ridge was the Italian battle in which the 10th Mountain Division fought and where Seibert was wounded in March 1945.",
+    "source": "https://snowsportsmuseum.org/the-history-of-vail-mountain/"
+   },
+   {
+    "name": "Lionshead",
+    "note": "Second base area west of Vail Village, developed by 1968 with its own gondola; the site of the 1976 accident and later a major redevelopment.",
+    "source": "https://www.coloradoskihistory.com/areahistory/vail.html"
+   },
+   {
+    "name": "Blue Sky Basin",
+    "note": "North-facing terrain beyond the Back Bowls, long planned as Category III and opened in January 2000 after years of opposition; its Pete's Bowl lift was added that summer.",
+    "source": "https://www.coloradoskihistory.com/areahistory/vail.html"
+   },
+   {
+    "name": "Two Elk Lodge",
+    "note": "Timber lodge on the ridge burned in the October 1998 arson attack and rebuilt the following summer.",
+    "source": "https://www.coloradoskihistory.com/areahistory/vail.html"
+   },
+   {
+    "name": "Lindsey's",
+    "note": "The trail International was renamed on February 27, 2010 for Olympic downhill champion Lindsey Vonn.",
+    "source": "https://en.wikipedia.org/wiki/Vail_Ski_Resort"
+   },
+   {
+    "name": "The Tenth",
+    "note": "Ski-in restaurant opened at Mid-Vail in 2011 and named for the 10th Mountain Division.",
+    "source": "https://en.wikipedia.org/wiki/Vail_Ski_Resort"
+   },
+   {
+    "name": "Mid-Vail",
+    "note": "Mid-mountain hub that was the top terminal of the original 1962 gondola from Vail Village.",
+    "source": "https://www.coloradoskihistory.com/areahistory/vail.html"
+   }
+  ],
+  "photos": [
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b1/VAIL%27S_TWO_GONDOLAS_CARRY_EITHER_SIX_OR_FOUR_PASSENGERS_PER_CAR._ON_A_BUSY_DAY_9%2C000_TO_10%2C000_PEOPLE_ARE_CARRIED_UP..._-_NARA_-_554246.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:VAIL'S_TWO_GONDOLAS_CARRY_EITHER_SIX_OR_FOUR_PASSENGERS_PER_CAR._ON_A_BUSY_DAY_9,000_TO_10,000_PEOPLE_ARE_CARRIED_UP..._-_NARA_-_554246.jpg",
+    "institution": "U.S. National Archives and Records Administration (via Wikimedia Commons)",
+    "caption": "Vail's two gondolas, which carried six or four passengers per car (EPA Documerica series)",
+    "date": "February 1974",
+    "credit": "Ron Hoffman, Environmental Protection Agency (Documerica); NAID 554246",
+    "rights": "Public domain"
+   },
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2c/WAITING_TO_BOARD_THE_GONDOLA_FOR_THE_RIDE_UP_LIONSHEAD_MOUNTAIN_-_NARA_-_554243.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:WAITING_TO_BOARD_THE_GONDOLA_FOR_THE_RIDE_UP_LIONSHEAD_MOUNTAIN_-_NARA_-_554243.jpg",
+    "institution": "U.S. National Archives and Records Administration (via Wikimedia Commons)",
+    "caption": "Skiers waiting to board the Lionshead gondola",
+    "date": "February 1974",
+    "credit": "Ron Hoffman, Environmental Protection Agency (Documerica); NAID 554243",
+    "rights": "Public domain"
+   },
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/LUNCH_AT_11%2C250_FEET-THE_SKI_PATROL_SHELTER_AT_THE_TOP_OF_VAIL_MOUNTAIN_-_NARA_-_554273.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:LUNCH_AT_11,250_FEET-THE_SKI_PATROL_SHELTER_AT_THE_TOP_OF_VAIL_MOUNTAIN_-_NARA_-_554273.jpg",
+    "institution": "U.S. National Archives and Records Administration (via Wikimedia Commons)",
+    "caption": "Lunch at 11,250 feet at the ski patrol shelter on top of Vail Mountain",
+    "date": "February 1974",
+    "credit": "Ron Hoffman, Environmental Protection Agency (Documerica); NAID 554273",
+    "rights": "Public domain"
+   },
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/MID-VAIL_RESTAURANT_AT_LUNCH_TIME_-_NARA_-_554265.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MID-VAIL_RESTAURANT_AT_LUNCH_TIME_-_NARA_-_554265.jpg",
+    "institution": "U.S. National Archives and Records Administration (via Wikimedia Commons)",
+    "caption": "Mid-Vail restaurant at lunch time",
+    "date": "February 1974",
+    "credit": "Ron Hoffman, Environmental Protection Agency (Documerica); NAID 554265",
+    "rights": "Public domain"
+   },
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/President_Gerald_R._Ford_Skiing_at_Vail%2C_Colorado_-_NARA_-_6829599.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:President_Gerald_R._Ford_Skiing_at_Vail,_Colorado_-_NARA_-_6829599.jpg",
+    "institution": "U.S. National Archives and Records Administration (via Wikimedia Commons)",
+    "caption": "President Gerald R. Ford skiing at Vail",
+    "date": "December 1974",
+    "credit": "White House Photographic Office; NAID 6829599",
+    "rights": "Public domain (work of the U.S. federal government)"
+   },
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Lionshead_Gondola%2C_Vail_Ski_Resort%2C_1983.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Lionshead_Gondola,_Vail_Ski_Resort,_1983.JPG",
+    "institution": "Wikimedia Commons",
+    "caption": "Lionshead gondola lift at Vail",
+    "date": "December 1983",
+    "credit": "Xnatedawgx (own work)",
+    "rights": "Creative Commons Attribution-Share Alike 3.0 (also GFDL)"
+   },
+   {
+    "image": null,
+    "page": "https://snowsportsmuseum.org/the-history-of-vail-mountain/",
+    "institution": "Colorado Snowsports Museum and Hall of Fame",
+    "caption": "Lead image of the museum's Vail history article; uncaptioned on the page, file name reads 'Original gondola in Vail Village'",
+    "date": "not given (1960s per file name)",
+    "credit": "Colorado Snowsports Museum",
+    "rights": "not stated"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Vail Ski Resort - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Vail_Ski_Resort"
+   },
+   {
+    "title": "History of Vail - ColoradoSkiHistory.com",
+    "url": "https://www.coloradoskihistory.com/areahistory/vail.html"
+   },
+   {
+    "title": "The History of Vail Mountain - Colorado Snowsports Museum",
+    "url": "https://snowsportsmuseum.org/the-history-of-vail-mountain/"
+   },
+   {
+    "title": "Pete Seibert - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pete_Seibert"
+   },
+   {
+    "title": "Remembering George Gillett - Colorado Snowsports Museum",
+    "url": "https://snowsportsmuseum.org/remembering-george-gillett/"
+   },
+   {
+    "title": "Category:Vail Ski Resort - Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/Category:Vail_Ski_Resort"
+   }
+  ]
+ },
+ "beavercreek": {
+  "name": "Beaver Creek",
+  "opened": "1980",
+  "founders": [
+   "Vail Associates",
+   "Pete Seibert",
+   "Earl Eaton",
+   "Harry W. Bass Jr."
+  ],
+  "summary": "Beaver Creek is a ski resort above Avon in Eagle County, Colorado, owned and operated by Vail Resorts. Earl Eaton had talked about skiing in the Beaver Creek and McCoy Creek drainages as early as 1956, and Pete Seibert promoted the site for the alpine events of the 1976 Denver Winter Olympics. Organizers selected it in early 1972, but Colorado voters rejected public funding that November and the plan nearly died. Vail Associates, by then controlled by oilman Harry Bass, obtained a Forest Service permit in March 1976 despite opposition from Governor Richard Lamm and environmental groups, broke ground on July 28, 1977 with former President Gerald Ford present, and opened on December 15, 1980 with six Doppelmayr chairlifts. Later growth added Larkspur Bowl, Grouse Mountain (1991), the purchase of neighboring Arrowhead (1993) and the Bachelor Gulch link (1997). The Birds of Prey downhill course was finished for the 1999 World Championships; Beaver Creek also co-hosted the championships in 1989 and 2015 and stages annual World Cup races. The McCoy Park beginner area opened for 2021-22.",
+  "timeline": [
+   {
+    "year": "1956",
+    "event": "Earl Eaton and John Burke discussed a ski area in the Beaver Creek and McCoy Creek drainages, several years before Vail itself opened.",
+    "source": "https://www.coloradoskihistory.com/areahistory/beavercreek.html"
+   },
+   {
+    "year": "1972",
+    "event": "A Forest Service study rated the drainage good to outstanding for skiing and Olympic organizers chose it for the 1976 alpine events; in November Colorado voters rejected funding by about 3 to 2.",
+    "source": "https://www.coloradoskihistory.com/areahistory/beavercreek.html"
+   },
+   {
+    "year": "1976",
+    "event": "Vail Associates received a special-use permit on March 22, and the environmental impact statement was approved later that year over objections from Governor Lamm and the Sierra Club.",
+    "source": "https://www.coloradoskihistory.com/areahistory/beavercreek.html"
+   },
+   {
+    "year": "1977",
+    "event": "Ground was broken on July 28 with former President Gerald Ford and Vail Associates president Jack Marshall attending.",
+    "source": "https://www.coloradoskihistory.com/areahistory/beavercreek.html"
+   },
+   {
+    "year": "1980",
+    "event": "Beaver Creek opened on December 15 with six new Doppelmayr chairlifts (three triples, three doubles) and a temporary base lodge.",
+    "source": "https://www.coloradoskihistory.com/areahistory/beavercreek.html"
+   },
+   {
+    "year": "1985",
+    "event": "Harry Bass sold; George Gillett bought Vail and Beaver Creek.",
+    "source": "https://snowsportsmuseum.org/remembering-george-gillett/"
+   },
+   {
+    "year": "1986",
+    "event": "The detachable Centennial Express replaced the Centennial triple, speeding the ride from the village to mid-mountain.",
+    "source": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort"
+   },
+   {
+    "year": "1989",
+    "event": "Beaver Creek shared the Alpine World Ski Championships with Vail, its first major race since the loss of the Olympics.",
+    "source": "https://www.coloradoskihistory.com/areahistory/beavercreek.html"
+   },
+   {
+    "year": "1991",
+    "event": "Grouse Mountain opened with a high-speed quad, adding steep bump runs.",
+    "source": "https://www.coloradoskihistory.com/areahistory/beavercreek.html"
+   },
+   {
+    "year": "1993",
+    "event": "Beaver Creek bought the adjacent Arrowhead ski area.",
+    "source": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort"
+   },
+   {
+    "year": "1997",
+    "event": "Bachelor Gulch Village and the Bachelor Gulch Express opened, physically linking Beaver Creek with Arrowhead.",
+    "source": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort"
+   },
+   {
+    "year": "1999",
+    "event": "Vail and Beaver Creek hosted the World Championships, with speed events on the newly completed Birds of Prey course.",
+    "source": "https://www.coloradoskihistory.com/areahistory/beavercreek.html"
+   },
+   {
+    "year": "2007",
+    "event": "The Riverfront Express gondola from Avon and the Haymeadow gondola at the beginner area opened.",
+    "source": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort"
+   },
+   {
+    "year": "2015",
+    "event": "Beaver Creek hosted the FIS Alpine World Ski Championships for a third time.",
+    "source": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort"
+   },
+   {
+    "year": "2021",
+    "event": "McCoy Park, a high beginner and intermediate area between Larkspur Bowl and Strawberry Park, opened for the 2021-22 season with two new lifts.",
+    "source": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort"
+   }
+  ],
+  "places": [
+   {
+    "name": "Birds of Prey",
+    "note": "World Cup downhill, super-G and giant slalom course completed for the 1999 World Championships; the Birds of Prey Express replaced the Westfall double in 2003.",
+    "source": "https://www.coloradoskihistory.com/areahistory/beavercreek.html"
+   },
+   {
+    "name": "Grouse Mountain",
+    "note": "Expert pod opened in 1991, known for long mogul runs such as Bald Eagle, Osprey and Falcon Park.",
+    "source": "https://www.coloradoskihistory.com/areahistory/beavercreek.html"
+   },
+   {
+    "name": "Larkspur Bowl",
+    "note": "Bowl opened soon after the resort (1981-82 per ColoradoSkiHistory, 1983 per Wikipedia), reached through Strawberry Park; its lift became a high-speed quad in 2005.",
+    "source": "https://www.coloradoskihistory.com/areahistory/beavercreek.html"
+   },
+   {
+    "name": "Arrowhead",
+    "note": "Formerly independent ski area west of Beaver Creek, bought in 1993 and connected in 1997.",
+    "source": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort"
+   },
+   {
+    "name": "Bachelor Gulch",
+    "note": "Village and lift between Beaver Creek and Arrowhead opened in 1997, completing the three-village layout.",
+    "source": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort"
+   },
+   {
+    "name": "McCoy Park",
+    "note": "Beginner-oriented terrain opened in 2021-22; McCoy Creek was part of the original 1956 idea for the area.",
+    "source": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort"
+   },
+   {
+    "name": "Centennial Express",
+    "note": "Main lift from the village since 1986; rebuilt in 2014 as a combined six-pack chair and gondola.",
+    "source": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort"
+   },
+   {
+    "name": "Red Buffalo Express",
+    "note": "Replaced Drink of Water in 2017, the last of the opening-day 1980 lifts (Wikipedia marks this claim as needing a citation).",
+    "source": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort"
+   }
+  ],
+  "photos": [
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Birds_of_Prey_%28ski_course%29%2C_Beaver_Creek.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Birds_of_Prey_(ski_course),_Beaver_Creek.jpg",
+    "institution": "Wikimedia Commons",
+    "caption": "Birds of Prey race course at Beaver Creek",
+    "date": "6 February 2009",
+    "credit": "Rudi Riet",
+    "rights": "Creative Commons Attribution-Share Alike 2.0 Generic"
+   },
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/BirdofPreyBeaverCreek.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:BirdofPreyBeaverCreek.JPG",
+    "institution": "Wikimedia Commons",
+    "caption": "Birds of Prey World Cup course at Beaver Creek",
+    "date": "11 December 2011",
+    "credit": "Davepark (own work)",
+    "rights": "Creative Commons Attribution-Share Alike 3.0"
+   },
+   {
+    "image": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:36100:36172/full/pct:25/0/default.jpg",
+    "page": "https://www.loc.gov/item/2017686655/",
+    "institution": "Library of Congress, Prints and Photographs Division",
+    "caption": "Skiers at the Beaver Creek Resort in Avon, Colorado, west of Vail",
+    "date": "2016",
+    "credit": "Carol M. Highsmith; Gates Frontiers Fund Colorado Collection within the Carol M. Highsmith Archive",
+    "rights": "No known restrictions on publication."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Beaver Creek Resort - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort"
+   },
+   {
+    "title": "The History of Beaver Creek Resort - ColoradoSkiHistory.com",
+    "url": "https://www.coloradoskihistory.com/areahistory/beavercreek.html"
+   },
+   {
+    "title": "Colorado ski timeline 1970-1979 - ColoradoSkiHistory.com",
+    "url": "https://www.coloradoskihistory.com/history/timelines/1970.html"
+   },
+   {
+    "title": "Pete Seibert - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pete_Seibert"
+   },
+   {
+    "title": "Remembering George Gillett - Colorado Snowsports Museum",
+    "url": "https://snowsportsmuseum.org/remembering-george-gillett/"
+   },
+   {
+    "title": "Skiers at the Beaver Creek Resort - Library of Congress",
+    "url": "https://www.loc.gov/item/2017686655/"
+   }
+  ]
+ },
+ "skicooper": {
+  "name": "Ski Cooper",
+  "opened": "1942",
+  "founders": [
+   "U.S. Army (10th Mountain Division training site)"
+  ],
+  "summary": "Ski Cooper is a small ski area at Tennessee Pass, about ten miles north of Leadville, Colorado, on the line between the San Isabel and White River national forests. It began in 1942 as Cooper Hill, the ski-training slope for soldiers at nearby Camp Hale, the Army post built that year at Pando for what became the 10th Mountain Division. The Army put in a T-bar more than a mile long and brought in instructors from established resorts. The division went to Italy in 1945, fought at Riva Ridge and Mount Belvedere, and lost 992 men killed. After the war the hill opened to the public. It is owned by Lake County and run by a nonprofit with a volunteer board, and it relies entirely on natural snow. The original T-bar was replaced by a double chairlift in 1973. Today five lifts serve 64 runs on 480 acres between 10,500 and 11,700 feet, Chicago Ridge snowcat tours operate above the lifts, and the expert-only Tennessee Creek Basin opened in January 2020. Veterans of the division are honored at the area each year.",
+  "timeline": [
+   {
+    "year": "1942",
+    "event": "The Army chose a site near the Pando rail stop for Camp Hale; construction began in spring and took seven months. Cooper Hill, three miles south, was developed as its ski-training slope.",
+    "source": "https://en.wikipedia.org/wiki/Camp_Hale"
+   },
+   {
+    "year": "1942",
+    "event": "A T-bar more than a mile long was installed on Cooper Hill (5,500 feet by one account, 6,000 feet and billed as the world's longest by another).",
+    "source": "https://www.coloradoskihistory.com/chairlift/articles/tbar1.html"
+   },
+   {
+    "year": "1943",
+    "event": "As many as 14,000 men were training at Camp Hale; recruits learned to ski at Cooper Hill under instructors brought from resorts such as Sun Valley.",
+    "source": "https://en.wikipedia.org/wiki/Camp_Hale"
+   },
+   {
+    "year": "1945",
+    "event": "The 10th Mountain Division was sent to Italy, where it broke the Gothic Line; by the German surrender in May, 992 ski troopers had been killed and 4,000 wounded. Camp Hale was decommissioned that November.",
+    "source": "https://www.skicooper.com/about-cooper/"
+   },
+   {
+    "year": "Postwar",
+    "event": "Following the war the hill was opened to the public as a ski area (the resort's own history gives no exact year).",
+    "source": "https://www.skicooper.com/about-cooper/"
+   },
+   {
+    "year": "1964",
+    "event": "A 1,000-foot rope tow from Camp Hale was reused at the new Kendall ski hill in Silverton, one of several Colorado areas that inherited Army equipment.",
+    "source": "https://www.coloradoskihistory.com/history/timelines/1960.html"
+   },
+   {
+    "year": "1973",
+    "event": "The original Army T-bar was replaced by a Hall double chairlift.",
+    "source": "https://www.coloradoskihistory.com/chairlift/articles/tbar1.html"
+   },
+   {
+    "year": "2012",
+    "event": "Dan Torsell became general manager; he led the area for more than 14 years before retiring.",
+    "source": "https://en.wikipedia.org/wiki/Ski_Cooper"
+   },
+   {
+    "year": "2020",
+    "event": "Tennessee Creek Basin, a new area of expert terrain, opened in January.",
+    "source": "https://en.wikipedia.org/wiki/Ski_Cooper"
+   },
+   {
+    "year": "2022",
+    "event": "On October 12 President Biden designated the Camp Hale-Continental Divide National Monument, covering the old training grounds next to the ski area.",
+    "source": "https://en.wikipedia.org/wiki/Camp_Hale"
+   }
+  ],
+  "places": [
+   {
+    "name": "10th Mountain Double",
+    "note": "The main chairlift, named for the division that trained here from 1942.",
+    "source": "https://www.skicooper.com/mountain-stats-map/"
+   },
+   {
+    "name": "Tennessee Creek Basin",
+    "note": "Experts-only, double-black-diamond terrain opened in January 2020; often shortened to TCB.",
+    "source": "https://www.skicooper.com/tour-of-tcb/"
+   },
+   {
+    "name": "Chicago Ridge",
+    "note": "High ridge above the lift-served area where the resort runs snowcat tours to glades and powder bowls.",
+    "source": "https://en.wikipedia.org/wiki/Ski_Cooper"
+   },
+   {
+    "name": "Camp Hale",
+    "note": "Army camp at Pando, three miles north, that housed about 15,000 soldiers at its peak; now a national monument.",
+    "source": "https://en.wikipedia.org/wiki/Camp_Hale"
+   },
+   {
+    "name": "Little Horse T-Bar",
+    "note": "A modern T-bar still in the lift lineup, echoing the Army's original mile-long T-bar of 1942.",
+    "source": "https://www.skicooper.com/mountain-stats-map/"
+   },
+   {
+    "name": "Tennessee Pass",
+    "note": "The Continental Divide pass where the base area sits at 10,500 feet; a 10th Mountain Division memorial stands there.",
+    "source": "https://en.wikipedia.org/wiki/Ski_Cooper"
+   }
+  ],
+  "photos": [
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Three_10th_Mountain_Division_Skitroopers_above_Camp_Hale%2C_1944.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Three_10th_Mountain_Division_Skitroopers_above_Camp_Hale,_1944.png",
+    "institution": "Denver Public Library, 10th Mountain Division collection (via Wikimedia Commons; original record https://digital.denverlibrary.org/digital/collection/p15330coll22/id/71443/rec/22)",
+    "caption": "Three 10th Mountain Division ski troopers above Camp Hale in the Pando Valley",
+    "date": "February 1944",
+    "credit": "Phil O'Rourke",
+    "rights": "Public domain (work of the U.S. federal government; Public Domain Mark 1.0)"
+   },
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/10th_mountain_1943.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:10th_mountain_1943.jpg",
+    "institution": "U.S. Army (via Wikimedia Commons)",
+    "caption": "Members of the 10th Mountain Division at Camp Hale: Clare Symonds, Elton Beard, Vincent Dalzell, Francis or Roger Duchesneau and Clifford Perkins",
+    "date": "circa 1940-1944",
+    "credit": "U.S. Army photographer, Unit History Collection",
+    "rights": "Public domain (work of a U.S. Army soldier or employee)"
+   },
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/Greetings_from_Camp_Hale%2C_Colorado%2C_Top_of_the_Nation_-_Large_Letter_Postcard_%287621084808%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Greetings_from_Camp_Hale,_Colorado,_Top_of_the_Nation_-_Large_Letter_Postcard_(7621084808).jpg",
+    "institution": "Wikimedia Commons (Steven R. Shook collection)",
+    "caption": "Large-letter postcard 'Greetings from Camp Hale, Colorado, Top of the Nation'",
+    "date": "1943",
+    "credit": "Sanborn Souvenir Company / Curt Teich; Steven R. Shook collection",
+    "rights": "Creative Commons Attribution 2.0"
+   },
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/DSCN3075_skicoopersign_e_600.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:DSCN3075_skicoopersign_e_600.jpg",
+    "institution": "Wikimedia Commons",
+    "caption": "Ski Cooper sign at Tennessee Pass on U.S. Highway 24",
+    "date": "28 April 2005",
+    "credit": "Matthew Trump",
+    "rights": "Creative Commons Attribution-Share Alike 3.0 (also GFDL 1.2)"
+   },
+   {
+    "image": null,
+    "page": "https://www.skicooper.com/mountain-stats-map/",
+    "institution": "Ski Cooper (resort website)",
+    "caption": "Image labelled 'Historic Ski Cooper' on the resort's mountain stats page (no further caption given)",
+    "date": "not given",
+    "credit": "not given",
+    "rights": "not stated"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Ski Cooper - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ski_Cooper"
+   },
+   {
+    "title": "Camp Hale - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Camp_Hale"
+   },
+   {
+    "title": "About Cooper (Cooper's Rich History) - skicooper.com",
+    "url": "https://www.skicooper.com/about-cooper/"
+   },
+   {
+    "title": "Mountain Stats & Map - skicooper.com",
+    "url": "https://www.skicooper.com/mountain-stats-map/"
+   },
+   {
+    "title": "T-Bar Twaddle Part 1 - ColoradoSkiHistory.com",
+    "url": "https://www.coloradoskihistory.com/chairlift/articles/tbar1.html"
+   },
+   {
+    "title": "Colorado ski timeline 1940-1949 - ColoradoSkiHistory.com",
+    "url": "https://www.coloradoskihistory.com/history/timelines/1940.html"
+   },
+   {
+    "title": "Celebrating Dan Torsell - skicooper.com",
+    "url": "https://www.skicooper.com/celebrating-dan-torsell-a-legacy-at-ski-cooper/"
+   },
+   {
+    "title": "Category:Camp Hale - Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/Category:Camp_Hale"
+   }
+  ]
+ },
+ "winterpark": {
+  "name": "Winter Park",
+  "opened": "1940",
+  "founders": [
+   "George Cranmer",
+   "City and County of Denver"
+  ],
+  "summary": "Winter Park Resort lies at the west portal of the Moffat Tunnel in Grand County, Colorado, about ninety minutes from Denver. Skiers began using the slopes around the tunnel construction camp, then called West Portal, in the 1920s and 1930s. George Cranmer, Denver's manager of parks and improvements, pushed the city to build a winter sports area there; the Forest Service cut a ski jump and trails in 1937, ski trains started the next year, and the first tow ran in December 1939. Winter Park was dedicated on January 28, 1940 as part of Denver's mountain parks. From 1950 a volunteer board, the Winter Park Recreational Association, ran it for the city. Mary Jane opened in 1975-76, Vasquez Ridge in 1986, Parsenn Bowl in the early 1990s and Vasquez Cirque in 1997. The area has been home since 1970 to one of the largest adaptive ski programs, now the National Sports Center for the Disabled. Denver handed operations to Intrawest in 2002, and Alterra Mountain Company took over in 2018. The Ski Train from Denver ran from 1940 to 2009 and returned as Amtrak's Winter Park Express in 2017.",
+  "timeline": [
+   {
+    "year": "1937",
+    "event": "After George Cranmer proposed a city winter sports area at West Portal, the Forest Service built a ski jump and a few trails near the railroad.",
+    "source": "https://www.coloradoskihistory.com/areahistory/winterpark.html"
+   },
+   {
+    "year": "1939",
+    "event": "West Portal was renamed Winter Park and the first J-bar tow began running in December; tickets cost one dollar that first season.",
+    "source": "https://www.coloradoskihistory.com/areahistory/winterpark.html"
+   },
+   {
+    "year": "1940",
+    "event": "Winter Park was formally dedicated on January 28 as part of Denver's mountain park system, and the Rio Grande railroad began its Ski Train from Denver.",
+    "source": "https://www.coloradoskihistory.com/history/timelines/1940.html"
+   },
+   {
+    "year": "1950",
+    "event": "Denver turned management over to a citizens' board, the Winter Park Recreational Association, with Steve Bradley as its first director.",
+    "source": "https://www.coloradoskihistory.com/areahistory/winterpark.html"
+   },
+   {
+    "year": "1956",
+    "event": "Winter Park hosted the NCAA Skiing Championships, as it would again in 1959, 1972 and 1977.",
+    "source": "https://en.wikipedia.org/wiki/Winter_Park_Resort"
+   },
+   {
+    "year": "1961",
+    "event": "The first chairlift, a Riblet double, was installed; survey work for the future Mary Jane area was also reported that year.",
+    "source": "https://www.coloradoskihistory.com/areahistory/winterpark.html"
+   },
+   {
+    "year": "1970",
+    "event": "The handicapped ski program that had started at Arapahoe Basin in 1968 found a home at Winter Park, where the National Championships for disabled skiers were also held; it grew into today's National Sports Center for the Disabled.",
+    "source": "https://www.coloradoskihistory.com/history/timelines/1970.html"
+   },
+   {
+    "year": "1975",
+    "event": "Mary Jane opened for the 1975-76 season with four double chairs, 18 trails and 350 acres, at a cost of $4.6 million; it was dedicated in January 1976.",
+    "source": "https://www.coloradoskihistory.com/areahistory/winterpark.html"
+   },
+   {
+    "year": "1986",
+    "event": "Vasquez Ridge and the Sunnyside side of Mary Jane opened, along with the area's first detachable quads; snowcats began serving Parsenn Bowl.",
+    "source": "https://www.coloradoskihistory.com/areahistory/winterpark.html"
+   },
+   {
+    "year": "1997",
+    "event": "Vasquez Cirque opened for 1997-98, adding 435 acres of hike-to terrain, the resort's largest single expansion.",
+    "source": "https://en.wikipedia.org/wiki/Winter_Park_Resort"
+   },
+   {
+    "year": "2002",
+    "event": "Denver, which had owned and operated the area since its founding, entered a long-term partnership under which Intrawest ran the resort.",
+    "source": "https://en.wikipedia.org/wiki/Winter_Park_Resort"
+   },
+   {
+    "year": "2009",
+    "event": "The Ski Train, run by Ansco since 1988, was cancelled in March because of rising costs.",
+    "source": "https://en.wikipedia.org/wiki/Winter_Park_Express"
+   },
+   {
+    "year": "2017",
+    "event": "Amtrak revived the train in January as the Winter Park Express.",
+    "source": "https://en.wikipedia.org/wiki/Winter_Park_Express"
+   },
+   {
+    "year": "2018",
+    "event": "Alterra Mountain Company took over operations when it acquired Intrawest.",
+    "source": "https://en.wikipedia.org/wiki/Winter_Park_Resort"
+   }
+  ],
+  "places": [
+   {
+    "name": "Mary Jane",
+    "note": "Second base area and mountain opened in 1975-76, known for moguls and tree skiing; it enlarged the resort's terrain by about 80 percent.",
+    "source": "https://www.coloradoskihistory.com/areahistory/winterpark.html"
+   },
+   {
+    "name": "Cranmer",
+    "note": "Trail named as a memorial to George Cranmer, the Denver parks manager who drove the creation of Winter Park.",
+    "source": "https://snowsportsmuseum.org/hall-of-fame/george-cranmer/"
+   },
+   {
+    "name": "Parsenn Bowl",
+    "note": "Above-timberline bowl over Mary Jane, first served by snowcats in the 1980s and then by a second-hand double chair in the early 1990s.",
+    "source": "https://www.coloradoskihistory.com/areahistory/winterpark.html"
+   },
+   {
+    "name": "Vasquez Cirque",
+    "note": "435 acres of steep backcountry-style terrain behind Parsenn Bowl, opened in 1997; the Eagle Wind lift (relocated in 2006) eased the return.",
+    "source": "https://en.wikipedia.org/wiki/Winter_Park_Resort"
+   },
+   {
+    "name": "Balcony House",
+    "note": "1955 base lodge in the Googie style, rebuilt in 1958 with a 270-seat cafeteria and later listed among Colorado's Most Endangered Places.",
+    "source": "https://en.wikipedia.org/wiki/Winter_Park_Resort"
+   },
+   {
+    "name": "Moffat Tunnel west portal",
+    "note": "The 6.2-mile railroad tunnel under the Continental Divide ends beside the base area; its construction camp, West Portal, gave the place its first name.",
+    "source": "https://en.wikipedia.org/wiki/Winter_Park_Express"
+   },
+   {
+    "name": "Historic trails (Hughes, Bradley's Bash, Allan Phipps, Balch, Mulligan's Mile)",
+    "note": "A group of runs named for people who shaped the area, such as director Steve Bradley, board chairman Allan Phipps and first manager Bob Balch, each marked with a commemorative sign.",
+    "source": "https://en.wikipedia.org/wiki/Winter_Park_Resort"
+   },
+   {
+    "name": "Lodge at Sunspot",
+    "note": "Log lodge built in 1992 at the top of the Zephyr lift; it won a Snow Country magazine design award in 1993.",
+    "source": "https://www.coloradoskihistory.com/areahistory/winterpark.html"
+   }
+  ],
+  "photos": [
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Historical_Forest_Service_Photos_%2819560325-FS-Arapaho-KGB-481552%29.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Historical_Forest_Service_Photos_(19560325-FS-Arapaho-KGB-481552).png",
+    "institution": "USDA Forest Service, Historical Forest Service Photos (via Wikimedia Commons)",
+    "caption": "Jumping hill at Winter Park during the NCAA tournament, Arapaho National Forest",
+    "date": "25 March 1956",
+    "credit": "Forest Service photo by K. G. Brown",
+    "rights": "Public domain (work of the USDA Forest Service)"
+   },
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/Winter_Park%2C_CO%2C_Feb%2784.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Winter_Park,_CO,_Feb'84.JPG",
+    "institution": "Wikimedia Commons",
+    "caption": "Winter Park, Colorado, in February 1984",
+    "date": "February 1984",
+    "credit": "Xnatedawgx (own work)",
+    "rights": "Creative Commons Attribution-Share Alike 3.0 (also GFDL)"
+   },
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Mary_Jane_base.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Mary_Jane_base.JPG",
+    "institution": "Wikimedia Commons",
+    "caption": "The Mary Jane base area at Winter Park",
+    "date": "7 March 2006",
+    "credit": "Jake DeGroot (Sdgjake)",
+    "rights": "Creative Commons Attribution-Share Alike 3.0 (credit Jake DeGroot)"
+   },
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/174AMMoffattwest.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:174AMMoffattwest.jpg",
+    "institution": "Wikimedia Commons",
+    "caption": "Westbound Winter Park Express leaving the west portal of the Moffat Tunnel",
+    "date": "10 March 2024",
+    "credit": "BUTTON74 (own work)",
+    "rights": "Creative Commons Attribution-Share Alike 4.0"
+   },
+   {
+    "image": null,
+    "page": "https://snowsportsmuseum.org/hall-of-fame/george-cranmer/",
+    "institution": "Colorado Snowsports Museum and Hall of Fame",
+    "caption": "Hall of Fame portrait of George Cranmer, the Denver official behind Winter Park",
+    "date": "not given",
+    "credit": "Colorado Snowsports Museum",
+    "rights": "not stated"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Winter Park Resort - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Winter_Park_Resort"
+   },
+   {
+    "title": "History of the Winter Park Resort - ColoradoSkiHistory.com",
+    "url": "https://www.coloradoskihistory.com/areahistory/winterpark.html"
+   },
+   {
+    "title": "Winter Park Express - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Winter_Park_Express"
+   },
+   {
+    "title": "Colorado ski timeline 1940-1949 - ColoradoSkiHistory.com",
+    "url": "https://www.coloradoskihistory.com/history/timelines/1940.html"
+   },
+   {
+    "title": "Colorado ski timeline 1970-1979 - ColoradoSkiHistory.com",
+    "url": "https://www.coloradoskihistory.com/history/timelines/1970.html"
+   },
+   {
+    "title": "George Cranmer - Colorado Snowsports Hall of Fame",
+    "url": "https://snowsportsmuseum.org/hall-of-fame/george-cranmer/"
+   },
+   {
+    "title": "Jerry Groswold - Colorado Snowsports Hall of Fame",
+    "url": "https://snowsportsmuseum.org/hall-of-fame/jerry-groswold/"
+   },
+   {
+    "title": "Category:Winter Park Resort - Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/Category:Winter_Park_Resort"
+   }
+  ]
+ },
+ "eldora": {
+  "name": "Eldora",
+  "opened": "1962",
+  "founders": [
+   "George Sweeney",
+   "Gabor Cseh",
+   "Frank Ashley",
+   "Donald Robertson"
+  ],
+  "summary": "Eldora Mountain Resort is a ski area west of Nederland in Boulder County, Colorado, the closest lift-served skiing to Boulder. In 1961 George Sweeney, Gabor Cseh, Frank Ashley and Donald Robertson approached the Forest Service and bought 400 acres at the foot of the mountain for a base area. The Shelf Road from Nederland was built in 1962 and the area opened that season, as Lake Eldora, with two T-bars. The Ertl family bought it in 1967 and added the Little Hawk chairlift, followed in 1973 by the Cannonball and Corona doubles. After the Eisenhower Tunnel made the big I-70 resorts easier to reach, Eldora lost money from 1979 and did not open at all in 1986-87. It was revived under Andy Daly, briefly operated by Vail Associates, and sold in 1991 to Chuck Lewis. Corona Bowl reopened in 1989 and the Indian Peaks lift added 150 acres in the late 1990s. Powdr bought the resort in 2016, built the Alpenglow six-pack in 2017, and put it up for sale in 2024; the Town of Nederland approved a purchase in January 2026.",
+  "timeline": [
+   {
+    "year": "1961",
+    "event": "George Sweeney, Gabor Cseh, Frank Ashley and Donald Robertson approached the Forest Service and bought a 400-acre parcel for the lodge and parking area.",
+    "source": "https://www.coloradoskihistory.com/areahistory/eldora.html"
+   },
+   {
+    "year": "1962",
+    "event": "The Shelf Road from Nederland was built and two T-bars ran the first season; development cost about $2 million.",
+    "source": "https://www.coloradoskihistory.com/areahistory/eldora.html"
+   },
+   {
+    "year": "1967",
+    "event": "The Ertl family bought the area and, the following season, added its first chairlift, the Miner-Denver Little Hawk, described as the oldest operating chairlift in Colorado.",
+    "source": "https://www.coloradoskihistory.com/areahistory/eldora.html"
+   },
+   {
+    "year": "1973",
+    "event": "Two double chairs opened: Cannonball beside the main T-bar and Corona, which opened a new area beyond the main mountain.",
+    "source": "https://en.wikipedia.org/wiki/Eldora_Mountain_Resort"
+   },
+   {
+    "year": "1975",
+    "event": "The Eldora Special Recreation Program was founded, one of the few teaching programs in the country then for skiers with disabilities.",
+    "source": "https://www.coloradoskihistory.com/areahistory/eldora.html"
+   },
+   {
+    "year": "1979",
+    "event": "The resort began losing money as the Eisenhower Tunnel drew Front Range skiers to larger areas along I-70.",
+    "source": "https://en.wikipedia.org/wiki/Eldora_Mountain_Resort"
+   },
+   {
+    "year": "1986",
+    "event": "After a family dispute and a failed sale, Eldora did not open for the 1986-87 season.",
+    "source": "https://www.coloradoskihistory.com/areahistory/eldora.html"
+   },
+   {
+    "year": "1987",
+    "event": "The area reopened for 1987-88 under Andrew Daly, who left the presidency of Copper Mountain to manage it.",
+    "source": "https://www.coloradoskihistory.com/areahistory/eldora.html"
+   },
+   {
+    "year": "1989",
+    "event": "Corona Bowl, unused since the mid-1970s, reopened with 85 acres; later that year Vail Associates took over operations.",
+    "source": "https://www.coloradoskihistory.com/areahistory/eldora.html"
+   },
+   {
+    "year": "1991",
+    "event": "Vail Associates declined its purchase option and the Ertl family sold to Chuck Lewis, a developer of Copper Mountain.",
+    "source": "https://www.coloradoskihistory.com/areahistory/eldora.html"
+   },
+   {
+    "year": "1998",
+    "event": "Two fixed-grip quads were installed, one replacing the original Corona chair and one, Indian Peaks, opening 150 new acres.",
+    "source": "https://en.wikipedia.org/wiki/Eldora_Mountain_Resort"
+   },
+   {
+    "year": "2016",
+    "event": "Powdr Corporation acquired the resort.",
+    "source": "https://en.wikipedia.org/wiki/Eldora_Mountain_Resort"
+   },
+   {
+    "year": "2017",
+    "event": "The Alpenglow detachable six-person chairlift opened for the 2017-18 season.",
+    "source": "https://en.wikipedia.org/wiki/Eldora_Mountain_Resort"
+   },
+   {
+    "year": "2026",
+    "event": "After Powdr listed the resort for sale in August 2024, Nederland's Board of Trustees approved buying it on January 6, 2026, financed by revenue bonds.",
+    "source": "https://en.wikipedia.org/wiki/Eldora_Mountain_Resort"
+   }
+  ],
+  "places": [
+   {
+    "name": "Corona Bowl",
+    "note": "Expert terrain at the west end, named for an alternate name of Rollins Pass, the rail route used by the Denver and Salt Lake Railway from 1904 to 1928.",
+    "source": "https://en.wikipedia.org/wiki/Eldora_Mountain_Resort"
+   },
+   {
+    "name": "Little Hawk",
+    "note": "Beginner chairlift built by Miner-Denver in the late 1960s and cited as Colorado's oldest operating chairlift.",
+    "source": "https://en.wikipedia.org/wiki/Eldora_Mountain_Resort"
+   },
+   {
+    "name": "Cannonball",
+    "note": "Center-pole double chair built in 1973 up the front side alongside the original T-bar line.",
+    "source": "https://www.coloradoskihistory.com/areahistory/eldora.html"
+   },
+   {
+    "name": "Indian Peaks",
+    "note": "Quad chair and 150-acre expansion of the late 1990s, named for the neighboring Indian Peaks range.",
+    "source": "https://www.coloradoskihistory.com/areahistory/eldora.html"
+   },
+   {
+    "name": "Shelf Road",
+    "note": "The access road from Nederland cut in 1962; its upkeep was the subject of a 1990s dispute and lawsuit between the resort and Boulder County.",
+    "source": "https://www.coloradoskihistory.com/areahistory/eldora.html"
+   },
+   {
+    "name": "Alpenglow",
+    "note": "High-speed six-person detachable chair installed for the 2017-18 season under Powdr ownership.",
+    "source": "https://en.wikipedia.org/wiki/Eldora_Mountain_Resort"
+   },
+   {
+    "name": "Jolly Jug",
+    "note": "Long-standing front-side run; the name is also used for a proposed terrain expansion.",
+    "source": "https://en.wikipedia.org/wiki/Eldora_Mountain_Resort"
+   }
+  ],
+  "photos": [
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Eldora_Mountain_Resort_From_Cannonball_Lift.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Eldora_Mountain_Resort_From_Cannonball_Lift.jpg",
+    "institution": "Wikimedia Commons",
+    "caption": "Eldora base area seen from the lower part of the 1973 Cannonball double chair",
+    "date": "12 March 2011",
+    "credit": "KamenG (own work)",
+    "rights": "Creative Commons Attribution-Share Alike 3.0 (also GFDL)"
+   },
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Eldora_Mountain_Ski_Resort_at_Top_of_International.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Eldora_Mountain_Ski_Resort_at_Top_of_International.jpg",
+    "institution": "Wikimedia Commons",
+    "caption": "Eldora base area from the top of the International trail",
+    "date": "19 March 2011",
+    "credit": "KamenG (own work)",
+    "rights": "Creative Commons Attribution-Share Alike 3.0 (also GFDL)"
+   },
+   {
+    "image": null,
+    "page": "https://www.coloradoskihistory.com/areahistory/eldora.html",
+    "institution": "ColoradoSkiHistory.com",
+    "caption": "'Historic Eldora Pictures' section and a 1970 trail map on the site's Eldora history page",
+    "date": "1970 and later",
+    "credit": "ColoradoSkiHistory.com (sources credited to the Colorado Ski Museum)",
+    "rights": "Copyright coloradoskihistory.com, All Rights Reserved"
+   },
+   {
+    "image": null,
+    "page": "https://snowsportsmuseum.org/hall-of-fame/frank-ashley/",
+    "institution": "Colorado Snowsports Museum and Hall of Fame",
+    "caption": "Hall of Fame portrait of Frank Ashley, 1930s ski racer and one of Eldora's four founders",
+    "date": "not given",
+    "credit": "Colorado Snowsports Museum",
+    "rights": "not stated"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Eldora Mountain Resort - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Eldora_Mountain_Resort"
+   },
+   {
+    "title": "Eldora Ski Area history - ColoradoSkiHistory.com",
+    "url": "https://www.coloradoskihistory.com/areahistory/eldora.html"
+   },
+   {
+    "title": "Colorado ski timeline 1960-1969 - ColoradoSkiHistory.com",
+    "url": "https://www.coloradoskihistory.com/history/timelines/1960.html"
+   },
+   {
+    "title": "Frank Ashley - Colorado Snowsports Hall of Fame",
+    "url": "https://snowsportsmuseum.org/hall-of-fame/frank-ashley/"
+   },
+   {
+    "title": "Category:Eldora Mountain Resort - Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/Category:Eldora_Mountain_Resort"
+   }
+  ]
+ },
+ "echomountain": {
+  "name": "Echo Mountain",
+  "opened": "1960",
+  "founders": [
+   "Tom Creighton (Squaw Pass ski area, 1960)",
+   "Jerry Petitt and family (Echo Mountain, 2006)"
+  ],
+  "summary": "Echo Mountain is a small ski area on the north side of Chief Mountain in Clear Creek County, Colorado, on Colorado Highway 103 between Evergreen and Idaho Springs, inside Arapaho National Forest. It occupies the site of the Squaw Pass ski area, which began in 1960 when Tom Creighton set up two rope tows; a Roebling T-bar followed in 1961. Squaw Pass was a weekend hill for Evergreen and Clear Creek County families, with a small lodge and a well-regarded ski school, until it closed in 1975 as costs rose for small areas. The property passed through several owners, including a church group whose hotel plan failed, and sat idle until the Petitt family bought it at auction in 2002. They rebuilt it as a terrain park with a used triple chair from Heavenly and opened on March 4, 2006. Nora Pykkonen bought it in 2012 and ran it as a private race-training club; after a 2016 bankruptcy it was sold again that autumn, and covered conveyor lifts were added in 2017 and 2019.",
+  "timeline": [
+   {
+    "year": "1960",
+    "event": "Skiing began at Squaw Pass when Tom Creighton (also spelled Crighton in the same source) installed two rope tows.",
+    "source": "https://www.coloradoskihistory.com/lost/squaw.html"
+   },
+   {
+    "year": "1961",
+    "event": "Roebling was contracted to build a T-bar, which served the area's handful of runs for more than a decade.",
+    "source": "https://www.coloradoskihistory.com/lost/squaw.html"
+   },
+   {
+    "year": "1974",
+    "event": "Late in its life the area listed a 700-foot vertical drop, three lifts and $3 adult day tickets.",
+    "source": "https://www.coloradoskihistory.com/lost/squaw.html"
+   },
+   {
+    "year": "1975",
+    "event": "Squaw Pass shut down; former staff blamed rising insurance and maintenance costs rather than lack of snow.",
+    "source": "https://www.coloradoskihistory.com/lost/squaw.html"
+   },
+   {
+    "year": "2002",
+    "event": "After decades of dormancy and several owners, the Petitt family bought the property at auction for about $750,000.",
+    "source": "https://www.coloradoskihistory.com/areahistory/echomountain.html"
+   },
+   {
+    "year": "2005",
+    "event": "Permits were issued over the winter of 2004-05, the derelict buildings were removed and construction began in June; a used Yan triple chair came from Heavenly.",
+    "source": "https://www.coloradoskihistory.com/areahistory/echomountain.html"
+   },
+   {
+    "year": "2006",
+    "event": "Echo Mountain Park opened on March 4 as a terrain-park-only area on man-made snow, drawing 3,238 visitors in its short first season.",
+    "source": "https://www.coloradoskihistory.com/areahistory/echomountain.html"
+   },
+   {
+    "year": "2007",
+    "event": "A beginner handle tow relocated from Snowmass was added for 2007-08 and glades were cut to offer more conventional runs.",
+    "source": "https://www.coloradoskihistory.com/areahistory/echomountain.html"
+   },
+   {
+    "year": "2012",
+    "event": "Jerry Petitt put the area up for auction; Nora Pykkonen of Evergreen bought it and closed it to the public as the Front Range Ski Club race-training center.",
+    "source": "https://www.coloradoskihistory.com/areahistory/echomountain.html"
+   },
+   {
+    "year": "2016",
+    "event": "The club filed for bankruptcy in January, and that autumn the mountain, lifts and equipment were sold to a new owner.",
+    "source": "https://en.wikipedia.org/wiki/Echo_Mountain_Park"
+   },
+   {
+    "year": "2017",
+    "event": "A covered conveyor lift was installed; a second followed in 2019.",
+    "source": "https://en.wikipedia.org/wiki/Echo_Mountain_Park"
+   }
+  ],
+  "places": [
+   {
+    "name": "Squaw Pass ski area",
+    "note": "The original 1960-1975 hill on this site, nicknamed 'Ski School Ski Area' because instructors sometimes outnumbered customers.",
+    "source": "https://www.coloradoskihistory.com/lost/squaw.html"
+   },
+   {
+    "name": "Hot Laps Special",
+    "note": "The triple chairlift that serves the whole mountain, bought second-hand from Heavenly and installed in 2005.",
+    "source": "https://en.wikipedia.org/wiki/Echo_Mountain_Park"
+   },
+   {
+    "name": "Chief Mountain",
+    "note": "The 11,709-foot peak on whose north face the ski area sits.",
+    "source": "https://en.wikipedia.org/wiki/Echo_Mountain_Park"
+   },
+   {
+    "name": "Pops",
+    "note": "The longest run, about 0.4 mile.",
+    "source": "https://en.wikipedia.org/wiki/Echo_Mountain_Park"
+   },
+   {
+    "name": "Roebling T-bar",
+    "note": "The 1961 lift of the old area; its cable and bottom terminal were removed after closure because locals kept starting the diesel engine to ski for free.",
+    "source": "https://www.coloradoskihistory.com/lost/squaw.html"
+   },
+   {
+    "name": "Westside Glades",
+    "note": "Tree runs cut in 2007 when the area moved beyond its all-terrain-park concept.",
+    "source": "https://www.coloradoskihistory.com/areahistory/echomountain.html"
+   }
+  ],
+  "photos": [
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Echo_Mountain_Ski_Resort_-_late_Summer_%2853995684809%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Echo_Mountain_Ski_Resort_-_late_Summer_(53995684809).jpg",
+    "institution": "Wikimedia Commons",
+    "caption": "Echo Mountain ski runs in late summer",
+    "date": "14 September 2024",
+    "credit": "Craig Talbert",
+    "rights": "Creative Commons Attribution 2.0"
+   },
+   {
+    "image": null,
+    "page": "https://www.coloradoskihistory.com/lost/squaw.html",
+    "institution": "ColoradoSkiHistory.com",
+    "caption": "Photographs of the Squaw Pass T-bar drive terminal and lodge taken in the late 1970s, plus 1965 and 1973 trail maps and 2002 views of the abandoned area",
+    "date": "late 1970s; 1965; 1973; 2002",
+    "credit": "ColoradoSkiHistory.com and contributors",
+    "rights": "Copyright coloradoskihistory.com, All Rights Reserved"
+   },
+   {
+    "image": null,
+    "page": "https://www.coloradoskihistory.com/areahistory/echomountain.html",
+    "institution": "ColoradoSkiHistory.com",
+    "caption": "Echo Mountain construction plans, 2005-06 and 2007-08 trail maps, and early photographs of the rebuilt area",
+    "date": "2005-2012",
+    "credit": "Brad C. / ColoradoSkiHistory.com",
+    "rights": "Copyright coloradoskihistory.com, All Rights Reserved"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Echo Mountain Park - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Echo_Mountain_Park"
+   },
+   {
+    "title": "History of the Front Range Ski Club (Echo Mountain) - ColoradoSkiHistory.com",
+    "url": "https://www.coloradoskihistory.com/areahistory/echomountain.html"
+   },
+   {
+    "title": "Ski Squaw Pass (lost ski area) - ColoradoSkiHistory.com",
+    "url": "https://www.coloradoskihistory.com/lost/squaw.html"
+   },
+   {
+    "title": "Colorado ski timeline 1970-1979 - ColoradoSkiHistory.com",
+    "url": "https://www.coloradoskihistory.com/history/timelines/1970.html"
+   }
+  ]
+ },
  "steamboat": {
   "name": "Steamboat (Storm Mountain / Mount Werner)",
   "opened": "1963",
