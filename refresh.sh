@@ -5,6 +5,7 @@ cd "$(dirname "$0")"
 mkdir -p data dist
 python3 scripts/fetch.py     # OpenSnow pages, resort terrain status pages, snow data
 python3 scripts/norm.py      # every resort's lifts and trails into data/status.json
+python3 scripts/alerts.py    # watch-list alerts (content/alerts.json)
 python3 scripts/openings.py  # log lifts and trails seen open for the first time (history/)
 python3 scripts/build.py     # match trail names to the map geometry in geo/
 python3 scripts/render.py    # one cropped SVG map per open resort
