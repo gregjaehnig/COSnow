@@ -1,12 +1,13 @@
 # Colorado open terrain and snow
 
-Builds one page with six tabs:
+Builds one page with seven tabs:
 
 - **Open terrain**: a map per open Colorado resort, cropped to the trails the resort lists as open, with a pass filter (Epic, Ikon, Indy, Independent).
 - **New openings**: lifts and runs seen open for the first time, newest first. The log lives in `history/` and grows with every refresh.
 - **Best bet**: open resorts ranked for today and tomorrow from fresh snow, forecast snow, open terrain, wind and sky.
 - **Snow stakes**: snow stake webcams from OpenSnow's cam list.
 - **Traffic**: GoI70's weekend I-70 forecast, with a leave-the-lot-by time per resort.
+- **History**: an encyclopedia-style page per resort from `content/history.json`, with archive photographs credited and linked.
 - **Snow forecast and history**: OpenSnow's 15-day history and 15-day forecast per resort.
 
 ## Refresh

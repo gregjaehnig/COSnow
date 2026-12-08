@@ -1,5 +1,5 @@
 // Network first, so the newest daily build shows when there is signal; the last copy shows when there is none.
-const CACHE = 'cosnow-v7';
+const CACHE = 'cosnow-v8';
 self.addEventListener('install', e => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', e => {

@@ -1,0 +1,1886 @@
+{
+ "arapahoebasin": {
+  "name": "Arapahoe Basin",
+  "opened": "1946",
+  "founders": [
+   "Larry Jump",
+   "Sandy Schauffler",
+   "Dick Durrance",
+   "Max Dercum",
+   "Marnie Jump"
+  ],
+  "summary": "Arapahoe Basin, widely called A-Basin or \"The Legend\", is a ski area on the west side of Loveland Pass in Summit County, Colorado. It grew out of a 1945 search for ski sites by Denver's Winter Sports Committee: 10th Mountain Division veteran Larry Jump and Sandy Schauffler picked the high basin, racer Dick Durrance joined the company formed in May 1946, and forester Max Dercum, who held mining claims on the site, helped lay it out. The area opened in December 1946 with a single rope tow, making it the first ski area in Summit County and the first built in Colorado after the Second World War. The Jumps sold in 1972 to Joe Jankovsky; Ralston Purina followed in 1978, Vail Resorts held it briefly in 1996-97 until an antitrust ruling forced a sale to Canada's Dundee (now Dream), and Alterra Mountain Company completed its purchase in 2024. Known for its high elevation, the steep Pallavicini face and East Wall, and seasons that can run from October into June or July, it expanded into Montezuma Bowl in 2007-08 and The Beavers and Steep Gullies in 2017-18.",
+  "timeline": [
+   {
+    "year": "1945",
+    "event": "Denver's Winter Sports Committee sent Larry Jump and Sandy Schauffler to scout a ski area site; they chose the basin on the west side of Loveland Pass and brought in racer Dick Durrance.",
+    "source": "https://www.coloradoskihistory.com/areahistory/arapahoebasin.html"
+   },
+   {
+    "year": "1946",
+    "event": "Arapahoe Basin Inc. was formed in May and applied for a Forest Service permit in June. The area opened that December with a single rope tow; sources differ on the first ticket price ($1.25 per Summit Daily, $3 per ColoradoSkiHistory).",
+    "source": "https://www.summitdaily.com/news/75-years-later-arapahoe-basin-ski-areas-mission-and-vibe-remains-unchanged"
+   },
+   {
+    "year": "1947",
+    "event": "A single chairlift was installed for the 1947-48 season, and skier visits rose from about 1,200 in the first winter to roughly 13,000.",
+    "source": "https://www.coloradoskihistory.com/areahistory/arapahoebasin.html"
+   },
+   {
+    "year": "1953",
+    "event": "A Pomagalski platter lift was installed from the base to mid-mountain, which the resort describes as the first Poma lift in the United States.",
+    "source": "https://www.arapahoebasin.com/our-history"
+   },
+   {
+    "year": "1964",
+    "event": "The Arapahoe Chalet burned down; the A-Frame base lodge was built on its foundation during a decade that also brought two double chairs.",
+    "source": "https://www.arapahoebasin.com/our-history"
+   },
+   {
+    "year": "1972",
+    "event": "Larry and Marnie Jump sold the area to Joe Jankovsky for $850,000.",
+    "source": "https://www.arapahoebasin.com/our-history"
+   },
+   {
+    "year": "1978",
+    "event": "Ralston Purina bought Arapahoe Basin for $3 million, and new chairlifts including the Pallavicini lift replaced the remaining surface lifts and single chair.",
+    "source": "https://www.arapahoebasin.com/our-history"
+   },
+   {
+    "year": "1997",
+    "event": "After Vail Resorts acquired Ralston's ski areas in 1996, a Department of Justice antitrust action forced it to sell Arapahoe Basin to Dundee Resort Development of Canada (now Dream).",
+    "source": "https://en.wikipedia.org/wiki/Arapahoe_Basin"
+   },
+   {
+    "year": "2002",
+    "event": "Snowmaking was installed, letting the area compete with Loveland to be the first to open each autumn.",
+    "source": "https://en.wikipedia.org/wiki/Arapahoe_Basin"
+   },
+   {
+    "year": "2007",
+    "event": "Black Mountain Lodge opened at mid-mountain in March, and the Zuma quad opened Montezuma Bowl on the back side for the 2007-08 season.",
+    "source": "https://www.coloradoskihistory.com/areahistory/arapahoebasin.html"
+   },
+   {
+    "year": "2010",
+    "event": "The Exhibition lift was replaced by the Black Mountain Express, the area's first detachable chairlift.",
+    "source": "https://en.wikipedia.org/wiki/Arapahoe_Basin"
+   },
+   {
+    "year": "2017",
+    "event": "Following Forest Service approval in November 2016, The Beavers and Steep Gullies opened for 2017-18; a fixed-grip quad for The Beavers was built in summer 2018.",
+    "source": "https://en.wikipedia.org/wiki/Arapahoe_Basin"
+   },
+   {
+    "year": "2019",
+    "event": "A-Basin ended its Epic Pass partnership with Vail Resorts after 2018-19 - its longest season, running 19 October 2018 to 4 July 2019 - and joined the Ikon Pass.",
+    "source": "https://en.wikipedia.org/wiki/Arapahoe_Basin"
+   },
+   {
+    "year": "2024",
+    "event": "Alterra Mountain Company agreed in February to buy the ski area and closed the purchase on 19 November 2024.",
+    "source": "https://en.wikipedia.org/wiki/Arapahoe_Basin"
+   }
+  ],
+  "places": [
+   {
+    "name": "Pallavicini (Pali) lift and face",
+    "note": "The Pallavicini chair, first built in 1978 and replaced with a new double in 2020-21, serves the area's signature steep terrain.",
+    "source": "https://www.arapahoebasin.com/our-history"
+   },
+   {
+    "name": "East Wall",
+    "note": "The cliff-lined ridge above the upper mountain; its upper chutes and the North Pole are reached by a hike of about half an hour.",
+    "source": "https://en.wikipedia.org/wiki/Arapahoe_Basin"
+   },
+   {
+    "name": "Montezuma Bowl",
+    "note": "Back-side bowl opened in 2007-08 with the Zuma quad; described as the largest terrain expansion in the United States that season.",
+    "source": "https://en.wikipedia.org/wiki/Arapahoe_Basin"
+   },
+   {
+    "name": "The Beavers and Steep Gullies",
+    "note": "Expansion approved in 2016 and opened in 2017-18, adding 232 acres in The Beavers and 129 in the Steep Gullies, the latter entered through notches in a cliff band.",
+    "source": "https://en.wikipedia.org/wiki/Arapahoe_Basin"
+   },
+   {
+    "name": "A-Frame",
+    "note": "Base lodge built in the 1960s on the foundation of the Arapahoe Chalet, which burned in 1964.",
+    "source": "https://www.arapahoebasin.com/our-history"
+   },
+   {
+    "name": "Il Rifugio",
+    "note": "Summit restaurant at 12,456 ft, described as the highest-elevation restaurant in North America.",
+    "source": "https://en.wikipedia.org/wiki/Arapahoe_Basin"
+   },
+   {
+    "name": "Black Mountain Lodge",
+    "note": "Mid-mountain lodge that opened in March 2007 at the top of the Exhibition (now Black Mountain Express) lift.",
+    "source": "https://www.coloradoskihistory.com/areahistory/arapahoebasin.html"
+   },
+   {
+    "name": "Via ferrata",
+    "note": "Climbing route opened in 2020 as part of a summer expansion; the resort describes it as North America's highest.",
+    "source": "https://www.arapahoebasin.com/our-history"
+   }
+  ],
+  "photos": [
+   {
+    "image": "https://tile.loc.gov/storage-services/service/pnp/fsa/8c15000/8c15900/8c15958r.jpg",
+    "page": "https://www.loc.gov/pictures/item/2017808538/",
+    "institution": "Library of Congress, Prints & Photographs Division (FSA/OWI Collection)",
+    "caption": "Road across Loveland Pass near Dillon, Colorado - the pass road beside which Loveland's tows and, later, Arapahoe Basin were built (shows the road, not a ski area)",
+    "date": "1941 (September)",
+    "credit": "Marion Post Wolcott; Farm Security Administration/Office of War Information Black-and-White Negatives, LC-USF34-059058-D",
+    "rights": "No known restrictions."
+   },
+   {
+    "image": null,
+    "page": "https://summithistorical.org/colorado-150/january/",
+    "institution": "Summit Historical Society",
+    "caption": "Arapahoe Basin's founders in the area's early days",
+    "date": "circa late 1940s (page gives no exact date)",
+    "credit": "Arapahoe Basin",
+    "rights": "All photos and images on this website are courtesy of the Summit Historical Society. / © Copyright 2022. Summit Historical Society. All Rights Reserved. (site-wide statements; no per-image licence)"
+   },
+   {
+    "image": null,
+    "page": "https://www.summitdaily.com/news/75-years-later-arapahoe-basin-ski-areas-mission-and-vibe-remains-unchanged",
+    "institution": "Colorado Snowsports Museum (courtesy photo published by Summit Daily)",
+    "caption": "Larry Jump skiing at Arapahoe Basin",
+    "date": "1949",
+    "credit": "Colorado Snowsports Museum/Courtesy photo",
+    "rights": "not stated"
+   },
+   {
+    "image": null,
+    "page": "https://www.summitdaily.com/news/75-years-later-arapahoe-basin-ski-areas-mission-and-vibe-remains-unchanged",
+    "institution": "Colorado Snowsports Museum (courtesy photo published by Summit Daily)",
+    "caption": "Max and Edna Dercum on skis at Arapahoe Basin",
+    "date": "1946",
+    "credit": "Colorado Snowsports Museum/Courtesy photo",
+    "rights": "not stated"
+   },
+   {
+    "image": null,
+    "page": "https://snowsportsmuseum.org/hall-of-fame/larry-jump/",
+    "institution": "Colorado Snowsports Museum & Hall of Fame",
+    "caption": "Hall of Fame portrait of founder Larry Jump (Class of 1982)",
+    "date": "undated",
+    "credit": "not given",
+    "rights": "not stated (site footer: ©2025 Colorado Snowsports Museum)"
+   },
+   {
+    "image": null,
+    "page": "https://www.arapahoebasin.com/our-history",
+    "institution": "Arapahoe Basin (resort's own history page; not an archive)",
+    "caption": "1950s trail map showing the new Poma lifts",
+    "date": "1950s",
+    "credit": "Arapahoe Basin",
+    "rights": "not stated"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Arapahoe Basin - Our History",
+    "url": "https://www.arapahoebasin.com/our-history"
+   },
+   {
+    "title": "Wikipedia - Arapahoe Basin",
+    "url": "https://en.wikipedia.org/wiki/Arapahoe_Basin"
+   },
+   {
+    "title": "ColoradoSkiHistory.com - Arapahoe Basin Ski Area",
+    "url": "https://www.coloradoskihistory.com/areahistory/arapahoebasin.html"
+   },
+   {
+    "title": "Summit Daily - 75 years later, Arapahoe Basin Ski Area's mission and vibe remains unchanged",
+    "url": "https://www.summitdaily.com/news/75-years-later-arapahoe-basin-ski-areas-mission-and-vibe-remains-unchanged"
+   },
+   {
+    "title": "Summit Historical Society - Colorado 150: January",
+    "url": "https://summithistorical.org/colorado-150/january/"
+   },
+   {
+    "title": "Colorado Snowsports Museum Hall of Fame - Larry Jump",
+    "url": "https://snowsportsmuseum.org/hall-of-fame/larry-jump/"
+   },
+   {
+    "title": "Library of Congress - Road across Loveland Pass near Dillon, Colorado",
+    "url": "https://www.loc.gov/pictures/item/2017808538/"
+   }
+  ]
+ },
+ "loveland": {
+  "name": "Loveland Ski Area",
+  "opened": "1936",
+  "founders": [
+   "J.C. Blickensderfer",
+   "Al Bennett"
+  ],
+  "summary": "Loveland Ski Area is a Colorado ski area on the Continental Divide, directly above the Eisenhower Tunnel and beside Loveland Pass, from which it takes its name. Skiing began in the 1936-37 winter when J.C. Blickensderfer set up a portable rope tow in what is now Loveland Basin; Al Bennett took over the next season, driving the tow with a Model T engine, and the business became Loveland Ski Tow Inc. in 1941. A stockholder group including Chet Upham Jr. bought the company in 1955, hired future Vail founder Pete Seibert as general manager and added the first chairlifts. Tunnel and Interstate 70 construction took some terrain and led to the separate beginner area, Loveland Valley, while compressors from the tunnel works inspired an early snowmaking system. Lift 9, opened in 1998 to 12,700 feet on The Ridge, was for a time the highest chairlift in North America. Chet's Dream, its first high-speed lift, opened in 2018, and the area remains owned by the Upham family.",
+  "timeline": [
+   {
+    "year": "1936",
+    "event": "J.C. Blickensderfer installed a portable rope tow in what is now Loveland Basin for the 1936-37 winter.",
+    "source": "https://skiloveland.com/history/"
+   },
+   {
+    "year": "1937",
+    "event": "Al Bennett took over the operation as the Loveland Ski Tow Company, powering the rope tow with a Model T engine.",
+    "source": "https://skiloveland.com/history/"
+   },
+   {
+    "year": "1941",
+    "event": "The business was renamed Loveland Ski Tow Inc.; by 1948 four tows, lettered A to D, were running.",
+    "source": "https://www.coloradoskihistory.com/areahistory/loveland.html"
+   },
+   {
+    "year": "1955",
+    "event": "Stockholders including Chet Upham Jr. and Al Bennett bought Loveland Ski Tow Inc. and hired Pete Seibert as general manager; Lift 1, a Heron double chair, followed (1955 per ColoradoSkiHistory, 1956-57 season per the ski area).",
+    "source": "https://skiloveland.com/history/"
+   },
+   {
+    "year": "1961",
+    "event": "Loveland Valley was built east of the Basin for beginners and ski school, replacing terrain lost to the tunnel and highway.",
+    "source": "https://skiloveland.com/history/"
+   },
+   {
+    "year": "1967",
+    "event": "Using diesel compressors from tunnel construction, Loveland became what it describes as the first major Colorado ski area with snowmaking.",
+    "source": "https://skiloveland.com/history/"
+   },
+   {
+    "year": "1970",
+    "event": "In October a chartered plane carrying part of the Wichita State University football team crashed north-east of the ski area; nine of the 40 people aboard survived.",
+    "source": "https://en.wikipedia.org/wiki/Loveland_Ski_Area"
+   },
+   {
+    "year": "1985",
+    "event": "Lift 2 was replaced with a high-capacity triple chair; snowmaking had reached Loveland Valley the season before.",
+    "source": "https://skiloveland.com/history/"
+   },
+   {
+    "year": "1990",
+    "event": "Lift 8, a fixed-grip quad, opened Zip Basin.",
+    "source": "https://skiloveland.com/history/"
+   },
+   {
+    "year": "1998",
+    "event": "Lift 9 opened to The Ridge at 12,700 ft - then billed as the highest chairlift in the world and North America's highest until Breckenridge's Imperial Express in 2005.",
+    "source": "https://skiloveland.com/history/"
+   },
+   {
+    "year": "2008",
+    "event": "Long-time owner Chet Upham Jr. died; ownership passed to his widow Virginia Lee Upham (died 2015) and stays in the Upham family.",
+    "source": "https://en.wikipedia.org/wiki/Loveland_Ski_Area"
+   },
+   {
+    "year": "2012",
+    "event": "Loveland marked its 75th anniversary, renovated the Ptarmigan Roost and Rock House cabins and began free snowcat rides along The Ridge.",
+    "source": "https://skiloveland.com/history/"
+   },
+   {
+    "year": "2018",
+    "event": "Lift 1 was replaced by Chet's Dream, the area's first high-speed lift, cutting the ride from about nine minutes to under three.",
+    "source": "https://skiloveland.com/history/"
+   },
+   {
+    "year": "2025",
+    "event": "Lift 7 was replaced with a Leitner-Poma quad operated as a triple, a year after the ski patrol unionised.",
+    "source": "https://en.wikipedia.org/wiki/Loveland_Ski_Area"
+   }
+  ],
+  "places": [
+   {
+    "name": "Chet's Dream",
+    "note": "High-speed quad that replaced Lift 1 in 2018, named for Chester R. (Chet) Upham Jr., the area's long-time owner.",
+    "source": "https://skiloveland.com/history/"
+   },
+   {
+    "name": "Zip Basin",
+    "note": "Terrain served by Lift 8 since 1990, named for the Zipfelberger Ski Club, whose members hiked there to ski in the 1930s.",
+    "source": "https://skiloveland.com/history/"
+   },
+   {
+    "name": "Lift 9 and The Ridge",
+    "note": "Chair opened in 1998 that unloads at 12,700 ft on the Continental Divide ridge; a tram-style chair was chosen over a surface lift because of heavy snowfall.",
+    "source": "https://www.coloradoskihistory.com/areahistory/loveland.html"
+   },
+   {
+    "name": "Loveland Valley",
+    "note": "Separate beginner and ski-school area built in 1961 after Eisenhower Tunnel and I-70 construction took terrain at the Basin.",
+    "source": "https://skiloveland.com/history/"
+   },
+   {
+    "name": "Eisenhower Tunnel",
+    "note": "The I-70 tunnel passes beneath the ski area; its construction cost Loveland the Fury Creek terrain but supplied the compressors for early snowmaking.",
+    "source": "https://skiloveland.com/history/"
+   },
+   {
+    "name": "Ginny Lee Cabin",
+    "note": "On-mountain cabin off Lift 8 opened in 2014-15; Virginia Lee Upham owned the area from 2008 to 2015 (the link to her name is an inference - the ski area's page does not state the origin).",
+    "source": "https://skiloveland.com/history/"
+   },
+   {
+    "name": "Ptarmigan Lift",
+    "note": "Fixed-grip triple created in 2015-16 when Lift 2 was shortened and its upper section rebuilt.",
+    "source": "https://skiloveland.com/history/"
+   }
+  ],
+  "photos": [
+   {
+    "image": "https://tile.loc.gov/storage-services/service/pnp/fsa/8c15000/8c15900/8c15958r.jpg",
+    "page": "https://www.loc.gov/pictures/item/2017808538/",
+    "institution": "Library of Congress, Prints & Photographs Division (FSA/OWI Collection)",
+    "caption": "Road across Loveland Pass near Dillon, Colorado - the pass road beside which Loveland's tows and, later, Arapahoe Basin were built (shows the road, not a ski area)",
+    "date": "1941 (September)",
+    "credit": "Marion Post Wolcott; Farm Security Administration/Office of War Information Black-and-White Negatives, LC-USF34-059058-D",
+    "rights": "No known restrictions."
+   },
+   {
+    "image": "https://tile.loc.gov/storage-services/service/pnp/fsa/8d35000/8d35700/8d35738r.jpg",
+    "page": "https://www.loc.gov/pictures/item/2017866057/",
+    "institution": "Library of Congress, Prints & Photographs Division (FSA/OWI Collection)",
+    "caption": "Loveland Pass, Colorado: the road leading to the pass in early winter (shows the road, not a ski area)",
+    "date": "1942 (November)",
+    "credit": "Andreas Feininger; Farm Security Administration/Office of War Information Black-and-White Negatives, LC-USW3-043369-E",
+    "rights": "No known restrictions."
+   },
+   {
+    "image": null,
+    "page": "https://www.coloradoskihistory.com/areahistory/loveland.html",
+    "institution": "ColoradoSkiHistory.com (enthusiast-run history site; not an institutional archive)",
+    "caption": "The old Chair 1 lift at Loveland Basin",
+    "date": "undated",
+    "credit": "Picture credits listed on page: Brad C.",
+    "rights": "not stated"
+   },
+   {
+    "image": null,
+    "page": "https://www.coloradoskihistory.com/areahistory/loveland.html",
+    "institution": "ColoradoSkiHistory.com (enthusiast-run history site; not an institutional archive)",
+    "caption": "1950s postcard of Loveland Basin",
+    "date": "1950s",
+    "credit": "Tom M. (as credited on page)",
+    "rights": "not stated"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Loveland Ski Area - History",
+    "url": "https://skiloveland.com/history/"
+   },
+   {
+    "title": "Wikipedia - Loveland Ski Area",
+    "url": "https://en.wikipedia.org/wiki/Loveland_Ski_Area"
+   },
+   {
+    "title": "ColoradoSkiHistory.com - Loveland Ski Area",
+    "url": "https://www.coloradoskihistory.com/areahistory/loveland.html"
+   },
+   {
+    "title": "Library of Congress - Road across Loveland Pass near Dillon, Colorado",
+    "url": "https://www.loc.gov/pictures/item/2017808538/"
+   },
+   {
+    "title": "Library of Congress - Loveland Pass, Colorado. The road leading to the pass",
+    "url": "https://www.loc.gov/pictures/item/2017866057/"
+   }
+  ]
+ },
+ "keystone": {
+  "name": "Keystone",
+  "opened": "1970",
+  "founders": [
+   "Max Dercum",
+   "Edna Dercum",
+   "Bill Bergman",
+   "Jane Bergman"
+  ],
+  "summary": "Keystone Resort is a ski resort in Summit County, Colorado, whose lift network extends from its front mountain to North Peak and The Outback. Its origins lie with Max Dercum, a former Penn State forestry professor who came to Colorado in the 1940s, helped start Arapahoe Basin and proposed a ski area on Keystone Mountain as early as 1945. After Iowa attorney Bill Bergman and his wife Jane met Max and Edna Dercum at Christmas 1968, Bergman raised the financing and the resort opened in November 1970, with Max Dercum directing the ski school until 1975. Ralston Purina bought Keystone in 1974 and added North Peak in 1984 and The Outback in 1991; a 1985 failure of the Teller lift killed two riders. Vail Resorts acquired the Ralston ski areas, and the merger was cleared in January 1997. Later projects include the 2008 River Run Gondola and the Bergman Bowl expansion, whose lift opened in 2023.",
+  "timeline": [
+   {
+    "year": "1945",
+    "event": "Max Dercum proposed turning Keystone Mountain into a ski area.",
+    "source": "https://summithistorical.org/colorado-150/january/"
+   },
+   {
+    "year": "1968",
+    "event": "Bill and Jane Bergman met Max and Edna Dercum at the Dercums' log cabin over Christmas; Bergman, an Iowa attorney, went on to secure investors and plan the resort.",
+    "source": "https://summithistorical.org/colorado-150/january/"
+   },
+   {
+    "year": "1970",
+    "event": "Keystone opened in November 1970 (the Summit Historical Society dates the founders' opening to 21 November).",
+    "source": "https://summithistorical.org/colorado-150/january/"
+   },
+   {
+    "year": "1974",
+    "event": "Ralston Purina acquired Keystone in May, after the resort's fourth season.",
+    "source": "https://en.wikipedia.org/wiki/Keystone_Resort"
+   },
+   {
+    "year": "1984",
+    "event": "North Peak opened with seven trails and two triple chairs, along with the River Run base area and the Teller lift.",
+    "source": "https://en.wikipedia.org/wiki/Keystone_Resort"
+   },
+   {
+    "year": "1985",
+    "event": "On 14 December the upper bullwheel of the Teller lift came off its shaft, killing two riders and injuring 47; faulty welding was blamed and the lift was rebuilt as the Ruby lift.",
+    "source": "https://en.wikipedia.org/wiki/Keystone_Resort"
+   },
+   {
+    "year": "1986",
+    "event": "Von Roll replaced the original River Run Gondola, reusing its terminals.",
+    "source": "https://en.wikipedia.org/wiki/Keystone_Resort"
+   },
+   {
+    "year": "1990",
+    "event": "Keystone's first detachable chairlifts, the Peru Express and Montezuma Express high-speed quads, were built.",
+    "source": "https://en.wikipedia.org/wiki/Keystone_Resort"
+   },
+   {
+    "year": "1991",
+    "event": "The Outback, the third mountain, opened with the Outpost Gondola, Outback Express and Wayback lifts.",
+    "source": "https://en.wikipedia.org/wiki/Keystone_Resort"
+   },
+   {
+    "year": "1997",
+    "event": "The Department of Justice approved Vail Resorts' purchase of Ralston Resorts on 3 January; Vail has owned Keystone since.",
+    "source": "https://en.wikipedia.org/wiki/Keystone_Resort"
+   },
+   {
+    "year": "2008",
+    "event": "A new Doppelmayr River Run Gondola replaced the 1986 gondola, moving its base into River Run Village and adding a mid-station.",
+    "source": "https://en.wikipedia.org/wiki/Keystone_Resort"
+   },
+   {
+    "year": "2017",
+    "event": "The Montezuma Express was replaced by a six-seat high-speed chair; the Peru Express was similarly upgraded in 2021.",
+    "source": "https://en.wikipedia.org/wiki/Keystone_Resort"
+   },
+   {
+    "year": "2023",
+    "event": "The Bergman Express opened lift service to Bergman Bowl, completing an expansion begun in 2022.",
+    "source": "https://en.wikipedia.org/wiki/Keystone_Resort"
+   }
+  ],
+  "places": [
+   {
+    "name": "Bergman Bowl and Bergman Express",
+    "note": "High-alpine bowl given lift service in 2023; named for the Bergman family, co-founders of the resort.",
+    "source": "https://en.wikipedia.org/wiki/Keystone_Resort"
+   },
+   {
+    "name": "North Peak",
+    "note": "Keystone's second mountain, opened in 1984 with seven trails and two triple chairs.",
+    "source": "https://en.wikipedia.org/wiki/Keystone_Resort"
+   },
+   {
+    "name": "The Outback",
+    "note": "Third and most remote mountain, opened in 1991 with the Outpost Gondola and Outback Express.",
+    "source": "https://en.wikipedia.org/wiki/Keystone_Resort"
+   },
+   {
+    "name": "Ruby Express (formerly Teller lift)",
+    "note": "Site of the fatal 1985 Teller lift accident; rebuilt as the Ruby lift and replaced by a six-seat express in 2000.",
+    "source": "https://en.wikipedia.org/wiki/Keystone_Resort"
+   },
+   {
+    "name": "River Run Gondola",
+    "note": "The resort's main gondola, rebuilt in 1986 and again in 2008 when its base moved into River Run Village.",
+    "source": "https://en.wikipedia.org/wiki/Keystone_Resort"
+   },
+   {
+    "name": "Independence Mountain",
+    "note": "Nearby peak that was a finalist for the downhill course when Denver held the 1976 Winter Olympics bid.",
+    "source": "https://en.wikipedia.org/wiki/Keystone_Resort"
+   },
+   {
+    "name": "Dercum Mountain",
+    "note": "Keystone's front mountain; Wikipedia's Breckenridge article captions a view as taken from 'Dercum Mountain at Keystone Resort'. The renaming date and reason were not verified in an opened source.",
+    "source": "https://en.wikipedia.org/wiki/Breckenridge_Ski_Resort"
+   }
+  ],
+  "photos": [
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Airforce_skiing_at_keystone_colorado.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Airforce_skiing_at_keystone_colorado.jpg",
+    "institution": "Wikimedia Commons",
+    "caption": "U.S. Air Force personnel at a slalom competition at Keystone (modern, not historic)",
+    "date": "circa 2004 (uploaded 2005)",
+    "credit": "U.S. Air Force Services (afsv.af.mil)",
+    "rights": "Public domain"
+   },
+   {
+    "image": null,
+    "page": "https://summithistorical.org/colorado-150/january/",
+    "institution": "Summit Historical Society",
+    "caption": "Keystone's founders, the Dercums and the Bergmans",
+    "date": "circa 1970 (page gives no exact date)",
+    "credit": "Bill Bergman Collection",
+    "rights": "All photos and images on this website are courtesy of the Summit Historical Society. / © Copyright 2022. Summit Historical Society. All Rights Reserved. (site-wide statements; no per-image licence)"
+   },
+   {
+    "image": null,
+    "page": "https://snowsportsmuseum.org/hall-of-fame/max-dercum/",
+    "institution": "Colorado Snowsports Museum & Hall of Fame",
+    "caption": "Hall of Fame portrait of Max Dercum, co-founder of Keystone and director of its ski school 1970-75",
+    "date": "undated",
+    "credit": "not given",
+    "rights": "not stated (site footer: ©2025 Colorado Snowsports Museum)"
+   },
+   {
+    "image": null,
+    "page": "https://www.summitdaily.com/news/75-years-later-arapahoe-basin-ski-areas-mission-and-vibe-remains-unchanged",
+    "institution": "Colorado Snowsports Museum (courtesy photo published by Summit Daily)",
+    "caption": "Max and Edna Dercum, later Keystone's co-founders, on skis at Arapahoe Basin",
+    "date": "1946",
+    "credit": "Colorado Snowsports Museum/Courtesy photo",
+    "rights": "not stated"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia - Keystone Resort",
+    "url": "https://en.wikipedia.org/wiki/Keystone_Resort"
+   },
+   {
+    "title": "Summit Historical Society - Colorado 150: January",
+    "url": "https://summithistorical.org/colorado-150/january/"
+   },
+   {
+    "title": "Colorado Snowsports Museum Hall of Fame - Max Dercum",
+    "url": "https://snowsportsmuseum.org/hall-of-fame/max-dercum/"
+   },
+   {
+    "title": "Wikimedia Commons - Airforce skiing at keystone colorado.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Airforce_skiing_at_keystone_colorado.jpg"
+   }
+  ]
+ },
+ "breckenridge": {
+  "name": "Breckenridge",
+  "opened": "1961",
+  "founders": [
+   "Bill Rounds",
+   "Trygve Berge",
+   "Sigurd Rockne"
+  ],
+  "summary": "Breckenridge Ski Resort occupies five numbered peaks above the former mining town of Breckenridge in Summit County, Colorado. Around 1959 Bill Rounds of the Rounds and Porter Lumber Company bought some 5,500 acres, formed the Summit County Development Corporation and obtained a Forest Service permit; Norwegian skiers Trygve Berge and Sigurd Rockne helped lay out the trails and founded the ski school. It opened as the Peak 8 Ski Area on 16 December 1961 with one double chair, a T-bar and a $4 ticket, drawing about 17,000 skiers that winter. Aspen Skiing Company bought it in 1970 and expanded onto Peak 9; the Quicksilver lift of 1981 was the world's first high-speed detachable quad, and Peak 10 followed in 1985. Later owners were Victoria Ltd of Tokyo, Ralston Purina (1993) and Vail Resorts (1996). Peak 7 opened in 2002, the Imperial Express - North America's highest chairlift at 12,840 feet - in 2005, and Peak 6 in 2013.",
+  "timeline": [
+   {
+    "year": "1959",
+    "event": "Bill Rounds of the Rounds and Porter Lumber Company began buying about 5,500 acres, formed the Summit County Development Corporation and secured a Forest Service permit.",
+    "source": "https://summithistorical.org/colorado-150/january/"
+   },
+   {
+    "year": "1961",
+    "event": "The Peak 8 Ski Area opened on 16 December with one Heron double chairlift, a learners' T-bar and a $4 adult ticket; about 17,000 skiers came the first season.",
+    "source": "https://www.coloradoskihistory.com/areahistory/breckenridge.html"
+   },
+   {
+    "year": "1962",
+    "event": "A short Constam double chair was added on the Mach One trail, and the first Ullr Dag winter festival was held (date per ColoradoSkiHistory).",
+    "source": "https://www.coloradoskihistory.com/areahistory/breckenridge.html"
+   },
+   {
+    "year": "1965",
+    "event": "Chair 2 was added; a newly completed Peak 8 base lodge was destroyed by an explosion blamed on a suspected gas leak.",
+    "source": "https://www.coloradoskihistory.com/areahistory/breckenridge.html"
+   },
+   {
+    "year": "1970",
+    "event": "Aspen Skiing Company bought the ski area and began expanding onto Peak 9, which opened in 1971.",
+    "source": "https://en.wikipedia.org/wiki/Breckenridge_Ski_Resort"
+   },
+   {
+    "year": "1981",
+    "event": "After the 1980-81 drought season the resort invested in snowmaking and installed the Quicksilver, the world's first high-speed detachable quad, built by Doppelmayr on Peak 9.",
+    "source": "https://www.coloradoskihistory.com/areahistory/breckenridge.html"
+   },
+   {
+    "year": "1985",
+    "event": "Peak 10 opened with the F Lift, later the Falcon SuperChair; the Colorado SuperChair followed on Peak 8 in 1986.",
+    "source": "https://en.wikipedia.org/wiki/Breckenridge_Ski_Resort"
+   },
+   {
+    "year": "1986",
+    "event": "An avalanche in the Peak 7 bowl killed four skiers.",
+    "source": "https://www.coloradoskihistory.com/areahistory/breckenridge.html"
+   },
+   {
+    "year": "1987",
+    "event": "Skier visits passed one million in 1987-88, and the resort was sold to Victoria Ltd of Tokyo.",
+    "source": "https://en.wikipedia.org/wiki/Breckenridge_Ski_Resort"
+   },
+   {
+    "year": "1993",
+    "event": "Ralston Purina, already owner of Keystone and Arapahoe Basin, bought Breckenridge; Vail Resorts acquired Breckenridge and Keystone in 1996.",
+    "source": "https://en.wikipedia.org/wiki/Breckenridge_Ski_Resort"
+   },
+   {
+    "year": "2002",
+    "event": "Peak 7 opened with the Independence SuperChair, Colorado's largest terrain expansion that year.",
+    "source": "https://en.wikipedia.org/wiki/Breckenridge_Ski_Resort"
+   },
+   {
+    "year": "2005",
+    "event": "The Imperial Express SuperChair opened to 12,840 ft, the highest chairlift in North America.",
+    "source": "https://en.wikipedia.org/wiki/Breckenridge_Ski_Resort"
+   },
+   {
+    "year": "2006",
+    "event": "The BreckConnect Gondola from town to the Peak 7 and Peak 8 bases opened for the 2006-07 season.",
+    "source": "https://en.wikipedia.org/wiki/Breckenridge_Ski_Resort"
+   },
+   {
+    "year": "2013",
+    "event": "The 543-acre Peak 6 expansion opened on 25 December with the Kensho SuperChair and Zendo chair, bringing the resort to 2,908 acres.",
+    "source": "https://en.wikipedia.org/wiki/Breckenridge_Ski_Resort"
+   }
+  ],
+  "places": [
+   {
+    "name": "Peak 8",
+    "note": "The original 1961 ski area and still the geographic centre of the resort; a Forest Service report of April 1961 recommended its below-timberline terrain.",
+    "source": "https://www.coloradoskihistory.com/areahistory/breckenridge.html"
+   },
+   {
+    "name": "Quicksilver SuperChair",
+    "note": "Peak 9 lift that in 1981 became the world's first high-speed detachable quad; replaced by a six-seat chair in 1999, with the original moved to Owl's Head, Quebec.",
+    "source": "https://en.wikipedia.org/wiki/Breckenridge_Ski_Resort"
+   },
+   {
+    "name": "Imperial Express SuperChair",
+    "note": "Opened in 2005 to 12,840 ft on Peak 8, the highest operating chairlift in North America.",
+    "source": "https://en.wikipedia.org/wiki/Breckenridge_Ski_Resort"
+   },
+   {
+    "name": "Peak 10 trail names",
+    "note": "Mountain manager Jim Gill named Peak 10's runs after Second World War aircraft, among them Mustang, Cimarron and Doublejack.",
+    "source": "https://en.wikipedia.org/wiki/Breckenridge_Ski_Resort"
+   },
+   {
+    "name": "Mach One",
+    "note": "Double-black trail on Peak 8 that received the area's second chairlift, a short Constam double, in 1962.",
+    "source": "https://www.coloradoskihistory.com/areahistory/breckenridge.html"
+   },
+   {
+    "name": "Horseshoe Bowl T-Bar",
+    "note": "Doppelmayr T-bar that opened in 1984, replacing the 1967 platter lift into the high-alpine bowls of Peak 8.",
+    "source": "https://www.coloradoskihistory.com/areahistory/breckenridge.html"
+   },
+   {
+    "name": "Peak 6",
+    "note": "Opened in 2013 after years of delay over lynx habitat; its trail names were chosen through a public contest on Facebook.",
+    "source": "https://en.wikipedia.org/wiki/Breckenridge_Ski_Resort"
+   },
+   {
+    "name": "Lake Chutes",
+    "note": "Hike-to chutes on Peak 8 reaching inclines of up to 55 degrees.",
+    "source": "https://en.wikipedia.org/wiki/Breckenridge_Ski_Resort"
+   }
+  ],
+  "photos": [
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Breck.Ski1988Jan.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Breck.Ski1988Jan.JPG",
+    "institution": "Wikimedia Commons",
+    "caption": "The base of Peak 8 at Breckenridge Ski Resort in January 1988",
+    "date": "1988",
+    "credit": "Xnatedawgx (own work)",
+    "rights": "CC BY-SA 3.0"
+   },
+   {
+    "image": null,
+    "page": "https://summithistorical.org/colorado-150/july/",
+    "institution": "Summit Historical Society",
+    "caption": "Breckenridge circa 1968",
+    "date": "circa 1968",
+    "credit": "Bob Follett Collection, Summit Historical Society",
+    "rights": "All photos and images on this website are courtesy of the Summit Historical Society. / © Copyright 2022. Summit Historical Society. All Rights Reserved. (site-wide statements; no per-image licence)"
+   },
+   {
+    "image": null,
+    "page": "https://summithistorical.org/colorado-150/january/",
+    "institution": "Summit Historical Society",
+    "caption": "Ski area developer Bill Rounds with Trygve Berge (file name refers to the Olympic Winter Games)",
+    "date": "1965 (per file name)",
+    "credit": "Photo courtesy Trygve Berge",
+    "rights": "All photos and images on this website are courtesy of the Summit Historical Society. / © Copyright 2022. Summit Historical Society. All Rights Reserved. (site-wide statements; no per-image licence)"
+   },
+   {
+    "image": null,
+    "page": "https://summithistorical.org/landscapes/townsites/breckenridge/",
+    "institution": "Summit Historical Society",
+    "caption": "Town of Breckenridge seen from Boreas Pass road",
+    "date": "circa 1980",
+    "credit": "Summit Historical Society Collections",
+    "rights": "All photos and images on this website are courtesy of the Summit Historical Society. / © Copyright 2022. Summit Historical Society. All Rights Reserved. (site-wide statements; no per-image licence)"
+   },
+   {
+    "image": null,
+    "page": "https://snowsportsmuseum.org/hall-of-fame/trygve-berge/",
+    "institution": "Colorado Snowsports Museum & Hall of Fame",
+    "caption": "Hall of Fame portrait of Trygve Berge, who laid out the trails and co-founded the ski school in 1961",
+    "date": "undated",
+    "credit": "not given",
+    "rights": "not stated"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia - Breckenridge Ski Resort",
+    "url": "https://en.wikipedia.org/wiki/Breckenridge_Ski_Resort"
+   },
+   {
+    "title": "ColoradoSkiHistory.com - Breckenridge",
+    "url": "https://www.coloradoskihistory.com/areahistory/breckenridge.html"
+   },
+   {
+    "title": "Summit Historical Society - Colorado 150: January",
+    "url": "https://summithistorical.org/colorado-150/january/"
+   },
+   {
+    "title": "Summit Historical Society - Colorado 150: July (Breckenridge)",
+    "url": "https://summithistorical.org/colorado-150/july/"
+   },
+   {
+    "title": "Summit Historical Society - Breckenridge townsite",
+    "url": "https://summithistorical.org/landscapes/townsites/breckenridge/"
+   },
+   {
+    "title": "Colorado Snowsports Museum Hall of Fame - Trygve Berge",
+    "url": "https://snowsportsmuseum.org/hall-of-fame/trygve-berge/"
+   },
+   {
+    "title": "Colorado Encyclopedia - Summit County",
+    "url": "https://coloradoencyclopedia.org/article/summit-county"
+   },
+   {
+    "title": "Wikimedia Commons - Breck.Ski1988Jan.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Breck.Ski1988Jan.JPG"
+   }
+  ]
+ },
+ "copper": {
+  "name": "Copper Mountain",
+  "opened": "1972",
+  "founders": [
+   "Chuck Froelicher",
+   "Chuck Lewis"
+  ],
+  "summary": "Copper Mountain is a ski resort in Summit County, Colorado. Forest Service ranger Paul Hauk identified the mountain as a potential ski site in 1952 and later recommended it for alpine events in Denver's 1976 Olympic bid. Chuck Froelicher formed Copper Mountain Associates in 1968-69, secured the land and named Chuck Lewis, a former Vail executive, to lead the project; after a snowcat-only winter in 1971 the resort opened on 5 December 1972 with five lifts and more than 20 trails. In 1976 it hosted World Cup alpine races moved from Heavenly Valley, and Rosi's Run is named for double winner Rosi Mittermaier. Ownership passed to Apex Oil in 1980, Horsham Corporation in 1988, Intrawest in 1997 and POWDR in December 2009. The back bowls opened in the mid-1990s, the Woodward training facility in 2009, and lifts to Tucker Mountain in 2019. Its naturally separated terrain and its role as a U.S. Ski Team downhill training venue underpin the nickname \"the athlete's mountain\".",
+  "timeline": [
+   {
+    "year": "1952",
+    "event": "Dillon district ranger Paul Hauk formally identified Copper Mountain as a potential ski area; in 1967 he recommended it for alpine events in Denver's Olympic bid.",
+    "source": "https://www.summitdaily.com/news/the-athletes-mountain-copper-mountain-resort-remains-grounded-to-its-roots-50-years-after-its-inaugural-opening-day"
+   },
+   {
+    "year": "1968",
+    "event": "Chuck Froelicher formed Copper Mountain Associates and secured the land; Chuck Lewis, a former Vail executive, was named to lead development.",
+    "source": "https://summithistorical.org/colorado-150/january/"
+   },
+   {
+    "year": "1971",
+    "event": "A snowcat-only ski season was run ahead of lift construction.",
+    "source": "https://www.summitdaily.com/news/the-athletes-mountain-copper-mountain-resort-remains-grounded-to-its-roots-50-years-after-its-inaugural-opening-day"
+   },
+   {
+    "year": "1972",
+    "event": "Copper Mountain opened to the public on 5 December with five lifts and more than 20 trails.",
+    "source": "https://www.summitdaily.com/news/the-athletes-mountain-copper-mountain-resort-remains-grounded-to-its-roots-50-years-after-its-inaugural-opening-day"
+   },
+   {
+    "year": "1976",
+    "event": "Copper hosted four World Cup alpine races moved from Heavenly Valley (Summit Daily calls the event the 'Alpine World Championships'); Rosi Mittermaier won both women's races.",
+    "source": "https://en.wikipedia.org/wiki/Copper_Mountain_(Colorado)"
+   },
+   {
+    "year": "1980",
+    "event": "Apex Oil Company acquired the resort and ran it until 1988, when Toronto-based Horsham Corporation took over.",
+    "source": "https://en.wikipedia.org/wiki/Copper_Mountain_(Colorado)"
+   },
+   {
+    "year": "1984",
+    "event": "The resort hosted the U.S. National Alpine Championships.",
+    "source": "https://www.summitdaily.com/news/the-athletes-mountain-copper-mountain-resort-remains-grounded-to-its-roots-50-years-after-its-inaugural-opening-day"
+   },
+   {
+    "year": "1986",
+    "event": "Poma built the American Flyer, Copper's first detachable chairlift; the American Eagle followed in 1989.",
+    "source": "https://en.wikipedia.org/wiki/Copper_Mountain_(Colorado)"
+   },
+   {
+    "year": "1994",
+    "event": "Skiers entered the back bowls for the first time during the 1994-95 season.",
+    "source": "https://www.summitdaily.com/news/the-athletes-mountain-copper-mountain-resort-remains-grounded-to-its-roots-50-years-after-its-inaugural-opening-day"
+   },
+   {
+    "year": "1997",
+    "event": "Intrawest acquired Copper Mountain and built the Super Bee six-pack and Excelerator quad the following year.",
+    "source": "https://en.wikipedia.org/wiki/Copper_Mountain_(Colorado)"
+   },
+   {
+    "year": "2009",
+    "event": "The Woodward indoor training facility opened in February, and in December Intrawest sold the resort's operations to POWDR.",
+    "source": "https://en.wikipedia.org/wiki/Copper_Mountain_(Colorado)"
+   },
+   {
+    "year": "2011",
+    "event": "Copper became a downhill training venue for the U.S. Ski Team in the 2011-12 season.",
+    "source": "https://en.wikipedia.org/wiki/Copper_Mountain_(Colorado)"
+   },
+   {
+    "year": "2018",
+    "event": "The American Flyer was rebuilt as a bubble six-pack and the American Eagle as a combined chair-and-gondola lift.",
+    "source": "https://en.wikipedia.org/wiki/Copper_Mountain_(Colorado)"
+   },
+   {
+    "year": "2019",
+    "event": "The Three Bears chairlift brought lift service to Tucker Mountain.",
+    "source": "https://en.wikipedia.org/wiki/Copper_Mountain_(Colorado)"
+   }
+  ],
+  "places": [
+   {
+    "name": "Rosi's Run",
+    "note": "Named for West German racer Rosi Mittermaier during the 1976 World Cup weekend, when she won both women's races.",
+    "source": "https://en.wikipedia.org/wiki/Copper_Mountain_(Colorado)"
+   },
+   {
+    "name": "American Flyer",
+    "note": "Copper's first detachable chair (1986); rebuilt in 2018 as a six-seat bubble chair described as the longest bubble chairlift in the world.",
+    "source": "https://en.wikipedia.org/wiki/Copper_Mountain_(Colorado)"
+   },
+   {
+    "name": "Gem lift",
+    "note": "Built in 1972, the oldest of the resort's original lifts still standing.",
+    "source": "https://en.wikipedia.org/wiki/Copper_Mountain_(Colorado)"
+   },
+   {
+    "name": "Tucker Mountain and Three Bears",
+    "note": "High terrain that gained lift service in 2019, when Leitner-Poma built the Three Bears triple chair.",
+    "source": "https://en.wikipedia.org/wiki/Copper_Mountain_(Colorado)"
+   },
+   {
+    "name": "G-Lift",
+    "note": "Early chairlift shown in a winter 1983-84 photograph in the Summit Historical Society collection.",
+    "source": "https://summithistorical.org/colorado-150/january/"
+   },
+   {
+    "name": "Woodward Copper",
+    "note": "Indoor action-sports training facility opened in February 2009; the Union Creek quad was renamed Woodward Express in 2019.",
+    "source": "https://en.wikipedia.org/wiki/Copper_Mountain_(Colorado)"
+   },
+   {
+    "name": "Naturally divided terrain",
+    "note": "Early developers Chris Coleman and Charlie Davis noted that the mountain's terrain is naturally separated by difficulty, a trait tied to its 'athlete's mountain' branding.",
+    "source": "https://www.summitdaily.com/news/the-athletes-mountain-copper-mountain-resort-remains-grounded-to-its-roots-50-years-after-its-inaugural-opening-day"
+   }
+  ],
+  "photos": [
+   {
+    "image": "https://tile.loc.gov/storage-services/service/pnp/highsm/48900/48940r.jpg",
+    "page": "https://www.loc.gov/pictures/item/2017885570/",
+    "institution": "Library of Congress, Prints & Photographs Division",
+    "caption": "Mountaintop view from the Copper Mountain ski resort (modern, not historic)",
+    "date": "2016",
+    "credit": "Carol M. Highsmith; Gates Frontiers Fund Colorado Collection within the Carol M. Highsmith Archive",
+    "rights": "No known restrictions on publication."
+   },
+   {
+    "image": null,
+    "page": "https://summithistorical.org/colorado-150/january/",
+    "institution": "Summit Historical Society",
+    "caption": "Copper Mountain's G-Lift, winter of 1983-84",
+    "date": "1983-84",
+    "credit": "Summit Historical Society Collection",
+    "rights": "All photos and images on this website are courtesy of the Summit Historical Society. / © Copyright 2022. Summit Historical Society. All Rights Reserved. (site-wide statements; no per-image licence)"
+   },
+   {
+    "image": null,
+    "page": "https://www.summitdaily.com/news/the-athletes-mountain-copper-mountain-resort-remains-grounded-to-its-roots-50-years-after-its-inaugural-opening-day",
+    "institution": "Copper Mountain Resort (courtesy photo published by Summit Daily; not an archive)",
+    "caption": "Wide view of Copper Mountain during its first few years of operation",
+    "date": "circa 1970s",
+    "credit": "Copper Mountain Resort/Courtesy photo",
+    "rights": "not stated"
+   },
+   {
+    "image": null,
+    "page": "https://www.summitdaily.com/news/the-athletes-mountain-copper-mountain-resort-remains-grounded-to-its-roots-50-years-after-its-inaugural-opening-day",
+    "institution": "Copper Mountain Resort (courtesy photo published by Summit Daily; not an archive)",
+    "caption": "Andy Daly awards a medal at the 1984 U.S. National Alpine Championships at Copper Mountain",
+    "date": "1984",
+    "credit": "Copper Mountain Resort/Courtesy photo (file name credits Rick Godin)",
+    "rights": "not stated"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia - Copper Mountain (Colorado)",
+    "url": "https://en.wikipedia.org/wiki/Copper_Mountain_(Colorado)"
+   },
+   {
+    "title": "Summit Daily - 'The athlete's mountain': Copper Mountain Resort 50 years after its inaugural opening day",
+    "url": "https://www.summitdaily.com/news/the-athletes-mountain-copper-mountain-resort-remains-grounded-to-its-roots-50-years-after-its-inaugural-opening-day"
+   },
+   {
+    "title": "Summit Historical Society - Colorado 150: January",
+    "url": "https://summithistorical.org/colorado-150/january/"
+   },
+   {
+    "title": "Library of Congress - Mountaintop view from the Copper Mountain Ski Resort",
+    "url": "https://www.loc.gov/pictures/item/2017885570/"
+   },
+   {
+    "title": "Colorado Encyclopedia - Summit County",
+    "url": "https://coloradoencyclopedia.org/article/summit-county"
+   }
+  ]
+ },
+ "aspenmountain": {
+  "name": "Aspen Mountain (Ajax)",
+  "opened": "1946",
+  "founders": [
+   "Walter Paepcke",
+   "Friedl Pfeifer",
+   "Aspen Skiing Corporation"
+  ],
+  "summary": "Aspen Mountain, still widely called Ajax by locals, is the original ski area of Aspen, Colorado, rising directly above the town on slopes that were worked by silver mines from 1879 until the 1893 crash. Organized skiing began in 1937, when Swiss mountaineer Andre Roch laid out Roch Run and the Aspen Valley Ski Club built a tow that hauled skiers in sleds. After the Second World War, Chicago industrialist Walter Paepcke and Austrian-born 10th Mountain Division veteran Friedl Pfeifer formed the Aspen Skiing Corporation, and Lift-1 - then described as the longest chairlift in the world - began running on December 14, 1946, with a formal dedication on January 11, 1947. The mountain hosted the 1950 FIS World Alpine Championships and has been a regular World Cup venue since 1968. The Silver Queen Gondola opened in 1986, snowboarding was admitted in 2001, and the Hero's terrain (planned as Pandora's) added more than 150 acres in the 2023-24 season. It is operated by Aspen Skiing Company, owned by the Crown family.",
+  "timeline": [
+   {
+    "year": "1879",
+    "event": "Silver is discovered and mining spreads across Aspen Mountain; the industry collapses after the 1893 repeal of the Sherman Silver Purchase Act.",
+    "source": "https://aspenhistory.org/aspen-snowsports-history-museum/history/"
+   },
+   {
+    "year": "1937",
+    "event": "Andre Roch lays out the Corkscrew and Roch Run trails, the Aspen Valley Ski Club is founded and a ski tow is built at the base; six-passenger sleds (the 'boat tow') are added to it.",
+    "source": "https://aspenhistory.org/aspen-snowsports-history-museum/history/"
+   },
+   {
+    "year": "1941",
+    "event": "Aspen hosts its first national downhill and slalom championships.",
+    "source": "https://aspenhistory.org/local-history-timeline/"
+   },
+   {
+    "year": "1945",
+    "event": "Walter Paepcke and Friedl Pfeifer plan Aspen's first chairlift; the Aspen Ski School opens with Pfeifer as director.",
+    "source": "https://aspenhistory.org/local-history-timeline/"
+   },
+   {
+    "year": "1946",
+    "event": "Aspen Skiing Corporation is formed, new runs are cut and the Sundeck is built. Lift-1 unofficially opens on December 14.",
+    "source": "https://aspenhistory.org/local-history-timeline/"
+   },
+   {
+    "year": "1947",
+    "event": "Lift One and Lift Two are formally dedicated in January (January 11 per Aspen Snowmass); Lift-1 is billed as the world's longest chairlift.",
+    "source": "https://aspenhistory.org/aspen-snowsports-history-museum/history/"
+   },
+   {
+    "year": "1948",
+    "event": "Ruthie's Run is cut in anticipation of the FIS races.",
+    "source": "https://aspenhistory.org/aspen-snowsports-history-museum/history/"
+   },
+   {
+    "year": "1950",
+    "event": "Aspen Mountain hosts the FIS World Alpine Championships, the first sanctioned international alpine competition held outside Europe.",
+    "source": "https://aspenhistory.org/aspen-snowsports-history-museum/history/"
+   },
+   {
+    "year": "1968",
+    "event": "The first official Aspen World Cup races are held on Aspen Mountain together with the Roch Cup.",
+    "source": "https://aspenhistory.org/local-history-timeline/"
+   },
+   {
+    "year": "1971",
+    "event": "Lift 1A replaces the original Lift 1 (Wikipedia gives 1972 for the replacement).",
+    "source": "https://aspenhistory.org/aspen-snowsports-history-museum/history/"
+   },
+   {
+    "year": "1978",
+    "event": "Aspen Skiing Corporation is sold to 20th Century Fox (Wikipedia's company article gives 1977); it is renamed Aspen Skiing Company in 1981.",
+    "source": "https://aspenhistory.org/local-history-timeline/"
+   },
+   {
+    "year": "1986",
+    "event": "The Silver Queen Gondola opens, billed as the longest single-stage gondola in the world; it cut the ride to the summit to about 14 minutes.",
+    "source": "https://aspenhistory.org/local-history-timeline/"
+   },
+   {
+    "year": "2001",
+    "event": "Snowboarding is allowed on Aspen Mountain; the ban ended on April 1, 2001.",
+    "source": "https://en.wikipedia.org/wiki/Aspen_Mountain_(ski_area)"
+   },
+   {
+    "year": "2017",
+    "event": "The men's and women's FIS World Cup Finals are held on Aspen Mountain, marking 50 years of World Cup racing in Aspen.",
+    "source": "https://aspenhistory.org/local-history-timeline/"
+   },
+   {
+    "year": "2023",
+    "event": "The Pandora's expansion is renamed Hero's in September and opens for the 2023-24 season with a high-speed quad, more than 150 acres and about 1,220 vertical feet.",
+    "source": "https://www.aspentimes.com/news/new-ajax-terrain-renamed-heros-to-honor-jim-crown-and-other-aspen-heros/"
+   }
+  ],
+  "places": [
+   {
+    "name": "Lift One",
+    "note": "Single chairlift that began running in December 1946 and was dedicated in January 1947 as the world's longest; replaced by Lift 1A in 1971. Its gantry and bullwheel are being restored in the Lift One Corridor project begun in 2025.",
+    "source": "https://aspenhistory.org/aspen-snowsports-history-museum/history/"
+   },
+   {
+    "name": "Roch Run",
+    "note": "One of the first trails on the mountain, laid out in 1937 by Swiss mountaineer Andre Roch; the Roch Cup race, first held in 1946, honors him.",
+    "source": "https://aspenhistory.org/aspen-snowsports-history-museum/history/"
+   },
+   {
+    "name": "Ruthie's Run",
+    "note": "Cut in 1948 in preparation for the 1950 FIS World Championships; FIS races have been held regularly on this Lift 1 side of the mountain since 1968.",
+    "source": "https://aspenhistory.org/aspen-snowsports-history-museum/history/"
+   },
+   {
+    "name": "Silver Queen Gondola",
+    "note": "Opened in 1986 from the base in downtown Aspen to the summit, rising 3,267 feet; its original cabins were retired in 2006.",
+    "source": "https://en.wikipedia.org/wiki/Aspen_Mountain_(ski_area)"
+   },
+   {
+    "name": "The Sundeck",
+    "note": "Summit restaurant first completed in 1946; the original building was demolished in 1999 and replaced by a new restaurant.",
+    "source": "https://aspenhistory.org/local-history-timeline/"
+   },
+   {
+    "name": "Little Nell",
+    "note": "Slope and lift at the foot of the mountain beside the gondola plaza; a T-bar was installed here in 1947 and snowmaking was introduced on it in 1967.",
+    "source": "https://aspenhistory.org/local-history-timeline/"
+   },
+   {
+    "name": "Hero's",
+    "note": "Terrain pod opened in 2023-24, originally called Pandora's. Named for people who shaped the mountain, notably Jim Crown; runs honor Elli Iselin, Percy Rideout and patrollers Eric Kinsman and Cory Brettmann.",
+    "source": "https://www.aspentimes.com/news/new-ajax-terrain-renamed-heros-to-honor-jim-crown-and-other-aspen-heros/"
+   },
+   {
+    "name": "Skiers Chalet",
+    "note": "Lodge and steakhouse at the base of Lift 1 (restaurant begun 1953, lodge built 1965), closed in 2005 and later used as worker housing.",
+    "source": "https://aspenhistory.org/aspen-snowsports-history-museum/history/"
+   }
+  ],
+  "photos": [
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/LOOKING_NORTH_ON_GALENA_STREET_TO_THE_AJAX_MOUNTAIN_SKI_AREA_-_NARA_-_554214.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:LOOKING_NORTH_ON_GALENA_STREET_TO_THE_AJAX_MOUNTAIN_SKI_AREA_-_NARA_-_554214.jpg",
+    "institution": "U.S. National Archives and Records Administration (DOCUMERICA, Record Group 412), via Wikimedia Commons",
+    "caption": "View along Galena Street in Aspen toward the Ajax (Aspen Mountain) ski area (original NARA title: 'Looking north on Galena Street to the Ajax Mountain ski area').",
+    "date": "February 1974",
+    "credit": "Ron Hoffman / EPA DOCUMERICA, NARA NAID 554214",
+    "rights": "Public domain (Commons tag PD-USGov-EPA: work of an Environmental Protection Agency employee made as part of official duties; \"all EPA images are in the public domain\")"
+   },
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/LAST_RUN_OF_THE_DAY_ON_AJAX_MOUNTAIN._FAILING_LIGHT_AND_FLAGGING_LIMBS_CALL_FOR_EXTRA_CARE_NOW_-_NARA_-_554292.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:LAST_RUN_OF_THE_DAY_ON_AJAX_MOUNTAIN._FAILING_LIGHT_AND_FLAGGING_LIMBS_CALL_FOR_EXTRA_CARE_NOW_-_NARA_-_554292.jpg",
+    "institution": "U.S. National Archives and Records Administration (DOCUMERICA, Record Group 412), via Wikimedia Commons",
+    "caption": "Skiers on the last run of the day on Ajax Mountain.",
+    "date": "January 1974",
+    "credit": "Ron Hoffman / EPA DOCUMERICA, NARA NAID 554292",
+    "rights": "Public domain (Commons tag PD-USGov-EPA: work of an Environmental Protection Agency employee made as part of official duties; \"all EPA images are in the public domain\")"
+   },
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/LITTLE_NELL%27S_SNACK_BAR_AT_AJAX_MOUNTAIN_-_NARA_-_554219.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:LITTLE_NELL%27S_SNACK_BAR_AT_AJAX_MOUNTAIN_-_NARA_-_554219.jpg",
+    "institution": "U.S. National Archives and Records Administration (DOCUMERICA, Record Group 412), via Wikimedia Commons",
+    "caption": "Interior of Little Nell's snack bar at the base of Ajax Mountain.",
+    "date": "January 1974",
+    "credit": "Ron Hoffman / EPA DOCUMERICA, NARA NAID 554219",
+    "rights": "Public domain (Commons tag PD-USGov-EPA: work of an Environmental Protection Agency employee made as part of official duties; \"all EPA images are in the public domain\")"
+   },
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Skiers_on_Aspen_Mountain%2C_Colorado_in_1961.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Skiers_on_Aspen_Mountain,_Colorado_in_1961.jpg",
+    "institution": "Wikimedia Commons (crop of a U.S. Forest Service photograph held by the National Archives, RG 95-GP, via DPLA)",
+    "caption": "Skiers on Aspen Mountain in 1961.",
+    "date": "1961",
+    "credit": "U.S. Forest Service (Records of the Forest Service, RG 95-GP, negative 498391); crop uploaded by Commons user Buaidh",
+    "rights": "Creative Commons CC0 1.0 Universal Public Domain Dedication (as tagged on Commons; uploader lists it as 'own work' although it is a crop of a federal Forest Service photo)"
+   },
+   {
+    "image": null,
+    "image_found": "https://assets.aspenhistory.org/assets/2026/05/Dedication_1989.033.0003_Yale-Camera-Exchange-1024x794.jpg",
+    "page": "https://aspenhistory.org/aspen-snowsports-history-museum/history/",
+    "institution": "Aspen Historical Society",
+    "caption": "Formal dedication of Lift One and Lift Two, January 1947 (AHS object 1989.033.0003).",
+    "date": "1947",
+    "credit": "Yale Camera Exchange / Aspen Historical Society",
+    "rights": "Aspen Historical Society retains all rights; research/educational use only, written permission required for other use (use fees may apply)"
+   },
+   {
+    "image": null,
+    "image_found": "https://assets.aspenhistory.org/assets/2026/05/Lift-One_2002.015.0007_Aspen-Historical-Society-Hopf-Collection-1-1024x703.jpg",
+    "page": "https://aspenhistory.org/aspen-snowsports-history-museum/history/",
+    "institution": "Aspen Historical Society",
+    "caption": "Lift One on Aspen Mountain (AHS object 2002.015.0007), shown under the 1947 entry of the Lift One history timeline.",
+    "date": "circa 1947",
+    "credit": "Aspen Historical Society, Hopf Collection",
+    "rights": "Aspen Historical Society retains all rights; research/educational use only, written permission required for other use (use fees may apply)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Aspen Historical Society - Lift One history timeline",
+    "url": "https://aspenhistory.org/aspen-snowsports-history-museum/history/"
+   },
+   {
+    "title": "Aspen Historical Society - Local History Timeline",
+    "url": "https://aspenhistory.org/local-history-timeline/"
+   },
+   {
+    "title": "Wikipedia - Aspen Mountain (ski area)",
+    "url": "https://en.wikipedia.org/wiki/Aspen_Mountain_(ski_area)"
+   },
+   {
+    "title": "Wikipedia - Aspen Skiing Company",
+    "url": "https://en.wikipedia.org/wiki/Aspen_Skiing_Company"
+   },
+   {
+    "title": "Aspen Snowmass - Celebrating our 75th anniversary season",
+    "url": "https://www.aspensnowmass.com/discover/experiences/stories/celebrating-our-75th-anniversary-season"
+   },
+   {
+    "title": "Aspen Times - New Ajax terrain renamed Hero's (Sept. 12, 2023)",
+    "url": "https://www.aspentimes.com/news/new-ajax-terrain-renamed-heros-to-honor-jim-crown-and-other-aspen-heros/"
+   },
+   {
+    "title": "Wikimedia Commons - Category: Aspen Mountain (ski area)",
+    "url": "https://commons.wikimedia.org/wiki/Category:Aspen_Mountain_(ski_area)"
+   },
+   {
+    "title": "Archive Aspen (AHS) - rights statement",
+    "url": "https://archiveaspen.org/"
+   }
+  ]
+ },
+ "aspenhighlands": {
+  "name": "Aspen Highlands",
+  "opened": "1958",
+  "founders": [
+   "Whipple Van Ness \"Whip\" Jones"
+  ],
+  "summary": "Aspen Highlands is one of the four ski areas at Aspen, Colorado, and the one with the steepest reputation. It was developed by Whipple Van Ness \"Whip\" Jones, a Harvard-educated businessman who had bought ranch land at its base in the 1950s and leased the mountain from the U.S. Forest Service; Pete Seibert and Earl Eaton, later the founders of Vail, laid out the trails. Highlands opened for the 1958-59 season as an independent competitor to the Aspen Skiing Corporation, with former Olympic racer Stein Eriksen directing the ski school, and it remained under Jones's control for more than three decades. After a decline in the 1980s Jones gave the area to Harvard University, which sold it to developer Gerald Hines; Aspen Skiing Company took over operations for the 1993-94 season. It is known above all for Highland Bowl, where three patrollers died in a 1984 avalanche and which was opened to the public in stages from 1997, with the full bowl in the area by 2002. The Deep Temerity lift followed in 2005.",
+  "timeline": [
+   {
+    "year": "1950s",
+    "event": "Whip Jones buys 156 acres at the base from the T Lazy 7 Ranch; a Forest Service study favors the site for skiing and he leases about 4,000 acres of national forest.",
+    "source": "https://www.aspentimes.com/news/little-fanfare-for-60th-anniversary-of-aspen-highlands-and-buttermilk/"
+   },
+   {
+    "year": "1956",
+    "event": "Aspen Mountain's Little Nell T-bar is replaced by Lift 4 and the old T-bar is bought by Jones for Aspen Highlands.",
+    "source": "https://aspenhistory.org/local-history-timeline/"
+   },
+   {
+    "year": "1958",
+    "event": "Aspen Highlands opens for the 1958-59 season (November 1958 per the Aspen Historical Society) with two chairlifts, a T-bar and a short rope tow; Stein Eriksen is ski school director. The Colorado Snowsports Museum counts three lifts, including what was called the world's longest single-section double chairlift.",
+    "source": "https://www.aspentimes.com/news/little-fanfare-for-60th-anniversary-of-aspen-highlands-and-buttermilk/"
+   },
+   {
+    "year": "1958",
+    "event": "A Fritz Benedict-designed A-frame base lodge is completed for the opening; about 30,000 skier visits are recorded in the first season.",
+    "source": "https://www.aspentimes.com/explore-summit/entertainment/aspen-times-weekly/aspen-history-aspens-new-highlands-area/"
+   },
+   {
+    "year": "1970s",
+    "event": "With the Cloud 9 and Loge Peak lifts running, Highlands has its heyday; ski school director Fred Iselin promotes the Graduated Length Method and the patrol stages jumps over the Cloud 9 building. Skier days reach about 321,000 by 1978.",
+    "source": "https://www.aspentimes.com/news/buttermilk-aspen-highlands-hit-50/"
+   },
+   {
+    "year": "1983",
+    "event": "Snowboarding is allowed at Aspen Highlands, the first of the Aspen areas to permit it.",
+    "source": "https://aspenhistory.org/local-history-timeline/"
+   },
+   {
+    "year": "1984",
+    "event": "On March 31 an avalanche released during control work in Highland Bowl kills patrollers Chris Kessler, Tom Snyder and Craig Soddy.",
+    "source": "https://en.wikipedia.org/wiki/Aspen_Highlands"
+   },
+   {
+    "year": "1986-1991",
+    "event": "Rick Jones, Whip Jones's grandson, manages Highlands during a period of declining visits and little investment.",
+    "source": "https://www.aspentimes.com/news/buttermilk-aspen-highlands-hit-50/"
+   },
+   {
+    "year": "1992-1993",
+    "event": "Jones donates the ski area to Harvard University (sources give 1992, 1993 or 1994 for the gift). Harvard sells to developer Gerald Hines, and Aspen Skiing Company takes over operations for the 1993-94 season.",
+    "source": "https://aspenhistory.org/local-history-timeline/"
+   },
+   {
+    "year": "1997",
+    "event": "Aspen Skiing Company's patrol begins opening sections of Highland Bowl to the public.",
+    "source": "https://www.aspentimes.com/news/buttermilk-aspen-highlands-hit-50/"
+   },
+   {
+    "year": "1998-1999",
+    "event": "Construction of Highlands Village begins at the base and the Cloud Nine Cafe opens (1998); a new Cloud Nine lift is built in 1999.",
+    "source": "https://aspenhistory.org/local-history-timeline/"
+   },
+   {
+    "year": "2002",
+    "event": "Highland Bowl is fully opened and officially becomes part of the ski area for the 2002-03 season, adding 18 runs.",
+    "source": "https://www.aspensnowmass.com/discover/experiences/stories/celebrating-our-75th-anniversary-season"
+   },
+   {
+    "year": "2005",
+    "event": "The Deep Temerity triple chair opens for 2005-06, eliminating the long traverse out of the bowl and adding about 180 acres.",
+    "source": "https://en.wikipedia.org/wiki/Aspen_Highlands"
+   },
+   {
+    "year": "2017",
+    "event": "The trail map is revised in December to show no beginner terrain.",
+    "source": "https://en.wikipedia.org/wiki/Aspen_Highlands"
+   }
+  ],
+  "places": [
+   {
+    "name": "Highland Bowl",
+    "note": "Hike-to bowl below 12,392-foot Highland Peak, reached from the top of the Loge Peak lift. Inside the permit boundary since 1958 but opened in stages only from 1997, with the whole bowl open by 2002.",
+    "source": "https://en.wikipedia.org/wiki/Aspen_Highlands"
+   },
+   {
+    "name": "Kessler's Bowl, Snyder's Ridge and Soddbuster",
+    "note": "Three runs named for patrollers Chris Kessler, Tom Snyder and Craig Soddy, killed in the 1984 Highland Bowl avalanche.",
+    "source": "https://en.wikipedia.org/wiki/Aspen_Highlands"
+   },
+   {
+    "name": "G-Zones, B-Zones and Y-Zones",
+    "note": "Sectors of Highland Bowl named for ski-wax colors: green wax for the coldest snow on the shadiest aspects, then blue and yellow.",
+    "source": "https://en.wikipedia.org/wiki/Aspen_Highlands"
+   },
+   {
+    "name": "Deep Temerity",
+    "note": "Fixed-grip triple chair opened in 2005 at a cost of about $2.7 million; it serves Steeplechase, the Temerity glades and the bottom of Highland Bowl.",
+    "source": "https://en.wikipedia.org/wiki/Aspen_Highlands"
+   },
+   {
+    "name": "Cloud Nine",
+    "note": "Mid-mountain lift and area; in the 1970s the ski patrol's midday jump over the Cloud 9 building became a regular attraction. A new lift was built in 1999 and the Cloud Nine Cafe (now bistro) opened in 1998.",
+    "source": "https://www.aspentimes.com/news/buttermilk-aspen-highlands-hit-50/"
+   },
+   {
+    "name": "Loge Peak",
+    "note": "Upper summit of the lift-served area at about 11,675 feet; Jones originally planned a gondola to it from the base. The Loge Peak lift is the starting point for the Highland Bowl hike.",
+    "source": "https://www.aspentimes.com/news/buttermilk-aspen-highlands-hit-50/"
+   },
+   {
+    "name": "Merry-Go-Round",
+    "note": "Mid-mountain restaurant dating from the 1960s, renovated in 2011.",
+    "source": "https://aspenhistory.org/local-history-timeline/"
+   }
+  ],
+  "photos": [
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/BOARDING_THE_CLOUD_9_CHAIRLIFT_AT_THE_ASPEN_HIGHLAND_SKI_AREA%2C_THE_HIGHEST_SKI_SLOPE_AT_ASPEN-11%2C800_FEET_-_NARA_-_554245.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:BOARDING_THE_CLOUD_9_CHAIRLIFT_AT_THE_ASPEN_HIGHLAND_SKI_AREA,_THE_HIGHEST_SKI_SLOPE_AT_ASPEN-11,800_FEET_-_NARA_-_554245.jpg",
+    "institution": "U.S. National Archives and Records Administration (DOCUMERICA, Record Group 412), via Wikimedia Commons",
+    "caption": "Skiers boarding the Cloud 9 chairlift at Aspen Highlands.",
+    "date": "January 1974",
+    "credit": "Ron Hoffman / EPA DOCUMERICA, NARA NAID 554245",
+    "rights": "Public domain (Commons tag PD-USGov-EPA: work of an Environmental Protection Agency employee made as part of official duties; \"all EPA images are in the public domain\")"
+   },
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/ALL_THE_LIFTS_AT_ASPEN_ARE_CHAIRLIFTS._THIS_ONE_IS_GOING_UP_11%2C800_FEET_ON_ASPEN_HIGHLANDS_MOUNTAIN%2C_HIGHEST_SKI_AREA..._-_NARA_-_554248.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:ALL_THE_LIFTS_AT_ASPEN_ARE_CHAIRLIFTS._THIS_ONE_IS_GOING_UP_11,800_FEET_ON_ASPEN_HIGHLANDS_MOUNTAIN,_HIGHEST_SKI_AREA..._-_NARA_-_554248.jpg",
+    "institution": "U.S. National Archives and Records Administration (DOCUMERICA, Record Group 412), via Wikimedia Commons",
+    "caption": "Chairlift climbing toward 11,800 feet on Aspen Highlands.",
+    "date": "January 1974",
+    "credit": "Ron Hoffman / EPA DOCUMERICA, NARA NAID 554248",
+    "rights": "Public domain (Commons tag PD-USGov-EPA: work of an Environmental Protection Agency employee made as part of official duties; \"all EPA images are in the public domain\")"
+   },
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/SKIING_DOWN_AN_EXPERT_TRAIL_ON_ASPEN_HIGHLANDS_MOUNTAIN_EXPERT_TRAILS_TEND_TO_BE_STEEP%2C_NARROW_AND_FULL_OF_MOGULS_-_NARA_-_554252.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SKIING_DOWN_AN_EXPERT_TRAIL_ON_ASPEN_HIGHLANDS_MOUNTAIN_EXPERT_TRAILS_TEND_TO_BE_STEEP,_NARROW_AND_FULL_OF_MOGULS_-_NARA_-_554252.jpg",
+    "institution": "U.S. National Archives and Records Administration (DOCUMERICA, Record Group 412), via Wikimedia Commons",
+    "caption": "Skier descending a steep, moguled expert trail at Aspen Highlands.",
+    "date": "January 1974",
+    "credit": "Ron Hoffman / EPA DOCUMERICA, NARA NAID 554252",
+    "rights": "Public domain (Commons tag PD-USGov-EPA: work of an Environmental Protection Agency employee made as part of official duties; \"all EPA images are in the public domain\")"
+   },
+   {
+    "image": null,
+    "image_found": "https://swiftmedia.s3.amazonaws.com/mountain.swiftcom.com/images/sites/5/2023/06/07014712/9b4909aa-a704-546c-8dac-16939c1e6ca8-scaled.jpg",
+    "page": "https://www.aspentimes.com/explore-summit/entertainment/aspen-times-weekly/aspen-history-aspens-new-highlands-area/",
+    "institution": "Aspen Historical Society (published in The Aspen Times)",
+    "caption": "The A-frame base restaurant at Aspen Highlands under construction, from the front page of the Aspen Times of October 23, 1958.",
+    "date": "1958",
+    "credit": "Mary Eshbaugh Hayes / Aspen Historical Society",
+    "rights": "not stated on the article page; Aspen Historical Society's archive states it retains all rights and requires written permission"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia - Aspen Highlands",
+    "url": "https://en.wikipedia.org/wiki/Aspen_Highlands"
+   },
+   {
+    "title": "Aspen Times - Buttermilk, Aspen Highlands hit 50",
+    "url": "https://www.aspentimes.com/news/buttermilk-aspen-highlands-hit-50/"
+   },
+   {
+    "title": "Aspen Times - Little fanfare for 60th anniversary of Aspen Highlands and Buttermilk",
+    "url": "https://www.aspentimes.com/news/little-fanfare-for-60th-anniversary-of-aspen-highlands-and-buttermilk/"
+   },
+   {
+    "title": "Aspen Historical Society - Local History Timeline",
+    "url": "https://aspenhistory.org/local-history-timeline/"
+   },
+   {
+    "title": "Colorado Snowsports Museum Hall of Fame - Whip Jones",
+    "url": "https://www.snowsportsmuseum.org/hall-of-fame-all/whip-jones"
+   },
+   {
+    "title": "Aspen Snowmass - Celebrating our 75th anniversary season",
+    "url": "https://www.aspensnowmass.com/discover/experiences/stories/celebrating-our-75th-anniversary-season"
+   },
+   {
+    "title": "Aspen Times / AHS - Aspen History: 'Aspen's new Highlands Area'",
+    "url": "https://www.aspentimes.com/explore-summit/entertainment/aspen-times-weekly/aspen-history-aspens-new-highlands-area/"
+   },
+   {
+    "title": "Wikimedia Commons - Category: Aspen Highlands",
+    "url": "https://commons.wikimedia.org/wiki/Category:Aspen_Highlands"
+   }
+  ]
+ },
+ "buttermilk": {
+  "name": "Buttermilk",
+  "opened": "1958",
+  "founders": [
+   "Friedl Pfeifer",
+   "Art Pfister"
+  ],
+  "summary": "Buttermilk is the smallest and gentlest of the four ski areas at Aspen, Colorado, on land west of Maroon Creek. It was conceived by Friedl Pfeifer, co-founder of the Aspen Skiing Corporation and head of the Aspen Ski School, who bought land there in 1953 because he feared beginners and families were avoiding Aspen's steep terrain. When the corporation declined to develop it, Pfeifer joined neighboring rancher Art Pfister, and Buttermilk opened for the 1958-59 season with a single 4,000-foot T-bar. Aspen Skiing Corporation took over the area in 1963 and added lifts on the steeper Tiehack side in 1969 and 1983. Snowboarding was permitted from 1985. Since the early 2000s the mountain has been best known as the home of ESPN's Winter X Games, held there each January, and for its terrain parks and superpipe; it also hosted the 2021 FIS Snowboard and Freeski World Championships. High-speed quads serve West Buttermilk (2004) and Tiehack (2011), and a $23 million base makeover was announced in 2022.",
+  "timeline": [
+   {
+    "year": "1953",
+    "event": "Friedl Pfeifer buys about 300 acres west of Aspen with the aim of creating gentle teaching terrain.",
+    "source": "https://www.aspentimes.com/news/little-fanfare-for-60th-anniversary-of-aspen-highlands-and-buttermilk/"
+   },
+   {
+    "year": "1958",
+    "event": "Buttermilk opens for the 1958-59 season, developed by Pfeifer and rancher Art Pfister after Aspen Skiing Corp. declined to take part. It has a 4,000-foot Doppelmayr T-bar rising 720 vertical feet and a base restaurant designed by Jack Walls.",
+    "source": "https://www.aspentimes.com/news/little-fanfare-for-60th-anniversary-of-aspen-highlands-and-buttermilk/"
+   },
+   {
+    "year": "1958-59",
+    "event": "About 16,400 skier visits are counted in the first season; Pfeifer buses ski-school students out from Rubey Park in Aspen.",
+    "source": "https://www.aspentimes.com/news/little-fanfare-for-60th-anniversary-of-aspen-highlands-and-buttermilk/"
+   },
+   {
+    "year": "1963",
+    "event": "Pfeifer sells his interest in Buttermilk Mountain Skiing Corp. in the summer and Aspen Skiing Corporation takes over the area, merging the ski schools.",
+    "source": "https://aspenhistory.org/local-history-timeline/"
+   },
+   {
+    "year": "1969",
+    "event": "The Upper Tiehack lift is installed, extending the steeper east side of the mountain.",
+    "source": "https://www.aspentimes.com/news/buttermilk-aspen-highlands-hit-50/"
+   },
+   {
+    "year": "1983",
+    "event": "The Lower Tiehack lift is installed.",
+    "source": "https://www.aspentimes.com/news/buttermilk-aspen-highlands-hit-50/"
+   },
+   {
+    "year": "1985",
+    "event": "Snowboarding is allowed on Buttermilk; a demonstration on Tiehack is photographed in 1986.",
+    "source": "https://aspenhistory.org/local-history-timeline/"
+   },
+   {
+    "year": "2002",
+    "event": "ESPN's Winter X Games, first held in 1997 elsewhere, move to Buttermilk and have been staged there every January since (the Aspen Historical Society timeline lists the first Buttermilk edition under 2001, Aspen Snowmass also says 2001; Wikipedia and the Aspen Times say 2002).",
+    "source": "https://www.aspentimes.com/news/high-points-buttermilks-star-turn/"
+   },
+   {
+    "year": "2004",
+    "event": "The West Buttermilk Express high-speed quad opens on the beginner terrain of the west side.",
+    "source": "https://en.wikipedia.org/wiki/Buttermilk_(ski_area)"
+   },
+   {
+    "year": "2011",
+    "event": "The Tiehack Express high-speed quad opens, serving the intermediate and advanced terrain of the Tiehack side.",
+    "source": "https://en.wikipedia.org/wiki/Buttermilk_(ski_area)"
+   },
+   {
+    "year": "2021",
+    "event": "Buttermilk hosts the FIS Snowboard and Freeski World Championships and US Grand Prix during the pandemic.",
+    "source": "https://www.aspensnowmass.com/discover/experiences/stories/celebrating-our-75th-anniversary-season"
+   },
+   {
+    "year": "2022",
+    "event": "Aspen Skiing Company announces a $23 million makeover of the Buttermilk base, targeted for the 2022-23 season.",
+    "source": "https://en.wikipedia.org/wiki/Aspen_Skiing_Company"
+   }
+  ],
+  "places": [
+   {
+    "name": "Buttermilk (name)",
+    "note": "According to Betty Pfister the founders chose the name for its 'easy-going ring'; local legends tie it to milk that churned to buttermilk on the haul up the hill, or to a drunken miner who remembered only buttermilk from his shopping list.",
+    "source": "https://www.aspentimes.com/news/buttermilk-aspen-highlands-hit-50/"
+   },
+   {
+    "name": "Tiehack",
+    "note": "Steeper eastern side of the mountain, named for the 'tie-hacks' who cut timbers for mine supports and railroad ties. First served by a T-bar; the Pfister family kept land at its base.",
+    "source": "https://www.aspentimes.com/news/buttermilk-aspen-highlands-hit-50/"
+   },
+   {
+    "name": "Sterner",
+    "note": "Early Tiehack runs were named Sterner #1, #2 and #3 after a family that once owned land at the base.",
+    "source": "https://www.aspentimes.com/news/buttermilk-aspen-highlands-hit-50/"
+   },
+   {
+    "name": "West Buttermilk",
+    "note": "The easiest of the three sectors (Tiehack, Main Buttermilk, West Buttermilk), served since 2004 by the West Buttermilk Express.",
+    "source": "https://en.wikipedia.org/wiki/Buttermilk_(ski_area)"
+   },
+   {
+    "name": "Summit Express",
+    "note": "High-speed quad serving the Main Buttermilk trails from the base area to the top.",
+    "source": "https://en.wikipedia.org/wiki/Buttermilk_(ski_area)"
+   },
+   {
+    "name": "X Games venue and superpipe",
+    "note": "The terrain park and half-pipe at the bottom of Main Buttermilk were built to competition standard for the Winter X Games, which Aspen Skiing Company attracted by offering the mountain as a dedicated venue.",
+    "source": "https://www.aspentimes.com/news/buttermilk-aspen-highlands-hit-50/"
+   },
+   {
+    "name": "Buttermilk base restaurant",
+    "note": "Original 1958 base lodge designed by architect Jack Walls, photographed in January 1959 with Pyramid Peak behind it.",
+    "source": "https://aspenhistory.org/local-history-timeline/"
+   }
+  ],
+  "photos": [
+   {
+    "image": null,
+    "image_found": "https://assets.aspenhistory.org/assets/2024/05/1999.019.0017_Buttermilk-Restaurant-1959-1024x698.jpg",
+    "page": "https://aspenhistory.org/local-history-timeline/",
+    "institution": "Aspen Historical Society",
+    "caption": "The base restaurant at Buttermilk with Pyramid Peak in the distance, January 1959 (AHS object 1999.019.0017).",
+    "date": "1959",
+    "credit": "Aspen Historical Society, Bob Harper Collection",
+    "rights": "Aspen Historical Society retains all rights; research/educational use only, written permission required for other use (use fees may apply)"
+   },
+   {
+    "image": null,
+    "image_found": "https://assets.aspenhistory.org/assets/2024/05/1998.034.0720_Snowboardong-on-Buttermilk-1986-1024x564.jpg",
+    "page": "https://aspenhistory.org/local-history-timeline/",
+    "institution": "Aspen Historical Society",
+    "caption": "Snowboarders descending Tiehack during a demonstration, 1986 (AHS object 1998.034.0720).",
+    "date": "1986",
+    "credit": "Aspen Historical Society, Aspen Times Collection",
+    "rights": "Aspen Historical Society retains all rights; research/educational use only, written permission required for other use (use fees may apply)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia - Buttermilk (ski area)",
+    "url": "https://en.wikipedia.org/wiki/Buttermilk_(ski_area)"
+   },
+   {
+    "title": "Aspen Times - Buttermilk, Aspen Highlands hit 50",
+    "url": "https://www.aspentimes.com/news/buttermilk-aspen-highlands-hit-50/"
+   },
+   {
+    "title": "Aspen Times - Little fanfare for 60th anniversary of Aspen Highlands and Buttermilk",
+    "url": "https://www.aspentimes.com/news/little-fanfare-for-60th-anniversary-of-aspen-highlands-and-buttermilk/"
+   },
+   {
+    "title": "Aspen Times - High Points: Buttermilk's star turn",
+    "url": "https://www.aspentimes.com/news/high-points-buttermilks-star-turn/"
+   },
+   {
+    "title": "Aspen Historical Society - Local History Timeline",
+    "url": "https://aspenhistory.org/local-history-timeline/"
+   },
+   {
+    "title": "Aspen Snowmass - Celebrating our 75th anniversary season",
+    "url": "https://www.aspensnowmass.com/discover/experiences/stories/celebrating-our-75th-anniversary-season"
+   },
+   {
+    "title": "Wikipedia - Aspen Skiing Company",
+    "url": "https://en.wikipedia.org/wiki/Aspen_Skiing_Company"
+   }
+  ]
+ },
+ "snowmass": {
+  "name": "Snowmass",
+  "opened": "1967",
+  "founders": [
+   "William \"Bill\" Janss (Janss Investment Corporation)",
+   "Aspen Skiing Corporation (D.R.C. Brown, president)"
+  ],
+  "summary": "Snowmass is the largest of the four Aspen ski areas, spread across Baldy and Burnt mountains above Brush Creek in the White River National Forest, about nine miles from Aspen, Colorado. The site was first put to the Forest Service in 1957 by Aspen architect Fritz Benedict, and from 1958 California developer Bill Janss bought ranches at its base. In the 1960s Janss and the Aspen Skiing Corporation agreed to split the work: the corporation would build and run the lifts while Janss developed the village. Snowmass-at-Aspen opened in mid-December 1967 with five double chairlifts, some 50 miles of trails and Stein Eriksen as ski school director. Janss sold the base property to American Cement Company in 1968. Later growth included the High Alpine and Alpine Springs lifts (1978), the first high-speed quads (1986), the Two Creeks base (1995), the Cirque surface lift to 12,510 feet (1997) and the Elk Camp Gondola and Village Express (2006) alongside a new Base Village. The area covers about 3,300 acres and takes its name from Snowmass Mountain, a fourteener several miles away.",
+  "timeline": [
+   {
+    "year": "1957",
+    "event": "Fritz Benedict and Hans Sarbach approach the Forest Service about a ski area on Baldy and Burnt mountains between the Brush Creek and Snowmass Creek drainages.",
+    "source": "https://www.coloradoskihistory.com/areahistory/snowmass.html"
+   },
+   {
+    "year": "1958",
+    "event": "Bill Janss begins buying ranch land at the base; by 1964 Janss Investment Corporation holds more than 2,860 acres.",
+    "source": "https://www.aspentimes.com/news/snowmass-40-and-counting/"
+   },
+   {
+    "year": "1962",
+    "event": "Aspen Skiing Corporation joins the project and a permit application for five lifts is filed; snowcat ski tours operate under a touring permit from the 1962-63 season.",
+    "source": "https://www.coloradoskihistory.com/areahistory/snowmass.html"
+   },
+   {
+    "year": "1964",
+    "event": "The Forest Service approves the Snowmass-at-Aspen ski area; in 1965 Janss and the corporation formalize a deal under which the corporation builds the lifts and Janss the base village.",
+    "source": "https://www.aspentimes.com/news/snowmass-40-and-counting/"
+   },
+   {
+    "year": "1967",
+    "event": "Snowmass-at-Aspen opens in mid-December (December 16 per the Aspen Times; December 17 per coloradoskihistory.com and Wikipedia) with five Riblet double chairlifts, about 50 miles of trails and a $6.50 lift ticket. More than 100,000 skier visits are logged in the first season.",
+    "source": "https://www.aspentimes.com/news/snowmass-40-and-counting/"
+   },
+   {
+    "year": "1968",
+    "event": "Janss announces in October that American Cement Company will take over the base-area property; he turns his attention to Sun Valley, Idaho.",
+    "source": "https://www.coloradoskihistory.com/areahistory/snowmass.html"
+   },
+   {
+    "year": "1977",
+    "event": "The Town of Snowmass Village incorporates as a home-rule town.",
+    "source": "https://www.aspentimes.com/news/snowmass-40-and-counting/"
+   },
+   {
+    "year": "1978",
+    "event": "The High Alpine and Alpine Springs chairlifts open, and Aspen Skiing Corporation is sold to 20th Century Fox.",
+    "source": "https://aspenhistory.org/local-history-timeline/"
+   },
+   {
+    "year": "1986",
+    "event": "Snowmass installs its first high-speed quads, Fanny Hill and Coney Glade; Big Burn is upgraded the following year.",
+    "source": "https://www.coloradoskihistory.com/areahistory/snowmass.html"
+   },
+   {
+    "year": "1988",
+    "event": "Snowboarding is allowed at Snowmass.",
+    "source": "https://aspenhistory.org/local-history-timeline/"
+   },
+   {
+    "year": "1995",
+    "event": "The Two Creeks base area and lift open after a scaled-down Burnt Mountain expansion is approved in 1994.",
+    "source": "https://aspenhistory.org/local-history-timeline/"
+   },
+   {
+    "year": "1997",
+    "event": "The Cirque surface lift opens to 12,510 feet, giving the longest lift-served vertical in the country at the time; it is promoted as the first lift run entirely on wind power.",
+    "source": "https://aspenhistory.org/local-history-timeline/"
+   },
+   {
+    "year": "2006",
+    "event": "The Elk Camp Gondola, the area's first gondola, opens in December from the base of Fanny Hill to the base of Elk Camp, part of $23 million in improvements that also brought the six-passenger Village Express; Base Village construction begins.",
+    "source": "https://www.aspentimes.com/news/snowmass-gets-its-gondola/"
+   },
+   {
+    "year": "2012",
+    "event": "Cafe Suzanne at the bottom of Elk Camp is torn down and replaced by the Elk Camp restaurant.",
+    "source": "https://aspenhistory.org/local-history-timeline/"
+   }
+  ],
+  "places": [
+   {
+    "name": "Big Burn",
+    "note": "Wide, open intermediate terrain named for a large fire in the 1880s that burned across what are now the ski trails; the cause of the fire is disputed.",
+    "source": "https://www.aspentimes.com/snowmass/snowmass-history-whats-in-a-name/"
+   },
+   {
+    "name": "Sam's Knob",
+    "note": "Knoll and lift on the west side, one of the five original chairlifts. Aspen Times history columns credit the name to rancher Sam Stapleton, whose sheep grazed the meadows (from a search summary of the column; not opened directly).",
+    "source": "https://www.aspentimes.com/snowmass/history-trail-names-west-side/"
+   },
+   {
+    "name": "Elk Camp",
+    "note": "Eastern sector named for an old elk calving ground where many elk gather in spring; served by the Elk Camp Gondola since 2006.",
+    "source": "https://www.aspentimes.com/snowmass/snowmass-history-whats-in-a-name/"
+   },
+   {
+    "name": "Alpine Springs",
+    "note": "Trail and lift named for the many springs near the top of the old number 8 lift.",
+    "source": "https://www.aspentimes.com/snowmass/snowmass-history-whats-in-a-name/"
+   },
+   {
+    "name": "Slot and Banzai Ridge",
+    "note": "'Slot Falls' arose from a 1974-75 trail-map typo for 'Slot Flats'; Banzai Ridge comes from a twisted tree that looked like a bonsai, the word being misheard as 'banzai'.",
+    "source": "https://www.aspentimes.com/snowmass/snowmass-history-whats-in-a-name/"
+   },
+   {
+    "name": "The Cirque",
+    "note": "High alpine headwall reached by a platter lift opened in 1997, topping out at 12,510 feet; the Cirque run was renamed Rocky Mountain High in 1998.",
+    "source": "https://aspenhistory.org/local-history-timeline/"
+   },
+   {
+    "name": "Fanny Hill",
+    "note": "Beginner slope above the village; site of one of the first high-speed quads (1986) and, from 2006, the Village Express and the foot of the Elk Camp Gondola.",
+    "source": "https://www.coloradoskihistory.com/areahistory/snowmass.html"
+   },
+   {
+    "name": "Snowmass (name)",
+    "note": "The resort takes its name from Snowmass Mountain, a 14,092-foot peak several miles away; the ski terrain itself lies on what were called Baldy and Burnt mountains.",
+    "source": "https://www.aspentimes.com/news/snowmass-40-and-counting/"
+   }
+  ],
+  "photos": [
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/ON_THE_BIG_BURN_TRAIL_FROM_THE_TOP_OF_SNOWMASS_MOUNTAIN_-_NARA_-_554253.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:ON_THE_BIG_BURN_TRAIL_FROM_THE_TOP_OF_SNOWMASS_MOUNTAIN_-_NARA_-_554253.jpg",
+    "institution": "U.S. National Archives and Records Administration (DOCUMERICA, Record Group 412), via Wikimedia Commons",
+    "caption": "Skiers on the Big Burn trail from the top of Snowmass.",
+    "date": "January 1974",
+    "credit": "Ron Hoffman / EPA DOCUMERICA, NARA NAID 554253",
+    "rights": "Public domain (Commons tag PD-USGov-EPA: work of an Environmental Protection Agency employee made as part of official duties; \"all EPA images are in the public domain\")"
+   },
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/06/ENJOYING_THE_VIEW_BEFORE_TAKING_RUN_FROM_THE_TOP_OF_SNOWMASS_MOUNTAIN_-_NARA_-_554251.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:ENJOYING_THE_VIEW_BEFORE_TAKING_RUN_FROM_THE_TOP_OF_SNOWMASS_MOUNTAIN_-_NARA_-_554251.jpg",
+    "institution": "U.S. National Archives and Records Administration (DOCUMERICA, Record Group 412), via Wikimedia Commons",
+    "caption": "Skiers taking in the view from the top of Snowmass before a run.",
+    "date": "January 1974",
+    "credit": "Ron Hoffman / EPA DOCUMERICA, NARA NAID 554251",
+    "rights": "Public domain (Commons tag PD-USGov-EPA: work of an Environmental Protection Agency employee made as part of official duties; \"all EPA images are in the public domain\")"
+   },
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/77/CHAIRLIFT_GOES_BY_CONDOMINIUMS_BUILT_ALONGSIDE_THE_SKI_SLOPE_AT_SNOWMASS_MOUNTAIN_-_NARA_-_554234.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:CHAIRLIFT_GOES_BY_CONDOMINIUMS_BUILT_ALONGSIDE_THE_SKI_SLOPE_AT_SNOWMASS_MOUNTAIN_-_NARA_-_554234.jpg",
+    "institution": "U.S. National Archives and Records Administration (DOCUMERICA, Record Group 412), via Wikimedia Commons",
+    "caption": "Chairlift passing slopeside condominiums at Snowmass.",
+    "date": "January 1974",
+    "credit": "Ron Hoffman / EPA DOCUMERICA, NARA NAID 554234",
+    "rights": "Public domain (Commons tag PD-USGov-EPA: work of an Environmental Protection Agency employee made as part of official duties; \"all EPA images are in the public domain\")"
+   },
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/HAWKING_BEER_TO_SKIERS_OUTSIDE_THE_TIMBER_LINE_RESTAURANT_AND_BAR_AT_SNOWMASS_MOUNTAIN_-_NARA_-_554215.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:HAWKING_BEER_TO_SKIERS_OUTSIDE_THE_TIMBER_LINE_RESTAURANT_AND_BAR_AT_SNOWMASS_MOUNTAIN_-_NARA_-_554215.jpg",
+    "institution": "U.S. National Archives and Records Administration (DOCUMERICA, Record Group 412), via Wikimedia Commons",
+    "caption": "Beer being sold to skiers outside the Timber Line restaurant and bar at Snowmass.",
+    "date": "January 1974",
+    "credit": "Ron Hoffman / EPA DOCUMERICA, NARA NAID 554215",
+    "rights": "Public domain (Commons tag PD-USGov-EPA: work of an Environmental Protection Agency employee made as part of official duties; \"all EPA images are in the public domain\")"
+   },
+   {
+    "image": null,
+    "image_found": "https://assets.aspenhistory.org/assets/2024/05/2021.053.0026_Snowmass-1968-1024x682.jpg",
+    "page": "https://aspenhistory.org/local-history-timeline/",
+    "institution": "Aspen Historical Society",
+    "caption": "Skiers waiting at the Fanny Hill (Burlingame) lift with the Silvertree Inn behind, 1968 (AHS object 2021.053.0026).",
+    "date": "1968",
+    "credit": "Aspen Historical Society, David Hiser Collection",
+    "rights": "Aspen Historical Society retains all rights; research/educational use only, written permission required for other use (use fees may apply)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "coloradoskihistory.com - Snowmass",
+    "url": "https://www.coloradoskihistory.com/areahistory/snowmass.html"
+   },
+   {
+    "title": "Aspen Times - Snowmass: 40 and counting",
+    "url": "https://www.aspentimes.com/news/snowmass-40-and-counting/"
+   },
+   {
+    "title": "Aspen Times - Snowmass gets its gondola (Dec. 12, 2006)",
+    "url": "https://www.aspentimes.com/news/snowmass-gets-its-gondola/"
+   },
+   {
+    "title": "Aspen Times / AHS - Snowmass history: What's in a name?",
+    "url": "https://www.aspentimes.com/snowmass/snowmass-history-whats-in-a-name/"
+   },
+   {
+    "title": "Aspen Historical Society - Local History Timeline",
+    "url": "https://aspenhistory.org/local-history-timeline/"
+   },
+   {
+    "title": "Wikipedia - Snowmass (ski area)",
+    "url": "https://en.wikipedia.org/wiki/Snowmass_(ski_area)"
+   },
+   {
+    "title": "Wikimedia Commons - Category: Snowmass (ski area)",
+    "url": "https://commons.wikimedia.org/wiki/Category:Snowmass_(ski_area)"
+   }
+  ]
+ },
+ "sunlight": {
+  "name": "Sunlight Mountain Resort",
+  "opened": "1966",
+  "founders": [
+   "John Higgs",
+   "Sunlight Ranch Company (local shareholders, among them Carter Jackson)"
+  ],
+  "summary": "Sunlight Mountain Resort is a small ski area outside Glenwood Springs, Colorado, operating partly on national forest land under a Forest Service permit and describing itself as family-owned. Skiing at the site goes back to Holiday Hill, a rope-tow area that ran at what is now the base from 1946 to 1949. In 1965 John Higgs, a Chicago native, obtained a Forest Service permit for about 2,100 acres and sold stock to Glenwood Springs families and businesses to finance construction; the Sunlight Ranch Company opened the area on December 16, 1966, with one Riblet double chairlift, later called Primo. A second chair, Segundo, was added in 1973 using a lift built for Aspen Mountain in 1954, and a third, Tercero, came second-hand from Snowmass in 1987. A group of twelve shareholders took over in 1990-92, the steep 'Sunlight Extreme' terrain was added in 1993, and the name changed from Ski Sunlight to Sunlight Mountain Resort in 1996. In 2025 both Primo and Segundo - the latter by then Colorado's oldest operating chairlift - were replaced in the largest investment in the resort's history.",
+  "timeline": [
+   {
+    "year": "1946",
+    "event": "Holiday Hill opens at what is now the base of Sunlight with a single rope tow driven by a Buick engine; it closes in 1949 as Glenwood Springs backs the Red Mountain ski area instead.",
+    "source": "https://coloradoskihistory.com/lost/holidayhill.html"
+   },
+   {
+    "year": "1965",
+    "event": "John Higgs meets with the Forest Service and receives a special-use permit for about 2,100 acres; stock is sold to local families, businesses and skiers to finance the project.",
+    "source": "https://www.coloradoskihistory.com/areahistory/sunlight.html"
+   },
+   {
+    "year": "1966",
+    "event": "Sunlight Ranch Company opens the ski area on December 16 with one Riblet double chair and a handful of trails; tickets cost $5.50 and about 15,000 skier days are recorded.",
+    "source": "https://www.coloradoskihistory.com/areahistory/sunlight.html"
+   },
+   {
+    "year": "1967",
+    "event": "A short double chair is bought for $21,000 from the failed Glenwood Mountain Park ski area for a beginner slope; it is later removed when a planned expansion across the valley is blocked by land issues.",
+    "source": "https://www.coloradoskihistory.com/areahistory/sunlight.html"
+   },
+   {
+    "year": "1973",
+    "event": "The Segundo chair is installed, using Aspen Mountain's 1954 Lift 3, which Aspen Skiing sold for 20,000 Sunlight shares; skier days rise to 38,000. (The Post Independent notes the lift served Aspen until 1969.)",
+    "source": "https://www.coloradoskihistory.com/areahistory/sunlight.html"
+   },
+   {
+    "year": "1987",
+    "event": "The Primo lift is improved and the Tercero chair, bought used from Snowmass, is installed, doubling uphill capacity.",
+    "source": "https://www.coloradoskihistory.com/areahistory/sunlight.html"
+   },
+   {
+    "year": "1990-1992",
+    "event": "Ownership changes through a stock purchase; Sunlight Inc., a group of twelve shareholders, takes over and stabilizes the finances.",
+    "source": "https://www.coloradoskihistory.com/areahistory/sunlight.html"
+   },
+   {
+    "year": "1993",
+    "event": "The 'Sunlight Extreme' expansion adds 12 black and double-black diamond trails.",
+    "source": "https://www.coloradoskihistory.com/areahistory/sunlight.html"
+   },
+   {
+    "year": "1996",
+    "event": "Ski Sunlight is renamed Sunlight Mountain Resort.",
+    "source": "https://www.coloradoskihistory.com/areahistory/sunlight.html"
+   },
+   {
+    "year": "2005-2006",
+    "event": "The resort is listed for sale in October 2005 at $50 million, and a Florida firm, Exquisite Development, is announced as buyer a year later (the sale's completion is not confirmed by the sources consulted; the resort today describes itself as family-owned).",
+    "source": "https://www.coloradoskihistory.com/areahistory/sunlight.html"
+   },
+   {
+    "year": "2018",
+    "event": "On March 31 the three East Ridge chutes are dedicated as Alligator Alleys in honor of ski racer Alice McKennis.",
+    "source": "https://en.wikipedia.org/wiki/Sunlight_Ski_Area"
+   },
+   {
+    "year": "2025",
+    "event": "Primo (1966) and Segundo run for the last time on April 6. Over the summer they are replaced by a Leitner-Poma quad and a refurbished triple from Arapahoe Basin (the former Lenawee lift), keeping the old names.",
+    "source": "https://www.postindependent.com/news/end-of-an-era-at-sunlight-colorados-oldest-chairlift-set-to-retire/"
+   },
+   {
+    "year": "2026",
+    "event": "Sunlight marks its 60th season in 2026-27 with a retro logo and anniversary events.",
+    "source": "https://www.aspentimes.com/news/sunlight-mountain-gears-up-for-60th-anniversary-season/"
+   }
+  ],
+  "places": [
+   {
+    "name": "Primo",
+    "note": "The original 1966 Riblet double chair and the main route to the summit; replaced in 2025 by a 'Loma' quad built by Leitner-Poma in Grand Junction, which kept the name.",
+    "source": "https://www.postindependent.com/news/year-in-review-sunlight-mountain-replaces-historic-lifts-with-largest-investment-in-resorts-history/"
+   },
+   {
+    "name": "Segundo",
+    "note": "Installed in 1973 from parts of Aspen Mountain's 1954 Lift 3 and long billed as Colorado's oldest operating chairlift; replaced in 2025 by a triple chair that formerly ran at Arapahoe Basin.",
+    "source": "https://www.postindependent.com/news/year-in-review-sunlight-mountain-replaces-historic-lifts-with-largest-investment-in-resorts-history/"
+   },
+   {
+    "name": "Tercero",
+    "note": "Third chair in the Spanish-numbered sequence, bought used from Snowmass and installed in 1987.",
+    "source": "https://www.coloradoskihistory.com/areahistory/sunlight.html"
+   },
+   {
+    "name": "Holiday Hill",
+    "note": "Rope-tow ski hill of 1946-1949 at today's base area, advertised as having the second-longest ski tow in the state; the forerunner of skiing at the site.",
+    "source": "https://coloradoskihistory.com/lost/holidayhill.html"
+   },
+   {
+    "name": "Sunlight Extreme",
+    "note": "Expert terrain of 12 black and double-black trails added in 1993; the resort says it has the third-steepest run in Colorado.",
+    "source": "https://www.coloradoskihistory.com/areahistory/sunlight.html"
+   },
+   {
+    "name": "Alligator Alleys",
+    "note": "Three steep East Ridge chutes dedicated on March 31, 2018 in honor of ski racer Alice McKennis.",
+    "source": "https://en.wikipedia.org/wiki/Sunlight_Ski_Area"
+   }
+  ],
+  "photos": [
+   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Ski_Lift_Little.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Ski_Lift_Little.JPG",
+    "institution": "Wikimedia Commons",
+    "caption": "Chairlift at Sunlight ski area, December 2008 (not a historic photograph; the only freely licensed image located).",
+    "date": "2008",
+    "credit": "Awitthoft (Commons user)",
+    "rights": "GNU Free Documentation License 1.2 or later; Creative Commons Attribution-Share Alike 4.0 International (also 3.0, 2.5, 2.0, 1.0)"
+   },
+   {
+    "image": null,
+    "image_found": "https://sunlightmtn.com/wp-content/uploads/2025/09/sunlight-mountain-vintage-solo-869x1024.jpg",
+    "page": "https://sunlightmtn.com/explore/",
+    "institution": "Sunlight Mountain Resort (resort website, not an archive)",
+    "caption": "Undated vintage photograph of a lone skier, shown in 'The Early Days' section of the resort's About page.",
+    "date": "undated",
+    "credit": "not given",
+    "rights": "not stated"
+   },
+   {
+    "image": null,
+    "page": "https://www.coloradoskihistory.com/areahistory/sunlight.html",
+    "institution": "coloradoskihistory.com (photos credited there to Paul Hauk / Colorado Snowsports Museum)",
+    "caption": "Historic views of Sunlight and its lifts illustrating the area history page; direct image URLs were not confirmed.",
+    "date": "undated",
+    "credit": "Paul Hauk / Colorado Snowsports Museum (as credited on the related Holiday Hill page)",
+    "rights": "not stated"
+   }
+  ],
+  "sources": [
+   {
+    "title": "coloradoskihistory.com - Sunlight",
+    "url": "https://www.coloradoskihistory.com/areahistory/sunlight.html"
+   },
+   {
+    "title": "coloradoskihistory.com - Holiday Hill (lost ski area)",
+    "url": "https://coloradoskihistory.com/lost/holidayhill.html"
+   },
+   {
+    "title": "Wikipedia - Sunlight Ski Area",
+    "url": "https://en.wikipedia.org/wiki/Sunlight_Ski_Area"
+   },
+   {
+    "title": "Sunlight Mountain Resort - About Sunlight",
+    "url": "https://sunlightmtn.com/explore/"
+   },
+   {
+    "title": "Post Independent - Year in Review: Sunlight Mountain replaces historic lifts (Jan. 5, 2026)",
+    "url": "https://www.postindependent.com/news/year-in-review-sunlight-mountain-replaces-historic-lifts-with-largest-investment-in-resorts-history/"
+   },
+   {
+    "title": "Post Independent - End of an era at Sunlight: Colorado's oldest chairlift set to retire (Apr. 3, 2025)",
+    "url": "https://www.postindependent.com/news/end-of-an-era-at-sunlight-colorados-oldest-chairlift-set-to-retire/"
+   },
+   {
+    "title": "Aspen Times / Post Independent - Sunlight Mountain gears up for 60th anniversary season",
+    "url": "https://www.aspentimes.com/news/sunlight-mountain-gears-up-for-60th-anniversary-season/"
+   }
+  ]
+ }
+}
