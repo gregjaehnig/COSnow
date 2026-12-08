@@ -21,7 +21,7 @@ for k,r in C.items():
     if rc and not any(c.get('yt') for c in r['cams']):
         # the resort's own stake camera, read from its webcam page
         first=r['cams'][0] if r['cams'] else {}
-        rows+= [(k,r,dict(name=x.get('title') or 'Snow stake',share=first.get('share'),by=first.get('by'),by_url=RC[k]['page'],media=x)) for x in rc]
+        rows+= [(k,r,dict(name=x['title'] if 'stake' in (x.get('title') or '').lower() else 'Snow stake',share=first.get('share'),by=first.get('by'),by_url=RC[k]['page'],media=x)) for x in rc]
     else: rows+=[(k,r,c) for c in r['cams']]
 for k,r,c in sorted(rows,key=lambda x:(not (x[2].get('yt') or x[2].get('media')),x[1]['name'])):
     ps=of(k); by=c.get('by_url') or ''
