@@ -179,7 +179,7 @@ def roads():
         d=''.join(f'<p class="note"><b>Way around:</b> {esc(t)} <a href="{u}">Open in Google Maps</a></p>' for t,u in detours(c.get('mp')))
         out.append(f'<div class="closed"><p class="big-closed">I-70 closed{" "+esc(c["dir"])+"bound" if c["dir"] else ""}</p><p>{esc(c["where"])}</p>{d}</div>')
     rest=[x for x in I['incidents'] if not x['closed']]
-    if rest or I['planned']: out.append('<ul class="incs">'+''.join(item(x,'sev-'+str(x.get('severity') or '')) for x in rest)+''.join(item(x,'plan') for x in I['planned'] if not x['closed'])+'</ul>')
+    if rest or I['planned']: out.append('<ul class="incs">'+''.join(item(x,'sev-'+str(x.get('severity') or '')) for x in rest)+''.join(item(x,'sev-major' if x['closed'] else 'plan') for x in I['planned'])+'</ul>')
     elif not R.get('closures'): out.append('<p class="big-ok">Nothing reported between Golden and Vail</p>')
     if I['segs']: out.append('<div class="tw"><table class="tf"><thead><tr><th>Road surface, Golden to Vail</th><th>Now</th><th>CDOT forecast</th></tr></thead><tbody>'+''.join(f'<tr><th>Mile {round(s["b"])} to {round(s["a"])}<small>{esc(s["name"])}</small></th><td class="{"ok" if s["cond"]=="dry" else "busy"+(" l3" if s["closed"] else " l1")}">{esc(s["cond"].capitalize())}</td><td class="ok">{esc(s["fx"])}</td></tr>' for s in I['segs'])+'</tbody></table></div>')
     o=[]

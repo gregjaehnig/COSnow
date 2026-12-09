@@ -41,7 +41,7 @@ def all_lanes_closed(p):
     return False
 def full_closure(p):
     msg=str(p.get('travelerInformationMessage') or ''); low=msg.lower()
-    if 'reopen' in low or 'ramp' in low or str(p.get('status','')).lower()=='event cleared': return False
+    if 'reopen' in low or re.search(r'ramp[^.]*\bclosed',low) or str(p.get('status','')).lower()=='event cleared': return False
     if re.search(r'closure|road closed',str(p.get('type') or ''),re.I): return True
     if re.search(r'\b(road|roadway|highway|interstate|all lanes|both directions|eastbound|westbound)\b[^.]*\bclosed\b',low) and not re.search(r'(shoulder|\b(left|right|center|one|two|three)\s+lanes?)[^.]*closed',low): return True
     return bool(all_lanes_closed(p))
@@ -64,11 +64,11 @@ def seg(p):
     return dict(id=str(p.get('id')),a=m[0],b=m[1],name=name,cond=', '.join(x for x in cond if x) or 'no report',fx=fx,closed=any('closed' in x.lower() for x in cond))
 out=dict(at=NOW.strftime('%-I:%M %p').lower(),
     i70=dict(incidents=sorted([inc(p) for p in live if within(p,'I-70',*I70)],key=lambda x:(not x['closed'],-(x['mp'] or 0))),
-             planned=[inc(p) for p in plan if within(p,'I-70',*I70)],
+             planned=[dict(inc(p),type='Planned '+str(p.get('type') or 'work').lower()) for p in plan if within(p,'I-70',*I70)],
              segs=sorted([seg(p) for p in (COND or []) if within(p,'I-70',*I70)],key=lambda s:-s['a'])),
     others=[dict(label=lb,incidents=[inc(p) for p in live+plan if within(p,rt,a,b)],segs=sorted([seg(p) for p in (COND or []) if within(p,rt,a,b)],key=lambda s:s['a'])) for rt,a,b,lb in OTHER])
 # --- full closures of I-70: banner while active, one phone alert when first seen
-cl=[dict(id=x['id'],where=x['msg'],dir=x['dir'],mp=x['mp'],since=x['since']) for x in out['i70']['incidents']+out['i70']['planned'] if x['closed']]
+cl=[dict(id=x['id'],where=x['msg'],dir=x['dir'],mp=x['mp'],since=x['since']) for x in out['i70']['incidents'] if x['closed']]   # planned roadwork closures are listed, but raise no banner or alert
 cl+=[dict(id='cond'+s['id'],where=s['name']+' (mile '+str(round(s['a']))+' to '+str(round(s['b']))+'). '+s['cond'].capitalize()+'.',dir='',mp=round((s['a']+s['b'])/2,1),since='') for s in out['i70']['segs'] if s['closed']]
 out['closures']=cl
 SF='history/road_alerts.json'; st=json.load(open(SF)) if os.path.exists(SF) else {}
