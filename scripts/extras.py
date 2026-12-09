@@ -131,6 +131,35 @@ for n in range(7):
         x['date']=dt; x['day']=dt.strftime('%A')+(' (today)' if n==0 else ''); x['label']=dt.strftime('%a %b ')+str(dt.day); x['today']=n==0
         days.append(x)
 T=[]
+# --- drive time right now: the latest CDOT reading from the log, against the quickest time the log has seen
+def drive_now():
+    try:
+        cols=json.load(open('history/traveltimes_cols.json')); rows=[r.strip().split(',') for r in open('history/traveltimes.csv') if r.strip()]
+    except Exception: return ''
+    if not rows: return ''
+    last=rows[-1]; at=datetime.datetime.strptime(last[0],'%y%m%d%H%M').replace(tzinfo=NOW.tzinfo); age=(NOW-at).total_seconds()/60
+    def col(name):
+        if name not in cols: return None,None
+        i=cols.index(name)+1; v=[int(r[i]) for r in rows if len(r)>i and r[i]]
+        cur=int(last[i]) if len(last)>i and last[i] else None
+        return cur,(min(v) if len(v)>=20 else None)
+    def table(title,items):
+        out=''
+        for label,name in items:
+            cur,best=col(name)
+            if cur is None: continue
+            extra=cur-best if best is not None else None
+            tag='' if extra is None else '<span class="dly ok">clear</span>' if extra<5 else f'<span class="dly {"l1" if extra<15 else "l2" if extra<35 else "l3"}">+{extra} min</span>'
+            out+=f'<tr><td>{esc(label)}</td><td class="num"><b>{cur//60}:{cur%60:02d}</b></td><td class="num">{tag}</td></tr>' if cur>=60 else f'<tr><td>{esc(label)}</td><td class="num"><b>{cur} min</b></td><td class="num">{tag}</td></tr>'
+        return f'<div class="tw"><table><thead><tr><th>{title}</th><th class="num">Now</th><th class="num">Delay</th></tr></thead><tbody>{out}</tbody></table></div>' if out else ''
+    eb=table('Eastbound (home)',[('Vail to C-470','070E177 Vail (VMS) to DEN/C-470'),('Copper to the tunnel','070E195 Copper (VMS) to Tunnel'),('Frisco to C-470','070E201 Frisco (VMS) to DEN/C-470'),('Silverthorne to C-470','070E204 Silverthorne to DEN/C-470'),('Tunnel approach to C-470','070E213 EJT Approach to DEN/C-470'),('Silver Plume to C-470','070E224 Silver Plume to DEN/C-470')])
+    wb=table('Westbound (out)',[('C-470 to Idaho Springs','070W260 DEN/C-470 (VMS) to Idaho Springs'),('C-470 to the tunnel','070W260 DEN/C-470 (VMS) to Tunnel (east entrance)'),('C-470 to Vail','070W260 DEN/C-470 (VMS) to Vail'),('Empire (US 40) to Silverthorne','070W232 US 40/Empire to Silverthorne'),('Empire (US 40) to Frisco','070W232 US 40/Empire to Frisco'),('Silverthorne to Vail','070W205 Silverthorne to Vail')])
+    if not (eb or wb): return ''
+    when=at.strftime('%-I:%M %p').lower()+('' if at.date()==TODAY else at.strftime(' on %A'))
+    stale=' This reading is more than an hour old; the page refreshes every half hour from 4 am to 7:30 pm.' if age>75 else ''
+    base='Delay is the extra time over the quickest drive this page has logged for that stretch.' if len(rows)>=20 else 'Delays will appear once the page has logged enough readings to know the clear-road time.'
+    return f'<section class="panel"><h3>Drive time right now</h3><p class="note" style="margin-bottom:8px">CDOT travel times on I-70 as of <b>{when}</b>. {base}{stale}</p><div class="drv">{wb}{eb}</div></section>'
+T.append(drive_now())
 used=sorted({x['src'] for x in days})
 head='GoI70 '+esc(title) if used==['GoI70'] else 'Seven-day outlook'
 src_note=('<p class="note" style="margin-bottom:8px">Days marked GoI70 are from the <a href="https://goi70.com/travel/">GoI70 '+esc(title.lower())+'</a>. ' if 'GoI70' in used else '<p class="note" style="margin-bottom:8px">GoI70 has not posted a forecast for the coming weekend yet; it usually arrives on Thursday. ')+('Days marked Estimate are this page\'s own rule-of-thumb guess from the day of the week, the point in the season and the snow forecast. It is not measured traffic.</p>' if 'Estimate' in used else '</p>')
