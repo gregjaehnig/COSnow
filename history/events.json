@@ -918,5 +918,21 @@
 "kind": "trail",
 "item": "Last Alamo",
 "diff": "b"
+},
+{
+"t": "2026-12-09T07:09:16.932568-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Sundial",
+"diff": "g"
+},
+{
+"t": "2026-12-09T07:09:16.932568-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Tomahawk Face",
+"diff": "b"
 }
 ]
