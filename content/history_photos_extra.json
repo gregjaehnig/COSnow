@@ -158,6 +158,24 @@
    "date": "February 5, 2016",
    "credit": "Carol M. Highsmith; Gates Frontiers Fund Colorado Collection, Carol M. Highsmith Archive",
    "rights": "No known restrictions on publication"
+  },
+  {
+   "image": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:36200:36277/full/1000,/0/default.jpg",
+   "page": "https://www.loc.gov/item/2017686760/",
+   "institution": "Library of Congress",
+   "caption": "A racer descends Howelsen Hill before the Winter Carnival fireworks",
+   "date": "2016",
+   "credit": "Carol M. Highsmith Archive, Library of Congress",
+   "rights": "Public domain (no known restrictions)"
+  },
+  {
+   "image": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:36200:36279/full/1000,/0/default.jpg",
+   "page": "https://www.loc.gov/item/2017686762/",
+   "institution": "Library of Congress",
+   "caption": "Skiers and snowboarders carrying flares and lights descend Howelsen Hill at the Winter Carnival",
+   "date": "2016",
+   "credit": "Carol M. Highsmith Archive, Library of Congress",
+   "rights": "Public domain (no known restrictions)"
   }
  ],
  "skicooper": [
@@ -331,6 +349,24 @@
    "date": "March 1961",
    "credit": "Charles E. Grover, U.S. Forest Service; 95-GP-1204-498392",
    "rights": "Public domain (U.S. government work); use unrestricted"
+  },
+  {
+   "image": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:36200:36267/full/1000,/0/default.jpg",
+   "page": "https://www.loc.gov/item/2017686750/",
+   "institution": "Library of Congress",
+   "caption": "Skiers descend Aspen Mountain",
+   "date": "2016",
+   "credit": "Carol M. Highsmith Archive, Library of Congress",
+   "rights": "Public domain (no known restrictions)"
+  },
+  {
+   "image": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:36800:36889/full/1000,/0/default.jpg",
+   "page": "https://www.loc.gov/item/2017687048/",
+   "institution": "Library of Congress",
+   "caption": "The Silver Queen Gondola above the town of Aspen",
+   "date": "2016",
+   "credit": "Carol M. Highsmith Archive, Library of Congress",
+   "rights": "Public domain (no known restrictions)"
   }
  ],
  "monarch": [
@@ -377,6 +413,82 @@
    "date": "1995",
    "credit": "Federal Highway Administration; NAID 7722425",
    "rights": "Public domain"
+  },
+  {
+   "image": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:36100:36151/full/1000,/0/default.jpg",
+   "page": "https://www.loc.gov/item/2017686634/",
+   "institution": "Library of Congress",
+   "caption": "Skiers descend a tree-lined run at Copper Mountain",
+   "date": "2016",
+   "credit": "Carol M. Highsmith Archive, Library of Congress",
+   "rights": "Public domain (no known restrictions)"
+  },
+  {
+   "image": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:36200:36211/full/1000,/0/default.jpg",
+   "page": "https://www.loc.gov/item/2017686694/",
+   "institution": "Library of Congress",
+   "caption": "The base of the slopes at Copper Mountain",
+   "date": "2016",
+   "credit": "Carol M. Highsmith Archive, Library of Congress",
+   "rights": "Public domain (no known restrictions)"
+  },
+  {
+   "image": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:36200:36232/full/1000,/0/default.jpg",
+   "page": "https://www.loc.gov/item/2017686715/",
+   "institution": "Library of Congress",
+   "caption": "Skiers at Copper Mountain",
+   "date": "2016",
+   "credit": "Carol M. Highsmith Archive, Library of Congress",
+   "rights": "Public domain (no known restrictions)"
+  }
+ ],
+ "telluride": [
+  {
+   "image": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:35800:35834/full/1000,/0/default.jpg",
+   "page": "https://www.loc.gov/item/2017686317/",
+   "institution": "Library of Congress",
+   "caption": "Ski-trail view above Telluride",
+   "date": "2016",
+   "credit": "Carol M. Highsmith Archive, Library of Congress",
+   "rights": "Public domain (no known restrictions)"
+  },
+  {
+   "image": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:35700:35771/full/1000,/0/default.jpg",
+   "page": "https://www.loc.gov/item/2017686254/",
+   "institution": "Library of Congress",
+   "caption": "The Telluride\u2013Mountain Village gondola",
+   "date": "2016",
+   "credit": "Carol M. Highsmith Archive, Library of Congress",
+   "rights": "Public domain (no known restrictions)"
+  },
+  {
+   "image": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:35700:35784/full/1000,/0/default.jpg",
+   "page": "https://www.loc.gov/item/2017686267/",
+   "institution": "Library of Congress",
+   "caption": "Along a chairlift line above Telluride",
+   "date": "2016",
+   "credit": "Carol M. Highsmith Archive, Library of Congress",
+   "rights": "Public domain (no known restrictions)"
+  }
+ ],
+ "crestedbutte": [
+  {
+   "image": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:33700:33775/full/1000,/0/default.jpg",
+   "page": "https://www.loc.gov/item/2015633791/",
+   "institution": "Library of Congress",
+   "caption": "Mount Crested Butte, seen from the road up from the Crystal River Valley",
+   "date": "2015",
+   "credit": "Carol M. Highsmith Archive, Library of Congress",
+   "rights": "Public domain (no known restrictions)"
+  },
+  {
+   "image": "https://tile.loc.gov/storage-services/service/pnp/habshaer/co/co0400/co0447/color/314464cv.jpg",
+   "page": "https://www.loc.gov/item/co0447/",
+   "institution": "Library of Congress",
+   "caption": "Crested Butte Historic District, the old mining town below the ski area",
+   "date": "",
+   "credit": "Historic American Buildings Survey, Library of Congress",
+   "rights": "Public domain (no known restrictions)"
   }
  ]
 }
