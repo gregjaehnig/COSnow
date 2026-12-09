@@ -68,6 +68,11 @@ jobs:
               gh api "repos/$GITHUB_REPOSITORY/issues" -f title="OPEN: $trail at $resort" -f body="@$GITHUB_REPOSITORY_OWNER $trail at $resort was first seen open on $label. https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/#winterpark" >/dev/null
             done
           fi
+          if [ -f data/road_alert_new.json ]; then
+            python3 -c "import json; [print(a['dir']+'|'+a['where'].replace('|',' ')) for a in json.load(open('data/road_alert_new.json'))]" | while IFS='|' read -r dir where; do
+              gh api "repos/$GITHUB_REPOSITORY/issues" -f title="I-70 CLOSED ${dir}" -f body="@$GITHUB_REPOSITORY_OWNER $where https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/#traffic" >/dev/null
+            done
+          fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

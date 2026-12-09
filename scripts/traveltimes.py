@@ -8,14 +8,12 @@ import os,sys,json,datetime,zoneinfo,urllib.request
 KEY=os.environ.get('COTRIP_API_KEY','').strip()
 if not KEY: print('traveltimes: no COTRIP_API_KEY, skipped'); sys.exit(0)
 try:
-    raw=urllib.request.urlopen('https://data.cotrip.org/api/v1/destinations?apiKey='+KEY,timeout=60).read()
+    raw=urllib.request.urlopen('https://data.cotrip.org/api/v1/destinations?limit=1000&apiKey='+KEY,timeout=60).read()
     d=json.loads(raw)
 except Exception as e:
     print('WARN traveltimes:',type(e).__name__,str(e).replace(KEY,'***')[:200]); sys.exit(0)
 items=d.get('features') if isinstance(d,dict) else d
 items=[(x.get('properties') or x) for x in (items or []) if isinstance(x,dict)]
-# keep a small sample of the feed's shape so the parser can be checked against real data
-json.dump(dict(n=len(items),sample=items[:3],i70=sorted(str(p.get('name')) for p in items if str(p.get('name','')).startswith('070'))),open('history/cotrip_sample.json','w'),indent=1,default=str)
 # keep I-70 between Vail (mile 176) and Golden (mile 262); the feed gives seconds, the log keeps minutes
 rows={}
 for p in items:

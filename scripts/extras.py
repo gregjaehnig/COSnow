@@ -160,6 +160,36 @@ def drive_now():
     base='Delay is the extra time over the quickest drive this page has logged for that stretch.' if len(rows)>=20 else 'Delays will appear once the page has logged enough readings to know the clear-road time.'
     return f'<section class="panel"><h3>Drive time right now</h3><p class="note" style="margin-bottom:8px">CDOT travel times on I-70 as of <b>{when}</b>. {base}{stale}</p><div class="drv">{wb}{eb}</div></section>'
 T.append(drive_now())
+# --- incidents, closures and road conditions from CDOT (scripts/roads.py)
+def detours(mp):
+    """Fixed suggestions by where I-70 is shut. They are this page's rules of thumb, not live routing."""
+    if mp is None: return []
+    if 205<=mp<=228: return [('US 6 over Loveland Pass, between Silverthorne or Keystone and the Loveland exit (216). It is steep, slower, and closes in storms.',gm('Silverthorne, CO','Georgetown, CO'))]
+    if 244<=mp<=262: return [('US 6 through Clear Creek Canyon between exit 244 and Golden, or US 40 over Floyd Hill between exits 244 and 254.',gm('Idaho Springs, CO','Golden, CO'))]
+    if 228<mp<244: return [('There is no real way around between Georgetown and Idaho Springs. From Summit County, US 285 via CO 9 and Hoosier Pass avoids the corridor; otherwise wait it out.',gm('Breckenridge, CO','Denver, CO'))]
+    if 171<=mp<205: return [('US 24 and CO 91 through Leadville, between Minturn (exit 171) and Copper Mountain (exit 195).',gm('Minturn, CO','Copper Mountain, CO'))]
+    return []
+def roads():
+    if not os.path.exists('data/roads.json'): return ''
+    R=json.load(open('data/roads.json')); I=R['i70']; out=[]
+    def item(x,cls=''):
+        meta=' · '.join(y for y in [x['type'],(x['dir']+'bound') if x['dir'] else '',f'mile {x["mp"]:g}' if x.get('mp') is not None else '',('since '+x['since']) if x.get('since') else ''] if y)
+        return f'<li class="{cls}"><b>{esc(meta)}</b><span>{esc(x["msg"])}</span></li>'
+    for c in R.get('closures',[]):
+        d=''.join(f'<p class="note"><b>Way around:</b> {esc(t)} <a href="{u}">Open in Google Maps</a></p>' for t,u in detours(c.get('mp')))
+        out.append(f'<div class="closed"><p class="big-closed">I-70 closed{" "+esc(c["dir"])+"bound" if c["dir"] else ""}</p><p>{esc(c["where"])}</p>{d}</div>')
+    rest=[x for x in I['incidents'] if not x['closed']]
+    if rest or I['planned']: out.append('<ul class="incs">'+''.join(item(x,'sev-'+str(x.get('severity') or '')) for x in rest)+''.join(item(x,'plan') for x in I['planned'] if not x['closed'])+'</ul>')
+    elif not R.get('closures'): out.append('<p class="big-ok">Nothing reported between Golden and Vail</p>')
+    if I['segs']: out.append('<div class="tw"><table class="tf"><thead><tr><th>Road surface, Golden to Vail</th><th>Now</th><th>CDOT forecast</th></tr></thead><tbody>'+''.join(f'<tr><th>Mile {round(s["b"])} to {round(s["a"])}<small>{esc(s["name"])}</small></th><td class="{"ok" if s["cond"]=="dry" else "busy"+(" l3" if s["closed"] else " l1")}">{esc(s["cond"].capitalize())}</td><td class="ok">{esc(s["fx"])}</td></tr>' for s in I['segs'])+'</tbody></table></div>')
+    o=[]
+    for r in R['others']:
+        if not (r['segs'] or r['incidents']): continue
+        cond='; '.join(dict.fromkeys(s['cond'] for s in r['segs'])) or 'no report'; bad=any(s['closed'] for s in r['segs']) or any(x['closed'] for x in r['incidents'])
+        o.append(f'<li class="{"bad" if bad else ""}"><b>{esc(r["label"])}</b><span>{esc(cond.capitalize())}.'+''.join(f' <em>{esc(x["type"])}{" (closed)" if x["closed"] else ""}:</em> {esc(x["msg"])}' for x in r['incidents'])+'</span></li>')
+    if o: out.append('<h4>Other roads to the resorts</h4><ul class="incs other">'+''.join(o)+'</ul>')
+    return f'<section class="panel"><h3>What\'s happening on I-70</h3><p class="note" style="margin-bottom:8px">Crashes, closures and road conditions reported by CDOT as of <b>{esc(R["at"])}</b>. This updates with the page every half hour, so for anything urgent check <a href="https://maps.cotrip.org/">COtrip\'s live map</a>.</p>'+''.join(out)+'</section>'
+T.append(roads())
 used=sorted({x['src'] for x in days})
 head='GoI70 '+esc(title) if used==['GoI70'] else 'Seven-day outlook'
 src_note=('<p class="note" style="margin-bottom:8px">Days marked GoI70 are from the <a href="https://goi70.com/travel/">GoI70 '+esc(title.lower())+'</a>. ' if 'GoI70' in used else '<p class="note" style="margin-bottom:8px">GoI70 has not posted a forecast for the coming weekend yet; it usually arrives on Thursday. ')+('Days marked Estimate are this page\'s own rule-of-thumb guess from the day of the week, the point in the season and the snow forecast. It is not measured traffic.</p>' if 'Estimate' in used else '</p>')

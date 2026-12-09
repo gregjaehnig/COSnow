@@ -12,7 +12,6 @@ python3 scripts/render.py    # one cropped SVG map per open resort
 python3 scripts/weather.py   # snow forecast and history rows
 python3 scripts/best.py      # best-bet ranking for today and tomorrow
 python3 scripts/roads.py       # CDOT incidents and road conditions (needs COTRIP_API_KEY)
-python3 scripts/_probe.py
 python3 scripts/traveltimes.py # log CDOT I-70 travel times (needs COTRIP_API_KEY)
 python3 scripts/extras.py    # snow stake webcams and I-70 traffic tab
 python3 scripts/historytab.py # resort histories from content/history.json
