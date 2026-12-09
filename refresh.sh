@@ -11,6 +11,7 @@ python3 scripts/build.py     # match trail names to the map geometry in geo/
 python3 scripts/render.py    # one cropped SVG map per open resort
 python3 scripts/weather.py   # snow forecast and history rows
 python3 scripts/best.py      # best-bet ranking for today and tomorrow
+python3 scripts/traveltimes.py # log CDOT I-70 travel times (needs COTRIP_API_KEY)
 python3 scripts/extras.py    # snow stake webcams and I-70 traffic tab
 python3 scripts/historytab.py # resort histories from content/history.json
 python3 scripts/page.py      # assemble dist/index.html

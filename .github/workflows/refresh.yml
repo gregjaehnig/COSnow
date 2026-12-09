@@ -43,6 +43,8 @@ jobs:
           npx playwright install --with-deps chromium
       - name: Rebuild both tabs
         run: ./refresh.sh
+        env:
+          COTRIP_API_KEY: ${{ secrets.COTRIP_API_KEY }}
       - name: Report resorts that failed to read
         if: always()
         run: cat data/failed.json || true
@@ -80,7 +82,7 @@ jobs:
         uses: actions/deploy-pages@v4
   next:
     # Keeps the page updating on time without GitHub's scheduler: wait for the next slot
-    # (:07 and :37 past the hour, 4:07 am to 4:37 pm MST), then start the next run.
+    # (:07 and :37 past the hour, 4:07 am to 7:37 pm MST), then start the next run.
     # A newer run cancels an older waiting one, so there is only ever one chain.
     needs: refresh
     if: always()
@@ -97,7 +99,7 @@ jobs:
           read -r WAIT MODE <<< "$(python3 - <<'PY'
           import datetime as d
           now=d.datetime.now(d.timezone.utc); t=(now+d.timedelta(minutes=15)).replace(second=0,microsecond=0)
-          while not (t.minute in (7,37) and 11<=t.hour<=23): t+=d.timedelta(minutes=1)
+          while not (t.minute in (7,37) and (11<=t.hour<=23 or t.hour<=2)): t+=d.timedelta(minutes=1)
           wait=int((t-now).total_seconds()); cap=5*3600
           print(min(wait,cap), 'refresh' if wait<=cap else 'relay')
           PY

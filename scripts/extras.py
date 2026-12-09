@@ -44,7 +44,7 @@ def tparse(s):
     m=re.match(r'(\d{1,2})(?::(\d\d))?\s*([ap])\.?m',s.strip().lower()); h=int(m.group(1))%12+(12 if m.group(3)=='p' else 0)
     return h*60+int(m.group(2) or 0)
 def tfmt(m): m=max(0,m); h=m//60; return f'{(h-1)%12+1}:{m%60:02d} {"am" if h<12 else "pm"}'
-title='';intro=[];days=[]
+title='';intro=[];gdays=[]
 try:
     s=open('data/rs/goi70.html',errors='ignore').read()
     i=s.find('Weekend Travel Forecast'); j=s.find('TIPS FOR I-70',i); seg=s[i:j if j>i else i+9000]
@@ -55,30 +55,105 @@ try:
         m=re.match(r'(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\s+(WB|EB)\s*[–—-]\s*(.+)',x)
         if m:
             txt=m.group(3); tm=re.findall(r'\d{1,2}(?::\d\d)?\s*[ap]\.?m\.?',txt,flags=re.I); none=bool(re.search(r'no (delays|traffic)',txt,re.I)) and not tm
-            days.append(dict(day=m.group(1),dir=m.group(2),text=txt,build=tparse(tm[0]) if tm else None,end=tparse(tm[-1]) if len(tm)>1 else None,none=none))
-        elif not days and x!='Powered by' and len(x)>40: intro.append(x)
+            gdays.append(dict(day=m.group(1),dir=m.group(2),text=txt,build=tparse(tm[0]) if tm else None,end=tparse(tm[-1]) if len(tm)>1 else None,none=none,src='GoI70'))
+        elif not gdays and x!='Powered by' and len(x)>40: intro.append(x)
 except Exception as e: print('WARN goi70',e)
-today=datetime.datetime.now(zoneinfo.ZoneInfo('America/Denver')).strftime('%A')
+NOW=datetime.datetime.now(zoneinfo.ZoneInfo('America/Denver')); TODAY=NOW.date()
+MONTHS=['january','february','march','april','may','june','july','august','september','october','november','december']
+def goi70_dates(title):
+    """The dates the GoI70 forecast covers, from a title like 'Weekend Travel Forecast: December 4th-6th'."""
+    m=re.search(r'([A-Za-z]+)\s+(\d{1,2})\w*\s*[-–—]\s*(?:([A-Za-z]+)\s+)?(\d{1,2})',title)
+    if not m or m.group(1).lower() not in MONTHS: return []
+    mo=MONTHS.index(m.group(1).lower())+1; yr=min((TODAY.year-1,TODAY.year,TODAY.year+1),key=lambda y:abs((datetime.date(y,mo,1)-TODAY).days))
+    a=datetime.date(yr,mo,int(m.group(2))); out=[a]
+    while len(out)<8 and out[-1].day!=int(m.group(4)): out.append(out[-1]+datetime.timedelta(days=1))
+    return out if out[-1].day==int(m.group(4)) else [a]
+G={}   # (date, dir) -> GoI70 line, only for dates that have not passed
+for dt in goi70_dates(title):
+    if dt>=TODAY:
+        for x in gdays:
+            if x['day']==dt.strftime('%A'): G[(dt,x['dir'])]=x
+# --- our own estimate for days GoI70 does not cover. Rules of thumb, not measurements:
+# the usual ski-season pattern by day of week, scaled down early and late in the season, and up for fresh snow.
+W=json.load(open('data/weather.json'))
+def est(w):
+    out=[]
+    for j,blk in enumerate(w.get('fs',[])[:3]):
+        ds=w['fd'][5*j:5*j+5]; wt=[3 if (d.get('lv') or 0)>=102 else 1 if (d.get('lv') or 0)>=101 else 0 for d in ds]; tot=sum(wt)
+        out+=[(blk.get('s') or 0)*x/tot if tot else 0 for x in wt]
+    return out
+SNOW={}   # date label like 'Sat 5' -> average forecast inches at the I-70 resorts
+for k in ('loveland','arapahoebasin','keystone','copper','breckenridge','winterpark','vail'):
+    w=W.get(k)
+    if not w: continue
+    for d,x in zip(w.get('fd',[]),est(w)): SNOW.setdefault(d['l'],[]).append(x)
+SNOW={k:sum(v)/len(v) for k,v in SNOW.items()}
+lab=lambda dt:dt.strftime('%a ')+str(dt.day)
+def nth_monday(y,mo,n): d=datetime.date(y,mo,1); d+=datetime.timedelta(days=(7-d.weekday())%7); return d+datetime.timedelta(days=7*(n-1))
+def base(dt):
+    """(level 0-3, build, end) for WB and EB on an ordinary mid-season day."""
+    wd=dt.weekday(); hol={nth_monday(dt.year,1,3),nth_monday(dt.year,2,3)}
+    if dt in hol: return (1,420,570),(3,720,1110),'holiday Monday'
+    if dt+datetime.timedelta(days=1) in hol: return (2,390,600),(2,840,1080),'Sunday of a holiday weekend'
+    if wd==5: return (3,360,630),(2,840,1110),'Saturday'
+    if wd==6: return (2,390,600),(3,750,1140),'Sunday'
+    if (dt.month==12 and dt.day>=26) or (dt.month==1 and dt.day==1): return (2,420,600),(2,840,1080),'holiday week'
+    if wd==4: return (2,840,1140),(0,0,0),'Friday'
+    return (0,0,0),(0,0,0),'weekday'
+def season(dt):
+    md=(dt.month,dt.day)
+    if md<(5,10) and md>=(4,20) or (11,1)<=md<(12,12): return -2,'early or late season, so far fewer skiers'
+    if (4,1)<=md<(4,20) or (12,12)<=md<(12,20): return -1,'outside peak season'
+    if (5,10)<=md<(11,1): return -9,''
+    return 0,''
+DELAY={1:'10 to 20 minutes',2:'20 to 40 minutes',3:'45 minutes or more'}
+def predict(dt,dr):
+    wb,eb,why=base(dt); lv,b,e=wb if dr=='WB' else eb; adj,sw=season(dt); notes=[]
+    fresh=SNOW.get(lab(dt-datetime.timedelta(days=1)),0); during=SNOW.get(lab(dt),0)
+    if adj<=-9: lv=0
+    elif lv:
+        lv+=adj
+        if sw and adj: notes.append(sw)
+        if fresh>=6: lv+=1; notes.append(f'about {fresh:.0f}″ of fresh snow will draw a crowd')
+        if during>=4 and dr=='EB': lv+=1
+    elif fresh>=8 and dr=='WB' and adj>-2: lv,b,e=1,420,540; notes.append(f'powder morning after about {fresh:.0f}″')
+    full=wb[0] if dr=='WB' else eb[0]; lv=max(0,min(3,lv))
+    storm=f' About {during:.0f}″ of snow is forecast that day, so expect slower, less predictable driving.' if during>=4 else ''
+    if not lv: return dict(dir=dr,text='No delays expected.'+storm,build=None,end=None,none=True,src='Estimate',lv=0)
+    shrink=30*max(0,(full or lv)-lv); b+=shrink; e-=shrink
+    txt=f'Traffic likely builds around {tfmt(b)} and eases by {tfmt(e)}, with delays of {DELAY[lv]} at the peak.'+(' ('+'; '.join(notes).capitalize()+'.)' if notes else '')+storm
+    return dict(dir=dr,text=txt,build=b,end=e,none=False,src='Estimate',lv=lv)
+days=[]
+for n in range(7):
+    dt=TODAY+datetime.timedelta(days=n)
+    for dr in ('WB','EB'):
+        x=dict(G[(dt,dr)]) if (dt,dr) in G else predict(dt,dr)
+        x['date']=dt; x['day']=dt.strftime('%A')+(' (today)' if n==0 else ''); x['label']=dt.strftime('%a %b ')+str(dt.day); x['today']=n==0
+        days.append(x)
 T=[]
-if days:
-    T.append(f'<section class="panel"><h3>GoI70 {esc(title)}</h3>'+''.join(f'<p class="note" style="margin-bottom:8px">{esc(x)}</p>' for x in intro[:3])+'<div class="tw"><table class="tf"><thead><tr><th>Day</th><th>Westbound (out)</th><th>Eastbound (home)</th></tr></thead><tbody>')
-    for d in dict.fromkeys(x['day'] for x in days):
-        cell=lambda dr:next((f'<td class="{"ok" if x["none"] else "busy"}">{esc(x["text"])}</td>' for x in days if x['day']==d and x['dir']==dr),'<td>–</td>')
-        T.append(f'<tr{" class=today" if d==today else ""}><th>{d}{" (today)" if d==today else ""}</th>{cell("WB")}{cell("EB")}</tr>')
-    T.append('</tbody></table></div></section>')
-    eb=[x for x in days if x['dir']=='EB']
-    T.append('<section><h3>When to leave the lot</h3><p class="lede">To be ahead of the eastbound bubble: leave early enough to pass the usual choke point before GoI70\'s forecast build time, with '+str(CUSHION)+' minutes to get out of the lot. Drive times to the choke point are rough free-flow figures of mine, and snow on the road will stretch them.</p><div class="lots">')
-    for x in eb:
-        hd=f'<h2>{x["day"]}{" (today)" if x["day"]==today else ""}</h2>'
-        if x['build'] is None:
-            T.append(f'<article class="lot{" today" if x["day"]==today else ""}">{hd}<p class="big-ok">No eastbound bubble forecast</p><p class="note">{esc(x["text"])} Leave when the legs say so.</p></article>'); continue
-        rows=''.join(f'<tr data-pass="{of(k)}"><td>{esc(n)}<small>{m} min to {esc(cp)}</small></td><td class="num"><b>{tfmt(x["build"]-m-CUSHION)}</b></td><td class="num">{tfmt(x["end"]-m) if x["end"] else "–"}</td></tr>' for k,n,m,cp in LOTS)
-        T.append(f'<article class="lot{" today" if x["day"]==today else ""}">{hd}<p class="note">Builds from {tfmt(x["build"])}'+(f', easing by {tfmt(x["end"])}' if x['end'] else '')+f'. {esc(x["text"])}</p><div class="tw"><table><thead><tr><th>From</th><th class="num">Leave lot by</th><th class="num">Or after</th></tr></thead><tbody>{rows}</tbody></table></div></article>')
-    T.append('</div></section>')
-    wb=[x for x in days if x['dir']=='WB' and x['build'] is not None]
-    if wb: T.append('<section class="panel"><h3>Leaving the Front Range</h3>'+''.join(f'<p class="note"><b>{x["day"]}:</b> be past Golden (C-470 and I-70) by <b>{tfmt(x["build"]-CUSHION)}</b>. {esc(x["text"])}</p>' for x in wb)+'</section>')
-else: T.append('<section class="panel"><h3>GoI70 travel forecast</h3><p class="note">The forecast could not be read at the last refresh. <a href="https://goi70.com/travel/">Open it on GoI70</a>.</p></section>')
+used=sorted({x['src'] for x in days})
+head='GoI70 '+esc(title) if used==['GoI70'] else 'Seven-day outlook'
+src_note=('<p class="note" style="margin-bottom:8px">Days marked GoI70 are from the <a href="https://goi70.com/travel/">GoI70 '+esc(title.lower())+'</a>. ' if 'GoI70' in used else '<p class="note" style="margin-bottom:8px">GoI70 has not posted a forecast for the coming weekend yet; it usually arrives on Thursday. ')+('Days marked Estimate are this page\'s own rule-of-thumb guess from the day of the week, the point in the season and the snow forecast. It is not measured traffic.</p>' if 'Estimate' in used else '</p>')
+T.append(f'<section class="panel"><h3>{head}</h3>{src_note}'+(''.join(f'<p class="note" style="margin-bottom:8px">{esc(x)}</p>' for x in intro[:2]) if 'GoI70' in used else '')+'<div class="tw"><table class="tf"><thead><tr><th>Day</th><th>Westbound (out)</th><th>Eastbound (home)</th></tr></thead><tbody>')
+for dt in dict.fromkeys(x['date'] for x in days):
+    def cell(dr):
+        x=next(x for x in days if x['date']==dt and x['dir']==dr)
+        return f'<td class="{"ok" if x["none"] else "busy l"+str(x.get("lv",2))}">{esc(x["text"])} <span class="src">{x["src"]}</span></td>'
+    x0=next(x for x in days if x['date']==dt)
+    T.append(f'<tr{" class=today" if x0["today"] else ""}><th>{esc(x0["label"])}{" (today)" if x0["today"] else ""}</th>{cell("WB")}{cell("EB")}</tr>')
+T.append('</tbody></table></div></section>')
+eb=[x for x in days if x['dir']=='EB' and (x['today'] or x['build'] is not None)][:4]
+T.append('<section><h3>When to leave the lot</h3><p class="lede">To be ahead of the eastbound bubble: leave early enough to pass the usual choke point before the time traffic is expected to build, with '+str(CUSHION)+' minutes to get out of the lot. Drive times to the choke point are rough free-flow figures of mine, and snow on the road will stretch them.</p><div class="lots">')
+for x in eb:
+    hd=f'<h2>{esc(x["day"])}</h2><p class="meta"><span class="tag">{x["src"]}</span><span>{esc(x["label"])}</span></p>'
+    if x['build'] is None:
+        T.append(f'<article class="lot{" today" if x["today"] else ""}">{hd}<p class="big-ok">No eastbound bubble expected</p><p class="note">{esc(x["text"])} Leave when the legs say so.</p></article>'); continue
+    rows=''.join(f'<tr data-pass="{of(k)}"><td>{esc(n)}<small>{m} min to {esc(cp)}</small></td><td class="num"><b>{tfmt(x["build"]-m-CUSHION)}</b></td><td class="num">{tfmt(x["end"]-m) if x["end"] else "–"}</td></tr>' for k,n,m,cp in LOTS)
+    T.append(f'<article class="lot{" today" if x["today"] else ""}">{hd}<p class="note">Builds from {tfmt(x["build"])}'+(f', easing by {tfmt(x["end"])}' if x['end'] else '')+f'. {esc(x["text"])}</p><div class="tw"><table><thead><tr><th>From</th><th class="num">Leave lot by</th><th class="num">Or after</th></tr></thead><tbody>{rows}</tbody></table></div></article>')
+T.append('</div></section>')
+wb=[x for x in days if x['dir']=='WB' and x['build'] is not None][:4]
+if wb: T.append('<section class="panel"><h3>Leaving the Front Range</h3>'+''.join(f'<p class="note"><b>{esc(x["label"])}:</b> be past Golden (C-470 and I-70) by <b>{tfmt(x["build"]-CUSHION)}</b>. {esc(x["text"])} <span class="src">{x["src"]}</span></p>' for x in wb)+'</section>')
 links=''.join(f'<li data-pass="{of(k)}"><span>{esc(n)}</span><a href="{gm(n+" ski area, Colorado","Denver, CO")}">Drive home now</a><a href="{gm("Denver, CO",n+" ski area, Colorado")}">Drive there now</a></li>' for k,n,m,cp in LOTS+[('eldora','Eldora',0,''),('monarch','Monarch Mountain',0,''),('crestedbutte','Crested Butte Mountain Resort',0,'')])
 T.append('<section class="panel"><h3>Live congestion</h3><p class="note">Google does not offer its live traffic to a page like this without a paid key, so these open Google Maps with current traffic and drive time. <a href="https://www.google.com/maps/@39.70,-105.72,10z/data=!5m1!1e1">I-70 corridor traffic map</a> · <a href="https://maps.cotrip.org/">COtrip road conditions and closures</a> · <a href="https://goi70.com/travel/">GoI70 forecast</a></p><ul class="glinks">'+links+'</ul></section>')
 json.dump(dict(cams=cams,ncams=len(out),traffic=''.join(T)),open('data/extras.json','w'))
-print('extras:',len(out),'stake cams;',len(days),'traffic forecast lines')
+print('extras:',len(out),'stake cams;',len(G),'GoI70 lines in date,',sum(1 for x in days if x['src']=='Estimate'),'estimated')
