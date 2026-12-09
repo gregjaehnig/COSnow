@@ -3,8 +3,8 @@
  "sample": [
   {
    "name": "070E201 Frisco (VMS) to DEN/C-470",
-   "lastUpdated": "2026-12-09T02:50:59.195Z",
-   "travelTime": 3540,
+   "lastUpdated": "2026-12-09T06:39:47.189Z",
+   "travelTime": 0,
    "id": "OpenTMS-TravelTime551406",
    "segmentParts": [
     {
@@ -16,8 +16,8 @@
   },
   {
    "name": "025S162 County Line to Fountain",
-   "lastUpdated": "2026-12-09T02:49:47.261Z",
-   "travelTime": 1860,
+   "lastUpdated": "2026-12-09T06:38:35.571Z",
+   "travelTime": 1800,
    "id": "OpenTMS-TravelTime9352490816",
    "segmentParts": [
     {
@@ -29,8 +29,8 @@
   },
   {
    "name": "070W266 Kipling to Idaho Springs",
-   "lastUpdated": "2026-12-09T02:48:59.243Z",
-   "travelTime": 1800,
+   "lastUpdated": "2026-12-09T06:42:59.213Z",
+   "travelTime": 1500,
    "id": "OpenTMS-TravelTime7694080387",
    "segmentParts": [
     {
