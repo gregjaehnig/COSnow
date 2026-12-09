@@ -958,5 +958,21 @@
 "kind": "lift",
 "item": "Slingshot/Glide",
 "diff": null
+},
+{
+"t": "2026-12-09T10:39:04.095910-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Whistle Pig",
+"diff": "b"
+},
+{
+"t": "2026-12-09T10:39:04.095910-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Zot",
+"diff": "k"
 }
 ]
