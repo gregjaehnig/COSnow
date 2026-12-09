@@ -140,14 +140,14 @@ def drive_now():
     last=rows[-1]; at=datetime.datetime.strptime(last[0],'%y%m%d%H%M').replace(tzinfo=NOW.tzinfo); age=(NOW-at).total_seconds()/60
     def col(name):
         if name not in cols: return None,None
-        i=cols.index(name)+1; v=[int(r[i]) for r in rows if len(r)>i and r[i]]
-        cur=int(last[i]) if len(last)>i and last[i] else None
+        i=cols.index(name)+1; v=[int(r[i]) for r in rows if len(r)>i and r[i] and int(r[i])>0]
+        cur=int(last[i]) if len(last)>i and last[i] and int(last[i])>0 else None
         return cur,(min(v) if len(v)>=20 else None)
     def table(title,items):
         out=''
         for label,name in items:
             cur,best=col(name)
-            if cur is None: continue
+            if cur is None: out+=f'<tr><td>{esc(label)}</td><td class="num" colspan="2"><span class="dly ok">no CDOT reading</span></td></tr>'; continue
             extra=cur-best if best is not None else None
             tag='' if extra is None else '<span class="dly ok">clear</span>' if extra<5 else f'<span class="dly {"l1" if extra<15 else "l2" if extra<35 else "l3"}">+{extra} min</span>'
             out+=f'<tr><td>{esc(label)}</td><td class="num"><b>{cur//60}:{cur%60:02d}</b></td><td class="num">{tag}</td></tr>' if cur>=60 else f'<tr><td>{esc(label)}</td><td class="num"><b>{cur} min</b></td><td class="num">{tag}</td></tr>'

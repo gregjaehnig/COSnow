@@ -20,7 +20,7 @@ json.dump(dict(n=len(items),sample=items[:3],i70=sorted(str(p.get('name')) for p
 rows={}
 for p in items:
     parts=p.get('segmentParts') or []; t=p.get('travelTime'); name=str(p.get('name') or '')
-    if not parts or not name or not isinstance(t,(int,float)): continue
+    if not parts or not name or not isinstance(t,(int,float)) or t<=0: continue   # CDOT sends 0 when it has no reading
     if all(str(q.get('route','')).startswith('I-70') and 170<=(q.get('startMarker') or 0)<=270 and 170<=(q.get('endMarker') or 0)<=270 for q in parts):
         rows[name]=round(t/60)
 print('traveltimes: segments',sorted(rows))
