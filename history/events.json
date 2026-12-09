@@ -942,5 +942,21 @@
 "kind": "trail",
 "item": "Lionsway - Lower",
 "diff": "g"
+},
+{
+"t": "2026-12-09T09:09:19.718672-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "lift",
+"item": "Rugrat",
+"diff": null
+},
+{
+"t": "2026-12-09T09:09:19.718672-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "lift",
+"item": "Slingshot/Glide",
+"diff": null
 }
 ]
