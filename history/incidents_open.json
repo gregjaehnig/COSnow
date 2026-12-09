@@ -1,15 +1,4 @@
 {
-"OpenTMS-Incident36847845602": {
-"road": "I-70",
-"dir": "west",
-"mp": 218.0,
-"type": "Chain Law Code 18",
-"closed": 0,
-"msg": "Between Exit 221: Bakerville (4 miles west of the Silver Plume area) and CO 9 (8 miles east of the Dillon area) from Mile Point 221 to Mile Point 215. Commercia",
-"start": "2612091013",
-"last": "2612091109",
-"miss": 1
-},
 "OpenTMS-Incident36845292371": {
 "road": "I-70",
 "dir": "east",
@@ -18,7 +7,7 @@
 "closed": 0,
 "msg": "Between Exit 203: East Frisco (Silverthorne) and US 40 (Georgetown) from Mile Point 205 to Mile Point 228. Passenger vehicles that are all-wheel drive (AWD) or ",
 "start": "2612091013",
-"last": "2612091139",
+"last": "2612091209",
 "miss": 0
 },
 "OpenTMS-Incident36851190138": {
@@ -29,7 +18,7 @@
 "closed": 0,
 "msg": "Between Exit 195: Copper Mountain and Exit 180: East Vail (near Copper Mountain) from Mile Point 195 to Mile Point 190. Use slower speeds due to snow removal op",
 "start": "2612091013",
-"last": "2612091139",
+"last": "2612091209",
 "miss": 0
 },
 "OpenTMS-Incident36846463946": {
@@ -40,7 +29,7 @@
 "closed": 0,
 "msg": "Between Exit 176: Vail (Vail) and Exit 190: Vail Pass Summit (near Copper Mountain) from Mile Point 178 to Mile Point 190. Commercial Motor Vehicles (CMV) must ",
 "start": "2612091013",
-"last": "2612091139",
+"last": "2612091209",
 "miss": 0
 },
 "OpenTMS-Incident36846416462": {
@@ -51,7 +40,7 @@
 "closed": 0,
 "msg": "Between Exit 176: Vail (Vail) and Exit 190: Vail Pass Summit (near Copper Mountain) from Mile Point 178 to Mile Point 190. Passenger vehicles that are all-wheel",
 "start": "2612091013",
-"last": "2612091139",
+"last": "2612091209",
 "miss": 0
 },
 "OpenTMS-Event36758672789": {
@@ -62,7 +51,7 @@
 "closed": 0,
 "msg": "Between Exit 243: Hidden Valley (near Central City) and Exit 248: Beaver Brook/Floyd Hill (Floyd Hill) from Mile Point 243.5 to Mile Point 244.5. Right lane clo",
 "start": "2612091013",
-"last": "2612091139",
+"last": "2612091209",
 "miss": 0
 },
 "OpenTMS-Event36758678597": {
@@ -73,7 +62,7 @@
 "closed": 0,
 "msg": "Between Exit 248: Beaver Brook/Floyd Hill and Exit 244: US 6 (near Floyd Hill) from Mile Point 244.5 to Mile Point 244.3. Road construction. Starting December 9",
 "start": "2612091013",
-"last": "2612091139",
+"last": "2612091209",
 "miss": 0
 },
 "OpenTMS-Incident36849036054": {
@@ -84,7 +73,7 @@
 "closed": 0,
 "msg": "Between Kemry Lane and Howard Colburn (3 to 23 miles east of the Steamboat Springs area) from Mile Point 139 to Mile Point 159. Passenger vehicles that are all-",
 "start": "2612091013",
-"last": "2612091139",
+"last": "2612091209",
 "miss": 0
 },
 "OpenTMS-Incident36846837284": {
@@ -95,7 +84,7 @@
 "closed": 0,
 "msg": "Between Cooper Creek Way (Winter Park) and Guanella Street (Empire) from Mile Point 234 to Mile Point 256. Commercial Motor Vehicles (CMV) must have chains or a",
 "start": "2612091013",
-"last": "2612091139",
+"last": "2612091209",
 "miss": 0
 },
 "OpenTMS-Incident36844448529": {
@@ -106,7 +95,7 @@
 "closed": 0,
 "msg": "Between Cooper Creek Way (Winter Park) and Guanella Street (Empire) from Mile Point 234 to Mile Point 256. Passenger vehicles that are all-wheel drive (AWD) or ",
 "start": "2612091013",
-"last": "2612091139",
+"last": "2612091209",
 "miss": 0
 },
 "OpenTMS-Incident36844994864": {
@@ -117,7 +106,7 @@
 "closed": 0,
 "msg": "Between Montezuma Road and I-70; Loveland Pass (1 to 10 miles east of the Keystone area) from Mile Point 220 to Mile Point 229. Passenger vehicles that are all-",
 "start": "2612091013",
-"last": "2612091139",
+"last": "2612091209",
 "miss": 0
 },
 "OpenTMS-Incident36847386207": {
@@ -128,7 +117,7 @@
 "closed": 0,
 "msg": "Between Montezuma Road and I-70; Loveland Pass (1 to 10 miles east of the Keystone area) from Mile Point 220 to Mile Point 229. Commercial Motor Vehicles (CMV) ",
 "start": "2612091013",
-"last": "2612091139",
+"last": "2612091209",
 "miss": 0
 },
 "OpenTMS-Incident36848220004": {
@@ -139,7 +128,7 @@
 "closed": 0,
 "msg": "Between Alma Placer Sand and Gravel (near Alma) and Quandary Drive (near Blue River) from Mile Point 72 to Mile Point 80. Passenger vehicles that are all-wheel ",
 "start": "2612091013",
-"last": "2612091139",
+"last": "2612091209",
 "miss": 0
 },
 "OpenTMS-Incident36851633422": {
@@ -150,7 +139,7 @@
 "closed": 0,
 "msg": "At Peak One Drive (Frisco) at Mile Point 94.75. Crash expect delays. Slower speeds are advised.",
 "start": "2612091013",
-"last": "2612091139",
+"last": "2612091209",
 "miss": 0
 },
 "OpenTMS-Incident36848215955": {
@@ -161,7 +150,7 @@
 "closed": 0,
 "msg": "Between Alma Placer Sand and Gravel (near Alma) and Quandary Drive (near Blue River) from Mile Point 72 to Mile Point 80. Commercial Motor Vehicles (CMV) must h",
 "start": "2612091013",
-"last": "2612091139",
+"last": "2612091209",
 "miss": 0
 },
 "OpenTMS-Incident36850590595": {
@@ -172,7 +161,7 @@
 "closed": 0,
 "msg": "Between CO 9 (Fairplay) and North Fork Road (24 miles south of the Aspen Park area) from Mile Point 183 to Mile Point 212. Passenger vehicles that are all-wheel",
 "start": "2612091013",
-"last": "2612091139",
+"last": "2612091209",
 "miss": 0
 },
 "OpenTMS-Incident36851574331": {
@@ -183,7 +172,7 @@
 "closed": 0,
 "msg": "Between US 24 (near Leadville) and I-70 (Copper Mountain) from Mile Point 0 to Mile Point 22. Passenger vehicles that are all-wheel drive (AWD) or four-wheel dr",
 "start": "2612091013",
-"last": "2612091139",
+"last": "2612091209",
 "miss": 0
 },
 "OpenTMS-Incident36851071047": {
@@ -194,7 +183,7 @@
 "closed": 0,
 "msg": "Between Camp Hale Pond (7 miles east of the Red Cliff area) and County Road 21 (3 miles west of the Leadville North area) from Mile Point 161 to Mile Point 169.",
 "start": "2612091013",
-"last": "2612091139",
+"last": "2612091209",
 "miss": 0
 },
 "OpenTMS-Incident36851131185": {
@@ -205,7 +194,7 @@
 "closed": 0,
 "msg": "Between Camp Hale Pond (7 miles east of the Red Cliff area) and County Road 21 (3 miles west of the Leadville North area) from Mile Point 161 to Mile Point 169.",
 "start": "2612091013",
-"last": "2612091139",
+"last": "2612091209",
 "miss": 0
 },
 "OpenTMS-Incident36850991889": {
@@ -216,7 +205,7 @@
 "closed": 0,
 "msg": "Between Cross Creek Road (Minturn) and Water Street (near Red Cliff) from Mile Point 148 to Mile Point 154. Passenger vehicles that are all-wheel drive (AWD) or",
 "start": "2612091013",
-"last": "2612091139",
+"last": "2612091209",
 "miss": 0
 },
 "OpenTMS-Incident36852015828": {
@@ -227,7 +216,7 @@
 "closed": 0,
 "msg": "Between Exit 195: Copper Mountain and Exit 180: East Vail (near Copper Mountain) from Mile Point 195 to Mile Point 190. Passenger vehicles that are all-wheel dr",
 "start": "2612091039",
-"last": "2612091139",
+"last": "2612091209",
 "miss": 0
 },
 "OpenTMS-Incident36852294673": {
@@ -238,7 +227,7 @@
 "closed": 0,
 "msg": "Between Howard Colburn and Forest Service Road 100 (18 to 23 miles east of the Steamboat Springs area) from Mile Point 159 to Mile Point 154. Passenger vehicles",
 "start": "2612091039",
-"last": "2612091139",
+"last": "2612091209",
 "miss": 0
 },
 "OpenTMS-Incident36852096368": {
@@ -249,7 +238,7 @@
 "closed": 0,
 "msg": "Between Kemry Lane and County Road 14A (3 to 18 miles east of the Steamboat Springs area) from Mile Point 139 to Mile Point 154. Commercial Motor Vehicles (CMV)",
 "start": "2612091039",
-"last": "2612091139",
+"last": "2612091209",
 "miss": 0
 },
 "OpenTMS-Incident36851633438": {
@@ -260,7 +249,7 @@
 "closed": 0,
 "msg": "Between US 24 (near Leadville) and I-70 (Copper Mountain) from Mile Point 0 to Mile Point 22. Commercial Motor Vehicles (CMV) must have chains or approved alter",
 "start": "2612091039",
-"last": "2612091139",
+"last": "2612091209",
 "miss": 0
 },
 "OpenTMS-Incident36852485822": {
@@ -271,7 +260,7 @@
 "closed": 0,
 "msg": "Between Exit 195: Copper Mountain and Exit 180: East Vail (near Copper Mountain) from Mile Point 195 to Mile Point 190. Commercial Motor Vehicles (CMV) must hav",
 "start": "2612091109",
-"last": "2612091139",
+"last": "2612091209",
 "miss": 0
 }
 }
