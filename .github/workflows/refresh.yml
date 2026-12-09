@@ -45,6 +45,7 @@ jobs:
         run: ./refresh.sh
         env:
           COTRIP_API_KEY: ${{ secrets.COTRIP_API_KEY }}
+          GH_TOKEN: ${{ github.token }}   # scripts/watch.py comments on the owner's "Watch <resort> today" issue
       - name: Report resorts that failed to read
         if: always()
         run: cat data/failed.json || true

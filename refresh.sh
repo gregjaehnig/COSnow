@@ -7,6 +7,7 @@ python3 scripts/fetch.py     # OpenSnow pages, resort terrain status pages, snow
 python3 scripts/norm.py      # every resort's lifts and trails into data/status.json
 python3 scripts/alerts.py    # watch-list alerts (content/alerts.json)
 python3 scripts/openings.py  # log lifts and trails seen open for the first time (history/)
+python3 scripts/watch.py     # opening sentences in resort reports; comments on an open "Watch <resort> today" issue
 python3 scripts/build.py     # match trail names to the map geometry in geo/
 python3 scripts/render.py    # one cropped SVG map per open resort
 python3 scripts/weather.py   # snow forecast and history rows
