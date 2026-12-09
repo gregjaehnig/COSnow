@@ -934,5 +934,13 @@
 "kind": "trail",
 "item": "Tomahawk Face",
 "diff": "b"
+},
+{
+"t": "2026-12-09T07:39:14.351416-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Lionsway - Lower",
+"diff": "g"
 }
 ]
