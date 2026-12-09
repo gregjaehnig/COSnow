@@ -12,6 +12,8 @@ def poster(src):
     """A current still from the camera host, shown until the player is started."""
     m=re.match(r'https://player\.brownrice\.com/embed/([^/?]+)',src); u=None
     if m: u='https://player.brownrice.com/snapshot/'+m.group(1)
+    m=re.match(r'https://(g\d\.ipcamlive\.com)/player/player\.php\?alias=([\w-]+)',src)
+    if m: u=f'https://{m.group(1)}/player/snapshot.php?alias={m.group(2)}'
     m=re.match(r'https://watch\.hdrelay\.io/player\.html\?cam=([^&]+)',src)
     if m: u='https://watch.hdrelay.io/api/public/poster/'+m.group(1)
     return f'<img class="pimg" data-src="{esc(u)}" alt="" width="640" height="360">' if u else ''
@@ -21,15 +23,15 @@ for k,r in C.items():
     if rc and not any(c.get('yt') for c in r['cams']):
         # the resort's own stake camera, read from its webcam page
         first=r['cams'][0] if r['cams'] else {}
-        rows+= [(k,r,dict(name=x['title'] if 'stake' in (x.get('title') or '').lower() else 'Snow stake',share=first.get('share'),by=first.get('by'),by_url=RC[k]['page'],media=x)) for x in rc]
+        rows+= [(k,r,dict(name=x['title'] if 'stake' in (x.get('title') or '').lower() else 'Snow stake' if x.get('stake',True) else (x.get('title') or 'Mountain cam').title() if len(rc)>1 and len({y.get('title') for y in rc})>1 else 'Mountain cam',share=first.get('share'),by=first.get('by'),by_url=RC[k]['page'],media=x)) for x in rc]
     else: rows+=[(k,r,c) for c in r['cams']]
 for k,r,c in sorted(rows,key=lambda x:(not (x[2].get('yt') or x[2].get('media')),x[1]['name'])):
     ps=of(k); by=c.get('by_url') or ''
     if by and not by.startswith('http'): by='https://'+by
     src=f'<a class="btn" href="{esc(by)}">{esc(c.get("by") or "Resort")} cams</a>' if by else ''
     if c.get('yt'): media=f'<button type="button" class="yt" data-yt="{esc(c["yt"])}" aria-label="Play the live {esc(r["name"])} snow stake stream"><img src="https://i.ytimg.com/vi/{esc(c["yt"])}/hqdefault_live.jpg" alt="" loading="lazy" width="480" height="360" onerror="if(this.dataset.f){{this.remove()}}else{{this.dataset.f=1;this.src=this.src.replace(/_live/,String())}}"><span>Play live stream</span></button>'
-    elif c.get('media') and c['media']['kind']=='img': media=f'<img class="rimg" data-src="{esc(c["media"]["src"])}" alt="{esc(r["name"])} snow stake" width="640" height="360">'
-    elif c.get('media'): media=f'<button type="button" class="yt" data-frame="{esc(c["media"]["src"])}" aria-label="Play the {esc(r["name"])} snow stake camera">{poster(c["media"]["src"])}<span>Play resort cam</span></button>'
+    elif c.get('media') and c['media']['kind']=='img': media=f'<img class="rimg" data-src="{esc(c["media"]["src"])}" alt="{esc(r["name"])} camera" width="640" height="360">'
+    elif c.get('media'): media=f'<button type="button" class="yt" data-frame="{esc(c["media"]["src"])}" aria-label="Play the {esc(r["name"])} camera">{poster(c["media"]["src"])}<span>Play resort cam</span></button>'
     else: media=''
     out.append(f'<figure class="cam{"" if (c.get("yt") or c.get("media")) else " link"}" data-pass="{ps}">{media}<figcaption><h2>{esc(r["name"])}</h2><p class="meta"><span class="tag">{PL[ps]}</span><span>{esc(c["name"])}</span></p><p class="cambtns"><a class="btn" href="{esc(c["share"] or "")}">{"Open on OpenSnow" if (c.get("yt") or c.get("media")) else "See the stake on OpenSnow"}</a>{src}</p></figcaption></figure>')
 cams=''.join(out)

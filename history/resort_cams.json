@@ -1,0 +1,190 @@
+{
+ "vail": {
+  "page": "https://www.vail.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "cams": [
+   {
+    "kind": "iframe",
+    "title": "Snow Stake Summit",
+    "stake": true,
+    "src": "https://player.brownrice.com/embed/vailsnowsummit"
+   }
+  ]
+ },
+ "beavercreek": {
+  "page": "https://www.beavercreek.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "cams": [
+   {
+    "kind": "iframe",
+    "title": "Snow Stake",
+    "stake": true,
+    "src": "https://player.brownrice.com/embed/bcsnowstake2"
+   }
+  ]
+ },
+ "breckenridge": {
+  "page": "https://www.breckenridge.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "cams": [
+   {
+    "kind": "img",
+    "title": "Snow Stake - 5 Minute Refresh",
+    "stake": true,
+    "src": "https://cache.snow.com/Mtncams/BreckSnowStake.jpg"
+   }
+  ]
+ },
+ "keystone": {
+  "page": "https://www.keystoneresort.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "cams": [
+   {
+    "kind": "img",
+    "title": "Snow Stake - 5 Minute Refresh",
+    "stake": true,
+    "src": "https://cache.snow.com/Mtncams/KeySnowStake.jpg"
+   }
+  ]
+ },
+ "crestedbutte": {
+  "page": "https://www.skicb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+  "cams": [
+   {
+    "kind": "iframe",
+    "title": "Official Snow Stake Camera",
+    "stake": true,
+    "src": "https://player.brownrice.com/embed/crestedbuttesnowstake"
+   }
+  ]
+ },
+ "arapahoebasin": {
+  "page": "https://www.arapahoebasin.com/mountain-cams/",
+  "cams": [
+   {
+    "kind": "iframe",
+    "title": "Snow Stake Time Lapse",
+    "stake": true,
+    "src": "https://watch.hdrelay.io/player.html?cam=cam_arapahoe_basin_snow_stake_camera_1790623452872&profile=p_mvzp4drp1xbs&sig=e53f81ff16dac0f585807658&exp=1951331065664&dom="
+   }
+  ]
+ },
+ "copper": {
+  "page": "https://www.coppercolorado.com/the-mountain/webcams/",
+  "cams": [
+   {
+    "kind": "img",
+    "title": "1. Snowstake Cam",
+    "stake": true,
+    "src": "https://img.hdrelay.com/frames/fb469125-f1f3-459f-aeb4-98cb674e395f/default/last.jpg"
+   }
+  ]
+ },
+ "purgatory": {
+  "page": "https://www.purgatory.ski/mountain/weather-conditions-webcams/webcams/",
+  "cams": [
+   {
+    "kind": "iframe",
+    "title": "‘Unofficial’ Snow Stake Webcam",
+    "stake": true,
+    "src": "https://player.brownrice.com/embed/purgatorysnowstake1/live"
+   }
+  ]
+ },
+ "loveland": {
+  "page": "https://skiloveland.com/webcams/",
+  "cams": [
+   {
+    "kind": "iframe",
+    "title": "",
+    "stake": false,
+    "src": "https://cams.skiloveland.com/lsacams/W.html"
+   }
+  ]
+ },
+ "monarch": {
+  "page": "https://skimonarch.com/conditions/cams/",
+  "cams": [
+   {
+    "kind": "iframe",
+    "title": "GARFIELD RIDGE",
+    "stake": false,
+    "src": "https://player.brownrice.com/embed/skimonarchgarfield"
+   },
+   {
+    "kind": "iframe",
+    "title": "Sundeck Cam",
+    "stake": false,
+    "src": "https://player.brownrice.com/embed/skimonarchsundeck"
+   }
+  ]
+ },
+ "sunlight": {
+  "page": "https://sunlightmtn.com/mountain-information/live-cam",
+  "cams": [
+   {
+    "kind": "iframe",
+    "title": "Live ValleyOrtho",
+    "stake": true,
+    "src": "https://g1.ipcamlive.com/player/player.php?alias=sunlightsnowstake"
+   }
+  ]
+ },
+ "skicooper": {
+  "page": "https://www.skicooper.com/weather-webcams/",
+  "cams": [
+   {
+    "kind": "iframe",
+    "title": "Snow Stake",
+    "stake": true,
+    "src": "https://skicooper.com:8443/stake/"
+   }
+  ]
+ },
+ "powderhorn": {
+  "page": "https://www.powderhorn.com/webcams/",
+  "cams": [
+   {
+    "kind": "img",
+    "title": "Mountain Cams",
+    "stake": false,
+    "src": "https://b16.hdrelay.com/camera/6376ac116db11e6bbdca2564/snapshot"
+   }
+  ]
+ },
+ "telluride": {
+  "page": "https://tellurideskiresort.com/webcams/",
+  "cams": [
+   {
+    "kind": "iframe",
+    "title": "POWCAM",
+    "stake": false,
+    "src": "https://g1.ipcamlive.com/player/player.php?alias=powcam"
+   }
+  ]
+ },
+ "wolfcreekcolorado": {
+  "page": "https://wolfcreekski.com/webcams/",
+  "cams": [
+   {
+    "kind": "iframe",
+    "title": "Base Area",
+    "stake": false,
+    "src": "https://live2.brownrice.com/embed/wolfcreektreasure"
+   },
+   {
+    "kind": "iframe",
+    "title": "Summit",
+    "stake": false,
+    "src": "https://live2.brownrice.com/embed/wolfcreeksummit"
+   }
+  ]
+ },
+ "eldora": {
+  "page": "https://www.eldora.com/the-mountain/current-conditions/webcams/",
+  "cams": [
+   {
+    "kind": "iframe",
+    "title": "Snow Stake Webcam",
+    "stake": true,
+    "src": "https://watch.hdrelay.io/player.html?cam=cam_eldora___snow_stake_1792456287972&profile=p_mvfykicbalsz&sig=d827ccee836192cd4afe6702&exp=1823992919262"
+   }
+  ]
+ }
+}
