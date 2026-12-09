@@ -878,5 +878,21 @@
 "kind": "trail",
 "item": "Roundabout (L)",
 "diff": "g"
+},
+{
+"t": "2026-12-09T06:09:08.444945-07:00",
+"resort": "breckenridge",
+"rname": "Breckenridge",
+"kind": "trail",
+"item": "Bonanza",
+"diff": "b"
+},
+{
+"t": "2026-12-09T06:09:08.444945-07:00",
+"resort": "breckenridge",
+"rname": "Breckenridge",
+"kind": "trail",
+"item": "Cashier",
+"diff": "b"
 }
 ]
