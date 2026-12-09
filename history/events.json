@@ -982,5 +982,13 @@
 "kind": "trail",
 "item": "Upper Forest Queen",
 "diff": "b"
+},
+{
+"t": "2026-12-09T14:39:57.100390-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Rowel",
+"diff": "b"
 }
 ]
