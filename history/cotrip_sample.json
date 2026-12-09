@@ -1,0 +1,44 @@
+{
+ "n": 100,
+ "sample": [
+  {
+   "name": "070E201 Frisco (VMS) to DEN/C-470",
+   "lastUpdated": "2026-12-09T02:45:47.217Z",
+   "travelTime": 3540,
+   "id": "OpenTMS-TravelTime551406",
+   "segmentParts": [
+    {
+     "route": "I-70E",
+     "startMarker": 201.0,
+     "endMarker": 259.8
+    }
+   ]
+  },
+  {
+   "name": "025S162 County Line to Fountain",
+   "lastUpdated": "2026-12-09T02:44:35.489Z",
+   "travelTime": 1860,
+   "id": "OpenTMS-TravelTime9352490816",
+   "segmentParts": [
+    {
+     "route": "I-25N",
+     "startMarker": 162.0,
+     "endMarker": 128.0
+    }
+   ]
+  },
+  {
+   "name": "070W266 Kipling to Idaho Springs",
+   "lastUpdated": "2026-12-09T02:48:59.243Z",
+   "travelTime": 1800,
+   "id": "OpenTMS-TravelTime7694080387",
+   "segmentParts": [
+    {
+     "route": "I-70W",
+     "startMarker": 266.0,
+     "endMarker": 241.0
+    }
+   ]
+  }
+ ]
+}
