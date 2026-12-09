@@ -15,6 +15,7 @@ python3 scripts/roads.py       # CDOT incidents and road conditions (needs COTRI
 python3 scripts/traveltimes.py # log CDOT I-70 travel times (needs COTRIP_API_KEY)
 python3 scripts/extras.py    # snow stake webcams and I-70 traffic tab
 python3 scripts/photos.py     # save a copy of each openly licensed history photo into photos/
+python3 scripts/_commons.py || true
 python3 scripts/historytab.py # resort histories from content/history.json
 python3 scripts/page.py      # assemble dist/index.html
 cp site/manifest.webmanifest site/sw.js site/icon-180.png site/icon-192.png site/icon-512.png dist/
