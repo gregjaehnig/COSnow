@@ -974,5 +974,13 @@
 "kind": "trail",
 "item": "Zot",
 "diff": "k"
+},
+{
+"t": "2026-12-09T12:26:31.223773-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Upper Forest Queen",
+"diff": "b"
 }
 ]
