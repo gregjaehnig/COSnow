@@ -130,6 +130,7 @@ for n in range(7):
         x=dict(G[(dt,dr)]) if (dt,dr) in G else predict(dt,dr)
         x['date']=dt; x['day']=dt.strftime('%A')+(' (today)' if n==0 else ''); x['label']=dt.strftime('%a %b ')+str(dt.day); x['today']=n==0
         days.append(x)
+json.dump([dict(date=x['date'].isoformat(),dir=x['dir'],lv=x.get('lv'),src=x.get('src'),build=x.get('build'),end=x.get('end')) for x in days],open('data/traffic_days.json','w'))   # for scripts/histlog.py
 T=[]
 # --- drive time right now: the latest CDOT reading from the log, against the quickest time the log has seen
 def drive_now():

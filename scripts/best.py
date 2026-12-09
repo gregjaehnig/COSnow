@@ -61,7 +61,7 @@ def score(k,w,i):
     else: chips.append(('',f'{runs} runs open' if runs else (f'{round(pct*100)}% open' if pct else 'open')))
     return sum(pts.values()),pts,chips
 FULL=60000  # difficulty-weighted vertical feet that earns full terrain points
-days=[]
+days=[];tops=[]
 for i in (0,1):
     rows=[]
     for k,w in W.items():
@@ -69,6 +69,7 @@ for i in (0,1):
         try: rows.append((k,w)+score(k,w,i))
         except Exception as ex: print('WARN best',k,ex)
     rows.sort(key=lambda r:-r[2]); lab=next(iter(W.values()))['fd'][i]['l']
+    tops.append(dict(label=lab,top=[(k,round(max(0,sc))) for k,w,sc,pts,chips in rows[:3]]))
     li=[]
     for k,w,sc,pts,chips in rows:
         ps=of(k); sc=max(0,sc)
@@ -76,4 +77,4 @@ for i in (0,1):
         href=f'#{k}' if k in S else '#weather'
         li.append(f'<li class="bb" data-pass="{ps}" data-name="{esc(w["name"])}"><div class="bbh"><h2><a href="{href}">{esc(w["name"])}</a></h2><span class="tag">{PL[ps]}</span><span class="bbs">{sc:.0f}</span></div><div class="bbbar" role="img" aria-label="Score {sc:.0f} of 100">{seg}</div><p class="chips">{"".join(f"<span class={chr(34)}chip {c}{chr(34)}>{esc(t)}</span>" for c,t in chips)}</p></li>')
     days.append(dict(label=lab,html=''.join(li)))
-json.dump(days,open('data/best.json','w')); print('best bet:',[(d['label'],d['html'].count('<li')) for d in days])
+json.dump(days,open('data/best.json','w')); json.dump(tops,open('data/best_top.json','w')); print('best bet:',[(d['label'],d['html'].count('<li')) for d in days])
