@@ -15,18 +15,15 @@ except Exception as e:
 items=d.get('features') if isinstance(d,dict) else d
 items=[(x.get('properties') or x) for x in (items or []) if isinstance(x,dict)]
 # keep a small sample of the feed's shape so the parser can be checked against real data
-json.dump(dict(n=len(items),sample=items[:3]),open('history/cotrip_sample.json','w'),indent=1,default=str)
-def secs(p):
-    for k in ('travelTime','travel_time','currentTravelTime','travelTimeSeconds'):
-        v=p.get(k)
-        if isinstance(v,(int,float)): return v
-    return None
+json.dump(dict(n=len(items),sample=items[:3],i70=sorted(str(p.get('name')) for p in items if str(p.get('name','')).startswith('070'))),open('history/cotrip_sample.json','w'),indent=1,default=str)
+# keep I-70 between Vail (mile 176) and Golden (mile 262); the feed gives seconds, the log keeps minutes
 rows={}
 for p in items:
-    name=str(p.get('name') or p.get('displayName') or p.get('id') or '')
-    if 'I-70' not in name+' '+str(p.get('routeName') or '') : continue
-    t=secs(p)
-    if t is not None and name: rows[name]=round(t/60) if t>300 else round(t)   # seconds in the feed; minutes in the log
+    parts=p.get('segmentParts') or []; t=p.get('travelTime'); name=str(p.get('name') or '')
+    if not parts or not name or not isinstance(t,(int,float)): continue
+    if all(str(q.get('route','')).startswith('I-70') and 170<=(q.get('startMarker') or 0)<=270 and 170<=(q.get('endMarker') or 0)<=270 for q in parts):
+        rows[name]=round(t/60)
+print('traveltimes: segments',sorted(rows))
 CF='history/traveltimes_cols.json'
 cols=json.load(open(CF)) if os.path.exists(CF) else []
 new=[n for n in sorted(rows) if n not in cols]
