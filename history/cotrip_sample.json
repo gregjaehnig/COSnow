@@ -3,7 +3,7 @@
  "sample": [
   {
    "name": "070E201 Frisco (VMS) to DEN/C-470",
-   "lastUpdated": "2026-12-09T06:39:47.189Z",
+   "lastUpdated": "2026-12-09T06:44:59.195Z",
    "travelTime": 0,
    "id": "OpenTMS-TravelTime551406",
    "segmentParts": [
@@ -16,8 +16,8 @@
   },
   {
    "name": "025S162 County Line to Fountain",
-   "lastUpdated": "2026-12-09T06:38:35.571Z",
-   "travelTime": 1800,
+   "lastUpdated": "2026-12-09T06:43:47.222Z",
+   "travelTime": 1860,
    "id": "OpenTMS-TravelTime9352490816",
    "segmentParts": [
     {
