@@ -27,3 +27,5 @@ first_seen,last_seen,road,dir,mile,type,full_closure,message
 2612091013,2612100840,US 40,east,245,Traction Law Code 15,0,Between Cooper Creek Way (Winter Park) and Guanella Street (Empire) from Mile Point 234 to Mile Point 256. Passenger vehicles that are all-wheel drive (AWD) or 
 2612091013,2612100840,US 24,east,151,Traction Law Code 15,0,Between Cross Creek Road (Minturn) and Water Street (near Red Cliff) from Mile Point 148 to Mile Point 154. Passenger vehicles that are all-wheel drive (AWD) or
 2612091039,2612100840,US 40,east,146.5,Chain Law Code 18,0,Between Kemry Lane and County Road 14A (3 to 18 miles east of the Steamboat Springs area) from Mile Point 139 to Mile Point 154. Commercial Motor Vehicles (CMV)
+2612091013,2612100910,CO 9,north,76,Chain Law Code 18,0,Between Alma Placer Sand and Gravel (near Alma) and Quandary Drive (near Blue River) from Mile Point 72 to Mile Point 80. Commercial Motor Vehicles (CMV) must h
+2612091013,2612100910,US 24,east,165,Traction Law Code 15,0,Between Camp Hale Pond (7 miles east of the Red Cliff area) and County Road 21 (3 miles west of the Leadville North area) from Mile Point 161 to Mile Point 169.
