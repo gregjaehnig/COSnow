@@ -998,5 +998,13 @@
 "kind": "trail",
 "item": "Ramrod",
 "diff": "b"
+},
+{
+"t": "2026-12-10T07:39:47.973284-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Last Chance",
+"diff": "g"
 }
 ]
