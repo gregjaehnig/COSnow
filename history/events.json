@@ -1222,5 +1222,13 @@
 "kind": "trail",
 "item": "Sneaky's",
 "diff": "b"
+},
+{
+"t": "2026-12-10T14:09:51.730539-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Lodgepole - Lower",
+"diff": "b"
 }
 ]

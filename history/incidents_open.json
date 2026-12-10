@@ -7,7 +7,7 @@
 "closed": 0,
 "msg": "Between Kemry Lane and Howard Colburn (3 to 23 miles east of the Steamboat Springs area) from Mile Point 139 to Mile Point 159. Passenger vehicles that are all-",
 "start": "2612091013",
-"last": "2612101339",
+"last": "2612101409",
 "miss": 0
 },
 "OpenTMS-Incident36844994864": {
@@ -18,7 +18,7 @@
 "closed": 0,
 "msg": "Between Montezuma Road and I-70; Loveland Pass (1 to 10 miles east of the Keystone area) from Mile Point 220 to Mile Point 229. Passenger vehicles that are all-",
 "start": "2612091013",
-"last": "2612101339",
+"last": "2612101409",
 "miss": 0
 },
 "OpenTMS-Event36758672806": {
@@ -29,7 +29,7 @@
 "closed": 0,
 "msg": "Between Exit 243: Hidden Valley (near Central City) and Exit 248: Beaver Brook/Floyd Hill (Floyd Hill) from Mile Point 243.5 to Mile Point 244.5. Right lane clo",
 "start": "2612100709",
-"last": "2612101339",
+"last": "2612101409",
 "miss": 0
 },
 "OpenTMS-Event36758674472": {
@@ -40,7 +40,7 @@
 "closed": 0,
 "msg": "Between Exit 248: Beaver Brook/Floyd Hill and Exit 244: US 6 (near Floyd Hill) from Mile Point 244.5 to Mile Point 244.3. Road construction. Starting December 1",
 "start": "2612100910",
-"last": "2612101339",
+"last": "2612101409",
 "miss": 0
 },
 "OpenTMS-Incident36871973568": {
@@ -51,7 +51,18 @@
 "closed": 0,
 "msg": "Between Exit 190: Vail Pass Summit and Exit 195: Copper Mountain (Copper Mountain) from Mile Point 191 to Mile Point 194. The right lane is closed due to road m",
 "start": "2612101109",
-"last": "2612101339",
+"last": "2612101409",
+"miss": 0
+},
+"OpenTMS-Incident36874447005": {
+"road": "US 6",
+"dir": "east",
+"mp": 265.5,
+"type": "Safety Closure",
+"closed": 1,
+"msg": "Between US 40; US 6 (1 mile east of the Floyd Hill area) and CO 58; CO 93 (near Golden) from Mile Point 260.08 to Mile Point 271. Safety closure.",
+"start": "2612101409",
+"last": "2612101409",
 "miss": 0
 }
 }
