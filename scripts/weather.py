@@ -22,25 +22,53 @@ for _w in W.values():
     for _e in _w['hd']:
         if _e.get('lv') in _f and _e.get('s'): _f[_e['lv']].append(_e['s'])
 SMALL=(sum(_f[101])/len(_f[101]) if _f[101] else 2.5); BIG=(sum(_f[102])/len(_f[102]) if _f[102] else 7); BIGMIN=min(_f[102]) if _f[102] else 6
-def perday(w):
+import os,datetime,zoneinfo
+_TODAY=datetime.datetime.now(zoneinfo.ZoneInfo('America/Denver')).date()
+def _models():
+    """Latest logged daily snowfall from the free forecasts (Weather Service, GFS, ECMWF): resort -> list of {date: inches}."""
+    out={}
+    for f,cd,cv in (('history/forecast_nws.csv',2,3),('history/forecast_om.csv',3,4)):
+        if not os.path.exists(f): continue
+        latest={}
+        for l in open(f):
+            c=l.rstrip('\n').split(',')
+            if len(c)<=cv or not c[0].isdigit(): continue
+            latest[(c[1],c[2] if cv==4 else '')]=c   # later lines replace earlier ones
+        for (k,_),c in latest.items():
+            try:
+                d0=datetime.date(2000+int(c[cd][:2]),int(c[cd][2:4]),int(c[cd][4:6])); v=[float(x) for x in c[cv].split()]
+            except ValueError: continue
+            if (_TODAY-datetime.date(2000+int(c[0][:2]),int(c[0][2:4]),int(c[0][4:6]))).days<=2: out.setdefault(k,[]).append({d0+datetime.timedelta(days=i):x for i,x in enumerate(v)})
+    return out
+MODELS=_models()
+def _date(label):
+    for n in sorted(range(-25,26),key=abs):
+        d=_TODAY+datetime.timedelta(days=n)
+        if d.strftime('%a ')+str(d.day)==label: return d
+def perday(w,k=None):
     """Estimated inches for each forecast day: every 5-day total shared among its flagged days, a bigger-day flag getting a
-    bigger share, a likelier day a little more, each kept inside what its flag has meant (snow: 1 up to BIGMIN-1, bigger: BIGMIN up)."""
+    bigger share, a likelier day a little more, each kept inside what its flag has meant (snow: 1 up to BIGMIN-1, bigger: BIGMIN up).
+    Where the free model forecasts cover a day, their average for that day sets its share instead; checked against OpenSnow's
+    own daily numbers on one day in December 2026, that halved the typical miss."""
     out=[]
     for j,blk in enumerate(w['fs'][:3]):
         ds=w['fd'][5*j:5*j+5]; T=blk.get('s') or 0
         lv=[d.get('lv') or 0 for d in ds]; idx=[i for i,l in enumerate(lv) if l>=101]; x=[0.0]*len(ds)
         if T>0 and idx:
             wt={i:(BIG if lv[i]>=102 else SMALL)*(.6+.8*(ds[i].get('pop') or .5)) for i in idx}
+            ms=MODELS.get(k) or []; dts={i:_date(ds[i]['l']) for i in idx}
+            mv={i:[m[dts[i]] for m in ms if dts[i] in m] for i in idx}
+            if all(mv[i] for i in idx): wt={i:sum(mv[i])/len(mv[i])+.05 for i in idx}
             lo={i:(BIGMIN if lv[i]>=102 else 1) for i in idx}; hi={i:(99 if lv[i]>=102 else BIGMIN-1) for i in idx}
             if not sum(lo.values())<=T<=sum(hi.values()): lo={i:0 for i in idx}; hi={i:99 for i in idx}   # total and flags disagree: plain shares
             free=set(idx); rem=T
-            for _ in range(6):
+            for _ in range(8):
                 tot=sum(wt[i] for i in free)
                 if not free or tot<=0: break
                 moved=False
                 for i in list(free):
                     v=rem*wt[i]/tot
-                    if v<lo[i] or v>hi[i]: x[i]=min(max(v,lo[i]),hi[i]); free.discard(i); moved=True
+                    if v<lo[i] or v>hi[i]: x[i]=min(max(v,lo[i]),hi[i]); free.discard(i); moved=True; break   # one at a time, then share out again
                 rem=T-sum(x[i] for i in idx if i not in free)
                 if not moved:
                     for i in free: x[i]=rem*wt[i]/tot
@@ -69,7 +97,7 @@ for k,w in sorted(W.items(),key=lambda kv:-((kv[1]['fs'][0]['s'] if kv[1]['fs'] 
     s.append(f'<rect class="cbox" x="{XC}" y="2" width="{CEN}" height="158" rx="6"/><text class="ct" x="{XC+CEN/2}" y="20">Last 24 hours</text><rect class="cin" x="{XC+12}" y="30" width="{CEN-24}" height="58" rx="5"/><text class="cv" x="{XC+CEN/2}" y="71">{n(last.get("s"))}″</text>')
     s.append(f'<text class="cs" x="{XC+CEN/2}" y="106">Base {n(round(last["d"]) if last.get("d") is not None else None)}″</text>')
     for yy,t in ((134,'High'),(145,'Low'),(156,'Precip chance')): s.append(f'<text class="rl" x="{XC+CEN-8}" y="{yy}">{t} ›</text>')
-    est=perday(w)
+    est=perday(w,k)
     for i,e in enumerate(fd):
         cx=XF+i*CW+CW/2; lv=e.get('lv') or 0; v=est[i] if i<len(est) else 0
         if lv>=101:

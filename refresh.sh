@@ -10,13 +10,13 @@ python3 scripts/openings.py  # log lifts and trails seen open for the first time
 python3 scripts/watch.py     # opening sentences in resort reports; comments on an open "Watch <resort> today" issue
 python3 scripts/build.py     # match trail names to the map geometry in geo/
 python3 scripts/render.py    # one cropped SVG map per open resort
+python3 scripts/nws.py       # log the National Weather Service snowfall forecast (history/forecast_nws.csv)
+python3 scripts/openmeteo.py # log the GFS and ECMWF snowfall forecasts from Open-Meteo (history/forecast_om.csv)
 python3 scripts/weather.py   # snow forecast and history rows
 python3 scripts/best.py      # best-bet ranking for today and tomorrow
 python3 scripts/roads.py       # CDOT incidents and road conditions (needs COTRIP_API_KEY)
 python3 scripts/traveltimes.py # log CDOT I-70 travel times (needs COTRIP_API_KEY)
 python3 scripts/extras.py    # snow stake webcams and I-70 traffic tab
-python3 scripts/nws.py       # log the National Weather Service snowfall forecast (history/forecast_nws.csv)
-python3 scripts/openmeteo.py # log the GFS and ECMWF snowfall forecasts from Open-Meteo (history/forecast_om.csv)
 python3 scripts/histlog.py   # daily logs for later comparison (history/*.csv)
 python3 scripts/scorecard.py # forecast scorecard for the snow tab
 python3 scripts/photos.py     # save a copy of each openly licensed history photo into photos/
