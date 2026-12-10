@@ -45,40 +45,58 @@ def _date(label):
     for n in sorted(range(-25,26),key=abs):
         d=_TODAY+datetime.timedelta(days=n)
         if d.strftime('%a ')+str(d.day)==label: return d
+def _share(T,lv,wt,whole=True):
+    """Share a block total T among its flagged days by weight, each kept inside what its flag has meant."""
+    idx=[i for i,l in enumerate(lv) if l>=101]; x=[0.0]*len(lv)
+    if T<=0 or not idx: return x
+    lo={i:(BIGMIN if lv[i]>=102 else 1) for i in idx}; hi={i:(99 if lv[i]>=102 else BIGMIN-1) for i in idx}
+    if not sum(lo.values())<=T<=sum(hi.values()): lo={i:0 for i in idx}; hi={i:99 for i in idx}   # total and flags disagree: plain shares
+    free=set(idx); rem=T
+    for _ in range(8):
+        tot=sum(wt[i] for i in free)
+        if not free or tot<=0: break
+        moved=False
+        for i in list(free):
+            v=rem*wt[i]/tot
+            if v<lo[i] or v>hi[i]: x[i]=min(max(v,lo[i]),hi[i]); free.discard(i); moved=True; break   # one at a time, then share out again
+        rem=T-sum(x[i] for i in idx if i not in free)
+        if not moved:
+            for i in free: x[i]=rem*wt[i]/tot
+            break
+    if whole:   # whole inches that still add up to the block total
+        base=[int(v) for v in x]; left=round(T)-sum(base)
+        for i in sorted(idx,key=lambda i:x[i]-base[i],reverse=True)[:max(0,left)]: base[i]+=1
+        x=[float(b) for b in base]
+    return x
 def perday(w,k=None):
-    """Estimated inches for each forecast day: every 5-day total shared among its flagged days, a bigger-day flag getting a
-    bigger share, a likelier day a little more, each kept inside what its flag has meant (snow: 1 up to BIGMIN-1, bigger: BIGMIN up).
-    Where the free model forecasts cover a day, their average for that day sets its share instead; checked against OpenSnow's
-    own daily numbers on one day in December 2026, that halved the typical miss."""
-    out=[]
+    """Estimated inches for each forecast day, with a low and a high: (est, lo, hi), three lists.
+
+    Each of OpenSnow's 5-day totals is shared among the days it flags for snow. The share follows the average of the free
+    daily forecasts (Weather Service, GFS, ECMWF) for those days; without them, a bigger-day flag gets a bigger share and a
+    likelier day a little more. Checked against OpenSnow's own daily numbers on one day in December 2026, the model shares
+    halved the typical miss.
+
+    The range answers two doubts at once. When: the share is worked out again from each forecast on its own, and the
+    smallest and largest are kept. How much: those are then scaled by OpenSnow's own low and high for the 5-day total."""
+    E=[];L=[];Hh=[]
     for j,blk in enumerate(w['fs'][:3]):
-        ds=w['fd'][5*j:5*j+5]; T=blk.get('s') or 0
-        lv=[d.get('lv') or 0 for d in ds]; idx=[i for i,l in enumerate(lv) if l>=101]; x=[0.0]*len(ds)
-        if T>0 and idx:
-            wt={i:(BIG if lv[i]>=102 else SMALL)*(.6+.8*(ds[i].get('pop') or .5)) for i in idx}
-            ms=MODELS.get(k) or []; dts={i:_date(ds[i]['l']) for i in idx}
-            mv={i:[m[dts[i]] for m in ms if dts[i] in m] for i in idx}
-            if all(mv[i] for i in idx): wt={i:sum(mv[i])/len(mv[i])+.05 for i in idx}
-            lo={i:(BIGMIN if lv[i]>=102 else 1) for i in idx}; hi={i:(99 if lv[i]>=102 else BIGMIN-1) for i in idx}
-            if not sum(lo.values())<=T<=sum(hi.values()): lo={i:0 for i in idx}; hi={i:99 for i in idx}   # total and flags disagree: plain shares
-            free=set(idx); rem=T
-            for _ in range(8):
-                tot=sum(wt[i] for i in free)
-                if not free or tot<=0: break
-                moved=False
-                for i in list(free):
-                    v=rem*wt[i]/tot
-                    if v<lo[i] or v>hi[i]: x[i]=min(max(v,lo[i]),hi[i]); free.discard(i); moved=True; break   # one at a time, then share out again
-                rem=T-sum(x[i] for i in idx if i not in free)
-                if not moved:
-                    for i in free: x[i]=rem*wt[i]/tot
-                    break
-            # whole inches that still add up to the block total
-            base=[int(v) for v in x]; left=round(T)-sum(base)
-            for i in sorted(idx,key=lambda i:x[i]-base[i],reverse=True)[:max(0,left)]: base[i]+=1
-            x=[float(b) for b in base]
-        out+=x
-    return out
+        ds=w['fd'][5*j:5*j+5]; T=blk.get('s') or 0; n=len(ds)
+        lv=[d.get('lv') or 0 for d in ds]; idx=[i for i,l in enumerate(lv) if l>=101]
+        if T<=0 or not idx: E+=[0.0]*n; L+=[0.0]*n; Hh+=[0.0]*n; continue
+        wt={i:(BIG if lv[i]>=102 else SMALL)*(.6+.8*(ds[i].get('pop') or .5)) for i in idx}
+        dts={i:_date(ds[i]['l']) for i in idx}; ms=[m for m in (MODELS.get(k) or []) if all(dts[i] in m for i in idx)]
+        if ms: wt={i:sum(m[dts[i]] for m in ms)/len(ms)+.05 for i in idx}
+        x=_share(T,lv,wt)
+        alts=[_share(T,lv,{i:m[dts[i]]+.05 for i in idx},whole=False) for m in ms] if len(ms)>=2 else []
+        flo=(blk['lo']/T) if blk.get('lo') is not None else 1; fhi=(blk['hi']/T) if blk.get('hi') is not None else 1
+        for i in range(n):
+            if i not in idx: L.append(0.0); Hh.append(0.0); continue
+            vs=[a[i] for a in alts]+[x[i]]
+            L.append(float(max(0,int(min(vs)*min(flo,1)+.001)))); Hh.append(float(-(-max(vs)*max(fhi,1)//1)))   # round the low down, the high up
+        E+=x
+    return E,L,Hh
+EST={k:perday(w,k) for k,w in W.items()}
+MD=max([MD]+[v for e in EST.values() for v in e[0]])   # one inch scale for past and forecast bars
 rows=[]
 for k,w in sorted(W.items(),key=lambda kv:-((kv[1]['fs'][0]['s'] if kv[1]['fs'] else 0) or 0)):
     ps=P.get(k,'other'); rr=w.get('rr') or {}; now=w['now']; hd=w['hd'][-15:]; fd=w['fd'][:15]
@@ -97,19 +115,23 @@ for k,w in sorted(W.items(),key=lambda kv:-((kv[1]['fs'][0]['s'] if kv[1]['fs'] 
     s.append(f'<rect class="cbox" x="{XC}" y="2" width="{CEN}" height="158" rx="6"/><text class="ct" x="{XC+CEN/2}" y="20">Last 24 hours</text><rect class="cin" x="{XC+12}" y="30" width="{CEN-24}" height="58" rx="5"/><text class="cv" x="{XC+CEN/2}" y="71">{n(last.get("s"))}″</text>')
     s.append(f'<text class="cs" x="{XC+CEN/2}" y="106">Base {n(round(last["d"]) if last.get("d") is not None else None)}″</text>')
     for yy,t in ((134,'High'),(145,'Low'),(156,'Precip chance')): s.append(f'<text class="rl" x="{XC+CEN-8}" y="{yy}">{t} ›</text>')
-    est=perday(w,k)
+    est,elo,ehi=EST[k]
     for i,e in enumerate(fd):
         cx=XF+i*CW+CW/2; lv=e.get('lv') or 0; v=est[i] if i<len(est) else 0
         if lv>=101:
             h=max(H*min(v,MD)/MD,5) if v>0 else (40 if lv>=102 else 17)
             s.append(bar(cx-BW/2,BASE-h,BW,h,('big' if lv>=102 else 'sn')+' fc'))
-            if v>0: s.append(f'<text class="v" x="{cx}" y="{BASE-h-3:.1f}">~{n(v)}″</text>')
+            top=BASE-h
+            if v>0 and ehi[i]>elo[i]:   # error bar: low to high
+                y0=BASE-H*min(elo[i],MD)/MD; y1=BASE-H*min(ehi[i],MD)/MD; top=min(top,y1)
+                s.append(f'<path class="eb" d="M{cx},{y0:.1f} V{y1:.1f} M{cx-4},{y0:.1f} h8'+(f' M{cx-4},{y1:.1f} h8' if ehi[i]<=MD else '')+'"/>')   # no cap where the range runs off the top
+            if v>0: s.append(f'<text class="v" x="{cx}" y="{top-3:.1f}">~{n(v)}″</text>')
         else: s.append(f'<path class="zero" d="M{cx-BW/2},{BASE-1.5} h{BW}"/>')
         s.append(daylab(cx,e['l']))
         pop=e.get('pop')
         s.append(f'<text class="tx" x="{cx}" y="134">{deg(e.get("tmax"))}</text><text class="tn" x="{cx}" y="145">{deg(e.get("tmin"))}</text><text class="tn" x="{cx}" y="156">{("%d%%"%round(pop*100)) if pop is not None else "–"}</text>')
         flag={0:'no snow flagged',101:'snow',102:'bigger snow day'}.get(lv,'snow')
-        if lv>=101 and v>0: flag+=f', about {n(v)}″ (this page\'s estimate from the 5-day total)'
+        if lv>=101 and v>0: flag+=f', about {n(v)}″'+(f', likely {n(elo[i])} to {n(ehi[i])}″' if ehi[i]>elo[i] else '')+' (this page\'s estimate from the 5-day total)'
         tip=f'{w["name"]} · {e["l"]}: {flag}; {e.get("cond") or "–"}, high {deg(e.get("tmax"))}, low {deg(e.get("tmin"))}, precip chance {("%d%%"%round(pop*100)) if pop is not None else "–"}, wind to {n(round(e["wind"]) if e.get("wind") is not None else None)} mph'
         s.append(f'<rect class="hit" x="{cx-CW/2}" y="{TOP-8}" width="{CW}" height="126" data-tip="{esc(tip)}"/>')
     s.append('</svg>')
