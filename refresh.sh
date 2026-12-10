@@ -16,6 +16,7 @@ python3 scripts/weather.py   # snow forecast and history rows
 python3 scripts/best.py      # best-bet ranking for today and tomorrow
 python3 scripts/roads.py       # CDOT incidents and road conditions (needs COTRIP_API_KEY)
 python3 scripts/traveltimes.py # log CDOT I-70 travel times (needs COTRIP_API_KEY)
+python3 scripts/roadwatch.py   # comments on an open "Watch I-70 today" issue with new closures, incidents and delays
 python3 scripts/extras.py    # snow stake webcams and I-70 traffic tab
 python3 scripts/histlog.py   # daily logs for later comparison (history/*.csv)
 python3 scripts/scorecard.py # forecast scorecard for the snow tab

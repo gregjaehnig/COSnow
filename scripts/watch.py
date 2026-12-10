@@ -73,7 +73,7 @@ def find(name):
     return c[0] if len(c)==1 else None
 for i in issues:
     m=re.match(r'\s*watch\s+(.+?)(?:\s+today)?\s*$',i.get('title') or '',re.I)
-    if not m or 'pull_request' in i or (i.get('user') or {}).get('login')!=OWNER: continue
+    if not m or re.match(r'i-?\s?70\b',m.group(1),re.I) or 'pull_request' in i or (i.get('user') or {}).get('login')!=OWNER: continue   # "Watch I-70 today" belongs to scripts/roadwatch.py
     n=str(i['number']); made=datetime.datetime.fromisoformat(i['created_at'].replace('Z','+00:00')).astimezone(TZ); k=find(m.group(1))
     if not k:
         comment(n,f'I could not match "{m.group(1)}" to a resort. Use the Watch button on the new-openings tab, or one of: '+', '.join(sorted(NAMES.values()))+'.'); close(n); continue
