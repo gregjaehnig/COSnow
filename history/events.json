@@ -990,5 +990,13 @@
 "kind": "trail",
 "item": "Rowel",
 "diff": "b"
+},
+{
+"t": "2026-12-10T07:09:33.127394-07:00",
+"resort": "arapahoebasin",
+"rname": "Arapahoe Basin",
+"kind": "trail",
+"item": "Ramrod",
+"diff": "b"
 }
 ]
