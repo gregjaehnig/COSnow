@@ -96,6 +96,16 @@ def perday(w,k=None):
         E+=x
     return E,L,Hh
 EST={k:perday(w,k) for k,w in W.items()}
+json.dump({k:dict(first=str(_date(W[k]['fd'][0]['l'])) if W[k]['fd'] else None,est=e[0],lo=e[1],hi=e[2]) for k,e in EST.items()},open('data/est.json','w'))   # logged each morning by histlog.py
+# What this page forecast on the morning before each report: (resort, day the snow was to fall) -> (estimate, low, high),
+# taken from the forecast issued that same morning.
+PRED={}
+if os.path.exists('history/forecast_est.csv'):
+    for l in open('history/forecast_est.csv'):
+        c=l.rstrip('\n').split(',')
+        if len(c)<6 or not c[0].isdigit() or c[0]!=c[2]: continue   # only when the forecast starts on its issue day
+        try: PRED[(c[1],datetime.date(2000+int(c[0][:2]),int(c[0][2:4]),int(c[0][4:6])))]=tuple(float(x.split()[0]) for x in c[3:6])
+        except (ValueError,IndexError): pass
 MD=max([MD]+[v for e in EST.values() for v in e[0]])   # one inch scale for past and forecast bars
 rows=[]
 for k,w in sorted(W.items(),key=lambda kv:-((kv[1]['fs'][0]['s'] if kv[1]['fs'] else 0) or 0)):
@@ -107,10 +117,16 @@ for k,w in sorted(W.items(),key=lambda kv:-((kv[1]['fs'][0]['s'] if kv[1]['fs'] 
     for i,e in enumerate(w['fs'][:3]): s.append(bracket(XF+i*5*CW,XF+(i+1)*5*CW,ft[i],f'{n(e["s"])}″ ({n(e["lo"])}–{n(e["hi"])})'))
     for i,e in enumerate(hd):
         cx=XH+i*CW+CW/2; v=e['s'] or 0; h=H*min(v,MD)/MD
-        if v>0: s.append(bar(cx-BW/2,BASE-h,BW,max(h,3),'big' if e.get('lv')==102 else 'sn')); s.append(f'<text class="v" x="{cx}" y="{BASE-max(h,3)-3:.1f}">{n(v)}″</text>')
+        dd=_date(e['l']); pr=PRED.get((k,dd-datetime.timedelta(days=1))) if dd else None   # a report covers the snow of the day before
+        ph=max(H*min(pr[0],MD)/MD,3) if pr and pr[0]>0 else 0
+        if v>0: s.append(bar(cx-BW/2,BASE-h,BW,max(h,3),'big' if e.get('lv')==102 else 'sn')); s.append(f'<text class="v" x="{cx}" y="{BASE-max(h,3,ph)-3:.1f}">{n(v)}″</text>')
         else: s.append(f'<path class="zero" d="M{cx-BW/2},{BASE-1.5} h{BW}"/>')
         s.append(daylab(cx,e['l']))
-        s.append(f'<rect class="hit" x="{cx-CW/2}" y="{TOP-8}" width="{CW}" height="92" data-tip="{esc(w["name"])} · {esc(e["l"])}: {n(e["s"])}″ new snow reported, {n(round(e["d"]) if e.get("d") is not None else None)}″ base"/>')
+        ptip=''
+        if pr:
+            ptip=f'; the morning before, this page expected about {n(pr[0])}″'+(f' ({n(pr[1])} to {n(pr[2])}″)' if pr[2]>pr[1] else '')
+            if pr[0]>0: s.append(f'<rect class="pred" x="{cx-BW/2-1.5}" y="{BASE-ph:.1f}" width="{BW+3}" height="{ph:.1f}" rx="3"/>')
+        s.append(f'<rect class="hit" x="{cx-CW/2}" y="{TOP-8}" width="{CW}" height="92" data-tip="{esc(w["name"])} · {esc(e["l"])}: {n(e["s"])}″ new snow reported, {n(round(e["d"]) if e.get("d") is not None else None)}″ base{ptip}"/>')
     last=hd[-1] if hd else {}
     s.append(f'<rect class="cbox" x="{XC}" y="2" width="{CEN}" height="158" rx="6"/><text class="ct" x="{XC+CEN/2}" y="20">Last 24 hours</text><rect class="cin" x="{XC+12}" y="30" width="{CEN-24}" height="58" rx="5"/><text class="cv" x="{XC+CEN/2}" y="71">{n(last.get("s"))}″</text>')
     s.append(f'<text class="cs" x="{XC+CEN/2}" y="106">Base {n(round(last["d"]) if last.get("d") is not None else None)}″</text>')

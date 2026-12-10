@@ -8,9 +8,12 @@ C=json.load(open('data/cams.json')); out=[]
 # the rest are links to the cam on OpenSnow and on the resort's site.
 import os
 RC=json.load(open('data/resort_cams.json')) if os.path.exists('data/resort_cams.json') else {}
+# Loveland's camera page is a set of still images; show its snow stake image directly instead of framing the page
+for _c in (RC.get('loveland') or {}).get('cams') or []:
+    if 'cams.skiloveland.com/lsacams/W.html' in _c.get('src',''): _c.update(kind='img',src='https://cams.skiloveland.com/snowcam/snowcam.jpg',title='Snow stake',stake=True)
 def poster(src):
     """A current still from the camera host, shown until the player is started."""
-    m=re.match(r'https://player\.brownrice\.com/embed/([^/?]+)',src); u=None
+    m=re.match(r'https://(?:player|live2)\.brownrice\.com/embed/([^/?]+)',src); u=None
     if m: u='https://player.brownrice.com/snapshot/'+m.group(1)
     m=re.match(r'https://(g\d\.ipcamlive\.com)/player/player\.php\?alias=([\w-]+)',src)
     if m: u=f'https://{m.group(1)}/player/snapshot.php?alias={m.group(2)}'

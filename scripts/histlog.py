@@ -59,6 +59,13 @@ if MORNING and W and not done_today(P):
         out.append(','.join([ymd(TODAY),k,ymd(d0)]+b+[flags,pops]))
     open(P,'a').write(''.join(x+'\n' for x in out))
 
+# --- forecast_est.csv: this page's own per-day split of the OpenSnow totals, with its low and high
+P='history/forecast_est.csv'; E=load('data/est.json')
+if MORNING and E and not done_today(P):
+    start(P,'issued,resort,first_day,daily_est_in,daily_low_in,daily_high_in')
+    f=lambda v:' '.join(num(x) for x in v)
+    open(P,'a').write(''.join(','.join([ymd(TODAY),k,e['first'][2:].replace('-',''),f(e['est']),f(e['lo']),f(e['hi'])])+'\n' for k,e in sorted(E.items()) if e.get('first')))
+
 # --- traffic_pred.csv
 P='history/traffic_pred.csv'; T=load('data/traffic_days.json')
 if MORNING and T and not done_today(P):
@@ -102,4 +109,4 @@ if R:   # no file means CDOT could not be read this time; leave everything as it
         start(P,'first_seen,last_seen,road,dir,mile,type,full_closure,message')
         open(P,'a').write(''.join(','.join([e['start'],e['last'],e['road'],e['dir'],num(e['mp']),e['type'],str(e['closed']),e['msg']])+'\n' for e in ended))
     json.dump(st,open(SF,'w'),indent=0)
-print('histlog:',{f:len(lines('history/'+f)) for f in ('snow.csv','forecast.csv','traffic_pred.csv','best.csv','incidents.csv')})
+print('histlog:',{f:len(lines('history/'+f)) for f in ('snow.csv','forecast.csv','forecast_est.csv','traffic_pred.csv','best.csv','incidents.csv')})
