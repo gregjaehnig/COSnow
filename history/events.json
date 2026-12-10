@@ -1182,5 +1182,21 @@
 "kind": "trail",
 "item": "Fanny Hill Park",
 "diff": "p"
+},
+{
+"t": "2026-12-10T11:39:33.521222-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Freda's",
+"diff": "g"
+},
+{
+"t": "2026-12-10T11:39:33.521222-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Hoodoo",
+"diff": "b"
 }
 ]
