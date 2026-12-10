@@ -81,7 +81,7 @@ date,resort,new_in,base_in,season_in,lifts_open,lifts_total,runs_open,runs_total
 261210,aspenhighlands,0,37,57,,5,,117,
 261210,aspenmountain,0,22,50,3,6,23,104,28
 261210,beavercreek,1,18,44,0,25,15,182,8
-261210,breckenridge,3,18,36,1,35,14,226,6
+261210,breckenridge,3,18,36,9,35,14,226,6
 261210,buttermilk,0,7,28,,5,,44,
 261210,copper,3,21,37,11,23,16,162,8
 261210,crestedbutte,1,28,51,0,15,17,168,10
@@ -100,6 +100,6 @@ date,resort,new_in,base_in,season_in,lifts_open,lifts_total,runs_open,runs_total
 261210,steamboat,5,15,23,11,23,14,184,4
 261210,sunlight,0,6,28,,3,,77,
 261210,telluride,0,20,24,,17,,149,
-261210,vail,6,23,53,0,34,38,277,14
+261210,vail,6,23,53,8,34,38,277,14
 261210,winterpark,2,18,52,9,24,21,171,6
 261210,wolfcreekcolorado,0,43,89,10,11,,,100
