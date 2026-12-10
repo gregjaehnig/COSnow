@@ -60,9 +60,9 @@ since=start.strftime('%B ')+str(start.day)
 out=['<section class="score"><h3>Do the forecasts run high or low?</h3>']
 if not B:
     a=start+day*(SHIFT+1); b=start+day*(SHIFT+5); c=start+day*(SHIFT+15); f=lambda d:d.strftime('%B ')+str(d.day)
-    out.append(f'<p class="lede">Every morning since {since} this page has saved each resort\'s forecast so it can be checked against the snow that is then reported. The first day-ahead results appear around {f(a)}, the first 5-day results around {f(b)} and the first 11 to 15-day results around {f(c)}.</p>')
+    out.append(f'<p class="lede keep">Every morning since {since} this page has saved each resort\'s forecast so it can be checked against the snow that is then reported. The first day-ahead results appear around {f(a)}, the first 5-day results around {f(b)} and the first 11 to 15-day results around {f(c)}.</p>')
 else:
-    out.append(f'<p class="lede">Each morning\'s forecast for every resort, saved since {since}, against the snow the resorts then reported. A bar to the right means the forecast promised more than fell; to the left, less. The ± figure is the typical miss in inches on days when at least an inch was forecast or reported. The Weather Service looks a week ahead; the GFS and ECMWF model forecasts, from Open-Meteo, look about two weeks ahead. A few storms can swing these numbers, so read them loosely until the season is further along.</p>')
+    out.append('<p class="mnote">Bar to the right: forecast promised more than fell. To the left: less. ± is the typical miss.</p>'); out.append(f'<p class="lede">Each morning\'s forecast for every resort, saved since {since}, against the snow the resorts then reported. A bar to the right means the forecast promised more than fell; to the left, less. The ± figure is the typical miss in inches on days when at least an inch was forecast or reported. The Weather Service looks a week ahead; the GFS and ECMWF model forecasts, from Open-Meteo, look about two weeks ahead. A few storms can swing these numbers, so read them loosely until the season is further along.</p>')
     def cell(S):
         if not S: return '<td class="dim">–</td>'
         sf=sum(x[1] for x in S); sm=sum(x[2] for x in S); txt,b=verdict(sf,sm)
