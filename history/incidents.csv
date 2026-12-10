@@ -23,3 +23,7 @@ first_seen,last_seen,road,dir,mile,type,full_closure,message
 2612091013,2612100810,CO 91,north,11,Traction Law Code 15,0,Between US 24 (near Leadville) and I-70 (Copper Mountain) from Mile Point 0 to Mile Point 22. Passenger vehicles that are all-wheel drive (AWD) or four-wheel dr
 2612091039,2612100810,CO 91,north,11,Chain Law Code 18,0,Between US 24 (near Leadville) and I-70 (Copper Mountain) from Mile Point 0 to Mile Point 22. Commercial Motor Vehicles (CMV) must have chains or approved alter
 2612100739,2612100810,I-70,east,244,Safety Closure,1,Between Exit 243: Hidden Valley and Exit 244: US 6 (near Floyd Hill) at Mile Point 244. Road closed expect delays due to safety concerns.
+2612091013,2612100840,US 40,east,245,Chain Law Code 18,0,Between Cooper Creek Way (Winter Park) and Guanella Street (Empire) from Mile Point 234 to Mile Point 256. Commercial Motor Vehicles (CMV) must have chains or a
+2612091013,2612100840,US 40,east,245,Traction Law Code 15,0,Between Cooper Creek Way (Winter Park) and Guanella Street (Empire) from Mile Point 234 to Mile Point 256. Passenger vehicles that are all-wheel drive (AWD) or 
+2612091013,2612100840,US 24,east,151,Traction Law Code 15,0,Between Cross Creek Road (Minturn) and Water Street (near Red Cliff) from Mile Point 148 to Mile Point 154. Passenger vehicles that are all-wheel drive (AWD) or
+2612091039,2612100840,US 40,east,146.5,Chain Law Code 18,0,Between Kemry Lane and County Road 14A (3 to 18 miles east of the Steamboat Springs area) from Mile Point 139 to Mile Point 154. Commercial Motor Vehicles (CMV)
