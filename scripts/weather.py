@@ -16,6 +16,41 @@ def daylab(x,l,bold=False):
 def bracket(x0,x1,title,val):
     m=(x0+x1)/2
     return f'<text class="bt" x="{m}" y="11">{esc(title)}</text><path class="br" d="M{x0+3},20 v8 M{x1-3},20 v8 M{x0+3},24 H{m-34} M{m+34},24 H{x1-3}"/><text class="bv" x="{m}" y="28">{esc(val)}</text>'
+# What OpenSnow's two snow flags have meant on past days, in reported inches: used to split each 5-day total across its days.
+_f={101:[],102:[]}
+for _w in W.values():
+    for _e in _w['hd']:
+        if _e.get('lv') in _f and _e.get('s'): _f[_e['lv']].append(_e['s'])
+SMALL=(sum(_f[101])/len(_f[101]) if _f[101] else 2.5); BIG=(sum(_f[102])/len(_f[102]) if _f[102] else 7); BIGMIN=min(_f[102]) if _f[102] else 6
+def perday(w):
+    """Estimated inches for each forecast day: every 5-day total shared among its flagged days, a bigger-day flag getting a
+    bigger share, a likelier day a little more, each kept inside what its flag has meant (snow: 1 up to BIGMIN-1, bigger: BIGMIN up)."""
+    out=[]
+    for j,blk in enumerate(w['fs'][:3]):
+        ds=w['fd'][5*j:5*j+5]; T=blk.get('s') or 0
+        lv=[d.get('lv') or 0 for d in ds]; idx=[i for i,l in enumerate(lv) if l>=101]; x=[0.0]*len(ds)
+        if T>0 and idx:
+            wt={i:(BIG if lv[i]>=102 else SMALL)*(.6+.8*(ds[i].get('pop') or .5)) for i in idx}
+            lo={i:(BIGMIN if lv[i]>=102 else 1) for i in idx}; hi={i:(99 if lv[i]>=102 else BIGMIN-1) for i in idx}
+            if not sum(lo.values())<=T<=sum(hi.values()): lo={i:0 for i in idx}; hi={i:99 for i in idx}   # total and flags disagree: plain shares
+            free=set(idx); rem=T
+            for _ in range(6):
+                tot=sum(wt[i] for i in free)
+                if not free or tot<=0: break
+                moved=False
+                for i in list(free):
+                    v=rem*wt[i]/tot
+                    if v<lo[i] or v>hi[i]: x[i]=min(max(v,lo[i]),hi[i]); free.discard(i); moved=True
+                rem=T-sum(x[i] for i in idx if i not in free)
+                if not moved:
+                    for i in free: x[i]=rem*wt[i]/tot
+                    break
+            # whole inches that still add up to the block total
+            base=[int(v) for v in x]; left=round(T)-sum(base)
+            for i in sorted(idx,key=lambda i:x[i]-base[i],reverse=True)[:max(0,left)]: base[i]+=1
+            x=[float(b) for b in base]
+        out+=x
+    return out
 rows=[]
 for k,w in sorted(W.items(),key=lambda kv:-((kv[1]['fs'][0]['s'] if kv[1]['fs'] else 0) or 0)):
     ps=P.get(k,'other'); rr=w.get('rr') or {}; now=w['now']; hd=w['hd'][-15:]; fd=w['fd'][:15]
@@ -34,15 +69,19 @@ for k,w in sorted(W.items(),key=lambda kv:-((kv[1]['fs'][0]['s'] if kv[1]['fs'] 
     s.append(f'<rect class="cbox" x="{XC}" y="2" width="{CEN}" height="158" rx="6"/><text class="ct" x="{XC+CEN/2}" y="20">Last 24 hours</text><rect class="cin" x="{XC+12}" y="30" width="{CEN-24}" height="58" rx="5"/><text class="cv" x="{XC+CEN/2}" y="71">{n(last.get("s"))}″</text>')
     s.append(f'<text class="cs" x="{XC+CEN/2}" y="106">Base {n(round(last["d"]) if last.get("d") is not None else None)}″</text>')
     for yy,t in ((134,'High'),(145,'Low'),(156,'Precip chance')): s.append(f'<text class="rl" x="{XC+CEN-8}" y="{yy}">{t} ›</text>')
+    est=perday(w)
     for i,e in enumerate(fd):
-        cx=XF+i*CW+CW/2; lv=e.get('lv') or 0
-        if lv>=102: s.append(bar(cx-BW/2,BASE-40,BW,40,'big fc'))
-        elif lv>=101: s.append(bar(cx-BW/2,BASE-17,BW,17,'sn fc'))
+        cx=XF+i*CW+CW/2; lv=e.get('lv') or 0; v=est[i] if i<len(est) else 0
+        if lv>=101:
+            h=max(H*min(v,MD)/MD,5) if v>0 else (40 if lv>=102 else 17)
+            s.append(bar(cx-BW/2,BASE-h,BW,h,('big' if lv>=102 else 'sn')+' fc'))
+            if v>0: s.append(f'<text class="v" x="{cx}" y="{BASE-h-3:.1f}">~{n(v)}″</text>')
         else: s.append(f'<path class="zero" d="M{cx-BW/2},{BASE-1.5} h{BW}"/>')
         s.append(daylab(cx,e['l']))
         pop=e.get('pop')
         s.append(f'<text class="tx" x="{cx}" y="134">{deg(e.get("tmax"))}</text><text class="tn" x="{cx}" y="145">{deg(e.get("tmin"))}</text><text class="tn" x="{cx}" y="156">{("%d%%"%round(pop*100)) if pop is not None else "–"}</text>')
         flag={0:'no snow flagged',101:'snow',102:'bigger snow day'}.get(lv,'snow')
+        if lv>=101 and v>0: flag+=f', about {n(v)}″ (this page\'s estimate from the 5-day total)'
         tip=f'{w["name"]} · {e["l"]}: {flag}; {e.get("cond") or "–"}, high {deg(e.get("tmax"))}, low {deg(e.get("tmin"))}, precip chance {("%d%%"%round(pop*100)) if pop is not None else "–"}, wind to {n(round(e["wind"]) if e.get("wind") is not None else None)} mph'
         s.append(f'<rect class="hit" x="{cx-CW/2}" y="{TOP-8}" width="{CW}" height="126" data-tip="{esc(tip)}"/>')
     s.append('</svg>')
