@@ -34,3 +34,5 @@ first_seen,last_seen,road,dir,mile,type,full_closure,message
 2612100609,2612101009,US 285,north,223,Disabled Vehicle,0,At Parkview (13 miles south of the Aspen Park area) at Mile Point 223. The right lane is closed due to a stalled vehicle. Comment: Watch for a stalled semi truc
 2612091013,2612101041,US 6,east,224.5,Chain Law Code 18,0,Between Montezuma Road and I-70; Loveland Pass (1 to 10 miles east of the Keystone area) from Mile Point 220 to Mile Point 229. Commercial Motor Vehicles (CMV) 
 2612101009,2612101041,I-70,east,246,Disabled Vehicle,0,Between Exit 244: US 6 and Exit 248: Beaver Brook/Floyd Hill (Floyd Hill) at Mile Point 246. The right lane is closed due to a stalled vehicle.
+2612091013,2612101139,CO 9,north,76,Traction Law Code 15 Lifted,0,
+2612101109,2612101139,I-70,east,202,1 Vehicle Crash,1,Between Exit 201: Frisco and CO 9 (near Frisco) at Mile Point 202. Road closed expect delays due to a crash.
