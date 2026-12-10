@@ -13,3 +13,5 @@ first_seen,last_seen,road,dir,mile,type,full_closure,message
 2612091509,2612091509,I-70,west,218,Disabled Vehicle,0,Between Exit 218: Herman Gulch and Exit 216: US 6; Loveland Pass (7 miles west of the Silver Plume area) at Mile Point 218. The right lane is closed due to a st
 2612091013,2612091540,I-70,west,192.5,Snow Removal Operations,0,Between Exit 195: Copper Mountain and Exit 180: East Vail (near Copper Mountain) from Mile Point 195 to Mile Point 190. Use slower speeds due to snow removal op
 2612091013,2612091639,I-70,east,244,Planned road construction,0,Between Exit 243: Hidden Valley (near Central City) and Exit 248: Beaver Brook/Floyd Hill (Floyd Hill) from Mile Point 243.5 to Mile Point 244.5. Right lane clo
+2612091013,2612091839,US 24,east,165,Chain Law Code 18,0,Between Camp Hale Pond (7 miles east of the Red Cliff area) and County Road 21 (3 miles west of the Leadville North area) from Mile Point 161 to Mile Point 169.
+2612091440,2612091839,US 24,east,151,Chain Law Code 18,0,Between Cross Creek Road (Minturn) and Water Street (near Red Cliff) from Mile Point 148 to Mile Point 154. Commercial Motor Vehicles (CMV) must have chains or 
