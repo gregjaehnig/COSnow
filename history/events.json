@@ -1174,5 +1174,13 @@
 "kind": "trail",
 "item": "Bottom\u2019s Chute",
 "diff": "k"
+},
+{
+"t": "2026-12-10T10:41:09.340451-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Fanny Hill Park",
+"diff": "p"
 }
 ]
