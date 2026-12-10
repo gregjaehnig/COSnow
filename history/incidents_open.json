@@ -7,7 +7,7 @@
 "closed": 0,
 "msg": "Between Kemry Lane and Howard Colburn (3 to 23 miles east of the Steamboat Springs area) from Mile Point 139 to Mile Point 159. Passenger vehicles that are all-",
 "start": "2612091013",
-"last": "2612101109",
+"last": "2612101115",
 "miss": 0
 },
 "OpenTMS-Incident36844994864": {
@@ -18,19 +18,8 @@
 "closed": 0,
 "msg": "Between Montezuma Road and I-70; Loveland Pass (1 to 10 miles east of the Keystone area) from Mile Point 220 to Mile Point 229. Passenger vehicles that are all-",
 "start": "2612091013",
-"last": "2612101109",
+"last": "2612101115",
 "miss": 0
-},
-"OpenTMS-Incident36847386207": {
-"road": "US 6",
-"dir": "east",
-"mp": 224.5,
-"type": "Chain Law Code 18",
-"closed": 0,
-"msg": "Between Montezuma Road and I-70; Loveland Pass (1 to 10 miles east of the Keystone area) from Mile Point 220 to Mile Point 229. Commercial Motor Vehicles (CMV) ",
-"start": "2612091013",
-"last": "2612101041",
-"miss": 1
 },
 "OpenTMS-Incident36848220004": {
 "road": "CO 9",
@@ -40,7 +29,7 @@
 "closed": 0,
 "msg": "Between Alma Placer Sand and Gravel (near Alma) and Quandary Drive (near Blue River) from Mile Point 72 to Mile Point 80. Passenger vehicles that are all-wheel ",
 "start": "2612091013",
-"last": "2612101109",
+"last": "2612101115",
 "miss": 0
 },
 "OpenTMS-Event36758672806": {
@@ -51,7 +40,7 @@
 "closed": 0,
 "msg": "Between Exit 243: Hidden Valley (near Central City) and Exit 248: Beaver Brook/Floyd Hill (Floyd Hill) from Mile Point 243.5 to Mile Point 244.5. Right lane clo",
 "start": "2612100709",
-"last": "2612101109",
+"last": "2612101115",
 "miss": 0
 },
 "OpenTMS-Event36758674472": {
@@ -62,19 +51,8 @@
 "closed": 0,
 "msg": "Between Exit 248: Beaver Brook/Floyd Hill and Exit 244: US 6 (near Floyd Hill) from Mile Point 244.5 to Mile Point 244.3. Road construction. Starting December 1",
 "start": "2612100910",
-"last": "2612101109",
+"last": "2612101115",
 "miss": 0
-},
-"OpenTMS-Incident36871103948": {
-"road": "I-70",
-"dir": "east",
-"mp": 246.0,
-"type": "Disabled Vehicle",
-"closed": 0,
-"msg": "Between Exit 244: US 6 and Exit 248: Beaver Brook/Floyd Hill (Floyd Hill) at Mile Point 246. The right lane is closed due to a stalled vehicle.",
-"start": "2612101009",
-"last": "2612101041",
-"miss": 1
 },
 "OpenTMS-Incident36871973686": {
 "road": "I-70",
@@ -84,7 +62,7 @@
 "closed": 1,
 "msg": "Between Exit 201: Frisco and CO 9 (near Frisco) at Mile Point 202. Road closed expect delays due to a crash.",
 "start": "2612101109",
-"last": "2612101109",
+"last": "2612101115",
 "miss": 0
 },
 "OpenTMS-Incident36871973568": {
@@ -95,7 +73,7 @@
 "closed": 0,
 "msg": "Between Exit 190: Vail Pass Summit and Exit 195: Copper Mountain (Copper Mountain) from Mile Point 191 to Mile Point 194. The right lane is closed due to road m",
 "start": "2612101109",
-"last": "2612101109",
+"last": "2612101115",
 "miss": 0
 }
 }
