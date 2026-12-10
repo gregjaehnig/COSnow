@@ -1198,5 +1198,29 @@
 "kind": "trail",
 "item": "Hoodoo",
 "diff": "b"
+},
+{
+"t": "2026-12-10T13:39:34.447412-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "lift",
+"item": "Big Burn",
+"diff": null
+},
+{
+"t": "2026-12-10T13:39:34.447412-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Mick's Gully",
+"diff": "b"
+},
+{
+"t": "2026-12-10T13:39:34.447412-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Sneaky's",
+"diff": "b"
 }
 ]
