@@ -1262,5 +1262,13 @@
 "kind": "lift",
 "item": "Kaleidoscope (Tubing Park)",
 "diff": null
+},
+{
+"t": "2026-12-11T09:10:09.330131-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "lift",
+"item": "Gopher Hill #12",
+"diff": null
 }
 ]
