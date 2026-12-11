@@ -36,5 +36,15 @@ var tip=document.createElement('div');tip.id='tip';tip.hidden=true;document.body
 document.addEventListener('pointermove',function(e){var t=e.target.closest&&e.target.closest('[data-tip]');if(!t){tip.hidden=true;return}tip.textContent=t.getAttribute('data-tip');tip.hidden=false;var x=Math.min(e.clientX+12,window.innerWidth-270),y=e.clientY+14;tip.style.left=Math.max(4,x)+'px';tip.style.top=y+'px'});
 document.addEventListener('pointerleave',function(){tip.hidden=true})})();
 
+/* Pull down from the top to reload, for the installed app (a browser tab already has its own) */
+(function(){if(!(navigator.standalone||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)))return;
+var el=document.createElement('div');el.id='ptr';el.setAttribute('aria-hidden','true');el.innerHTML='<i></i>';document.body.appendChild(el);var y0=null,busy=false;
+function rest(){el.style.transform='';el.style.opacity=0;el.classList.remove('ready','spin')}
+addEventListener('touchstart',function(e){y0=(busy||window.scrollY>0||e.touches.length!==1)?null:e.touches[0].clientY},{passive:true});
+addEventListener('touchmove',function(e){if(y0===null)return;var d=e.touches[0].clientY-y0;if(d<=0||window.scrollY>0){rest();return}var p=Math.min(d*.5,84);el.style.transform='translate(-50%,'+p+'px) rotate('+(p*4)+'deg)';el.style.opacity=Math.min(1,p/50);el.classList.toggle('ready',p>=64)},{passive:true});
+addEventListener('touchend',function(){if(y0===null)return;y0=null;if(!el.classList.contains('ready')){rest();return}
+busy=true;el.classList.add('spin');el.style.transform='translate(-50%,64px)';el.style.opacity=1;
+fetch(location.pathname+'?r='+Date.now(),{cache:'reload'}).then(function(){location.reload()},function(){busy=false;rest()})});
+addEventListener('touchcancel',function(){y0=null;if(!busy)rest()})})();
 if('serviceWorker' in navigator && /github\.io$/.test(location.hostname)){navigator.serviceWorker.register('sw.js').catch(function(){})}
 </script>
