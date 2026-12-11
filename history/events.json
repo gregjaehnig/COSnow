@@ -1278,5 +1278,93 @@
 "kind": "lift",
 "item": "Game Creek Express #7",
 "diff": null
+},
+{
+"t": "2026-12-11T10:40:16.263859-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Lost Boy",
+"diff": "g"
+},
+{
+"t": "2026-12-11T10:40:16.263859-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Lost Boy Catwalk",
+"diff": "g"
+},
+{
+"t": "2026-12-11T10:40:16.263859-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Baccarat",
+"diff": "b"
+},
+{
+"t": "2026-12-11T10:40:16.263859-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Dealer's Choice",
+"diff": "b"
+},
+{
+"t": "2026-12-11T10:40:16.263859-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Poker Flats",
+"diff": "b"
+},
+{
+"t": "2026-12-11T10:40:16.263859-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Showboat",
+"diff": "b"
+},
+{
+"t": "2026-12-11T10:40:16.263859-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "The Woods",
+"diff": "b"
+},
+{
+"t": "2026-12-11T10:40:16.263859-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Overeasy",
+"diff": "g"
+},
+{
+"t": "2026-12-11T10:40:16.263859-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Mid-Vail Express",
+"diff": "b"
+},
+{
+"t": "2026-12-11T10:40:16.263859-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Challenge",
+"diff": "k"
+},
+{
+"t": "2026-12-11T10:40:16.263859-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "lift",
+"item": "Birds of Prey Express",
+"diff": null
 }
 ]
