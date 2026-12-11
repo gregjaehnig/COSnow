@@ -1246,5 +1246,13 @@
 "kind": "trail",
 "item": "Jack Kendrick",
 "diff": "g"
+},
+{
+"t": "2026-12-10T21:41:42.510665-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Kid\u2019s Arena",
+"diff": "g"
 }
 ]
