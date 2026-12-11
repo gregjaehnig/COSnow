@@ -6,16 +6,44 @@
    "file": "photos/floyd/sat_2023-07-15.jpg"
   },
   {
+   "date": "2023-09-28",
+   "file": "photos/floyd/sat_2023-09-28.jpg"
+  },
+  {
    "date": "2024-07-29",
    "file": "photos/floyd/sat_2024-07-29.jpg"
+  },
+  {
+   "date": "2024-09-12",
+   "file": "photos/floyd/sat_2024-09-12.jpg"
+  },
+  {
+   "date": "2025-05-12",
+   "file": "photos/floyd/sat_2025-05-12.jpg"
   },
   {
    "date": "2025-07-09",
    "file": "photos/floyd/sat_2025-07-09.jpg"
   },
   {
+   "date": "2025-09-27",
+   "file": "photos/floyd/sat_2025-09-27.jpg"
+  },
+  {
+   "date": "2026-05-15",
+   "file": "photos/floyd/sat_2026-05-15.jpg"
+  },
+  {
+   "date": "2026-06-19",
+   "file": "photos/floyd/sat_2026-06-19.jpg"
+  },
+  {
    "date": "2026-07-14",
    "file": "photos/floyd/sat_2026-07-14.jpg"
+  },
+  {
+   "date": "2026-08-23",
+   "file": "photos/floyd/sat_2026-08-23.jpg"
   },
   {
    "date": "2026-09-04",
@@ -53,6 +81,5 @@
    "url": "https://www.codot.gov/projects/i70floydhill/newsletter-links/i-70-floyd-hill-project-update-week-of-nov-8-2026",
    "title": "I-70 Floyd Hill Project Update Week of Nov. 8, 2026"
   }
- ],
- "checked": "2026-12-10"
+ ]
 }
