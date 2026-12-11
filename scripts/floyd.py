@@ -106,10 +106,46 @@ def sat(month=None,maxcloud=12):
     os.makedirs('photos/floyd',exist_ok=True); fn=f'photos/floyd/sat_{day}.jpg'
     Image.fromarray((x*255).astype('uint8')).resize((1800,1120),Image.LANCZOS).save(fn,quality=82)
     rec=dict(date=day,file=fn); st['sat'].append(rec); st['sat'].sort(key=lambda s:s['date']); return rec
+def sample(day):
+    """Read the satellite's red, green, blue and near-infrared values every 10 m along the new alignment for one date and
+    add them to history/floyd_sat.json, which the map on the Floyd Hill tab is drawn from. Brightness is kept relative to
+    today's I-70 asphalt on the same date, which evens out lighting; the other figure is plant cover (NDVI)."""
+    import numpy as np, rasterio
+    from rasterio.warp import transform_bounds,transform
+    from rasterio.windows import from_bounds
+    P='history/floyd_sat.json'; S=load(P,None)
+    if not S or day in S['samples']: return False
+    BBX=tuple(S['box'])
+    q=dict(collections=['sentinel-2-l2a'],bbox=list(BBX),datetime=f'{day}T00:00:00Z/{day}T23:59:59Z',limit=10)
+    feats=json.loads(get('https://earth-search.aws.element84.com/v1/search',data=json.dumps(q).encode(),headers={'Content-Type':'application/json'}))['features']
+    for f in feats:
+        bands={}
+        with rasterio.Env(AWS_NO_SIGN_REQUEST='YES',GDAL_DISABLE_READDIR_ON_OPEN='EMPTY_DIR'):
+            for b in ('red','green','blue','nir'):
+                with rasterio.open(f['assets'][b]['href']) as src:
+                    win=from_bounds(*transform_bounds('EPSG:4326',src.crs,*BBX),transform=src.transform)
+                    bands[b]=src.read(1,window=win,boundless=True,fill_value=0).astype('float32'); tr=src.window_transform(win); crs=src.crs
+        if (bands['red']==0).mean()>.01: continue   # this image tile does not cover the whole stretch
+        def samp(pts):
+            xs,ys=transform('EPSG:4326',crs,[p[0] for p in pts],[p[1] for p in pts]); o=[]
+            for x,y in zip(xs,ys):
+                c,r=~tr*(x,y); r=int(r); c=int(c)
+                o.append([float(bands[b][r,c]) for b in ('red','green','blue','nir')] if 0<=r<bands['red'].shape[0] and 0<=c<bands['red'].shape[1] else [float('nan')]*4)
+            return np.array(o)
+        ref=float(np.nanmedian(samp(S['ref'])[:,:3])); rows=[]
+        for pc in S['pieces']:
+            a=samp(pc['pts']); rows.append([[round(float(x),3),round(float(y),3)] for x,y in zip(a[:,:3].mean(1)/ref,(a[:,3]-a[:,0])/(a[:,3]+a[:,0]+1e-6))])
+        S['samples'][day]=rows; json.dump(S,open(P,'w'),separators=(',',':')); return True
+    return False
 if __name__=='__main__':
+    try:
+        for s_ in st['sat']:
+            if sample(s_['date']): print('floyd: satellite reading added for',s_['date'])
+    except Exception as e: print('WARN floyd satellite reading',type(e).__name__,str(e)[:160])
     try:
         for mth in (os.environ.get('FLOYD_SAT_MONTHS') or '').split() or [None]:
             r=sat(mth); print('floyd: satellite',mth or TODAY[:7],r['date'] if r else 'nothing new')
+            if r and sample(r['date']): print('floyd: satellite reading added for',r['date'])
     except Exception as e: print('WARN floyd satellite',type(e).__name__,str(e)[:160])
 
     # ---------- CDOT cameras in the work zone (COtrip, needs COTRIP_API_KEY)
