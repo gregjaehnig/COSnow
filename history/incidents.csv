@@ -48,3 +48,4 @@ first_seen,last_seen,road,dir,mile,type,full_closure,message
 2612102141,2612102235,I-70,east,205,Safety Closure,1,Between Exit 203: East Frisco and Exit 205: US 6; Silverthorne (Silverthorne) at Mile Point 205. Road closed expect delays due to safety concerns. Slower speeds
 2612102141,2612110439,I-70,east,245.5,Planned road construction,1,Between Exit 243: Hidden Valley and Exit 248: Beaver Brook/Floyd Hill (near Floyd Hill) from Mile Point 244 to Mile Point 247. Road closed due to road construct
 2612110739,2612110809,I-70,east,244,Safety Closure,1,Between Exit 243: Hidden Valley and Exit 244: US 6 (near Floyd Hill) at Mile Point 244. Road closed expect delays due to safety concerns.
+2612110809,2612111109,I-70,east,243,Disabled Vehicle,0,At Exit 243: Hidden Valley (Idaho Springs) at Mile Point 243. Stalled vehicle.
