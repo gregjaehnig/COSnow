@@ -106,9 +106,9 @@ date,resort,new_in,base_in,season_in,lifts_open,lifts_total,runs_open,runs_total
 261211,arapahoebasin,0,18,40,4,9,9,147,6
 261211,aspenhighlands,0,37,57,,5,,117,
 261211,aspenmountain,0,21,50,3,6,22,104,28
-261211,beavercreek,0,18,44,7,25,15,182,8
+261211,beavercreek,0,18,44,7,25,16,182,9
 261211,breckenridge,0,18,36,21,35,14,226,6
-261211,buttermilk,0,7,28,,5,,44,86
+261211,buttermilk,0,7,28,,5,,44,
 261211,copper,0,21,37,11,23,17,162,8
 261211,crestedbutte,0,28,51,5,15,17,168,10
 261211,echomountain,0,0,27,,3,,7,

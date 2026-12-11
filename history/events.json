@@ -1366,5 +1366,21 @@
 "kind": "lift",
 "item": "Birds of Prey Express",
 "diff": null
+},
+{
+"t": "2026-12-11T11:09:39.170008-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Redtail",
+"diff": "b"
+},
+{
+"t": "2026-12-11T11:09:39.170008-07:00",
+"resort": "purgatory",
+"rname": "Purgatory",
+"kind": "trail",
+"item": "Professor",
+"diff": "g"
 }
 ]
