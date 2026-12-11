@@ -7,7 +7,18 @@
 "closed": 0,
 "msg": "Between Montezuma Road and I-70; Loveland Pass (1 to 10 miles east of the Keystone area) from Mile Point 220 to Mile Point 229. Passenger vehicles that are all-",
 "start": "2612091013",
-"last": "2612110609",
+"last": "2612110639",
+"miss": 0
+},
+"OpenTMS-Incident36886646564": {
+"road": "I-70",
+"dir": "west",
+"mp": 237.1,
+"type": "MEXL Open",
+"closed": 0,
+"msg": "",
+"start": "2612110639",
+"last": "2612110639",
 "miss": 0
 }
 }
