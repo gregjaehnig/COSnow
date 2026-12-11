@@ -1,0 +1,24 @@
+{
+ "start": "2023-07-06",
+ "end": "2029-12-31",
+ "original_end": "2028-12-31",
+ "cost_now": 905,
+ "cost_2020": 700,
+ "milestones": [
+  {"date": "2023-07-06", "label": "Construction begins on the east section (top of Floyd Hill to the US 6 exit)", "source": "https://www.codot.gov/projects/i70floydhill/dashboards"},
+  {"date": "2024-03-18", "label": "West section begins (Hidden Valley to Idaho Springs)", "source": "https://www.codot.gov/projects/i70floydhill/dashboards"},
+  {"date": "2024-08-12", "label": "Early access work begins in the central section", "source": "https://www.codot.gov/projects/i70floydhill/dashboards"},
+  {"date": "2025-05-15", "label": "Main central section contract begins: the new westbound bridges along Clear Creek", "source": "https://www.codot.gov/projects/i70floydhill/dashboards"},
+  {"date": "2025", "label": "CDOT raises the cost from $700 million to $905 million and moves completion from 2028 to 2029", "source": "https://www.codot.gov/projects/i70floydhill"},
+  {"date": "2026-07", "label": "CDOT marks the halfway point; rock blasting substantially complete after 211 blasts", "source": "https://www.codot.gov/news/2026/july2026news/i70-floydhill-reaches-halfway-point"},
+  {"date": "2027-12-31", "label": "Target: westbound I-70 on its new alignment", "target": true, "source": "https://www.codot.gov/projects/i70floydhill"},
+  {"date": "2028-12-31", "label": "Target: eastbound I-70 on its new alignment", "target": true, "source": "https://www.codot.gov/projects/i70floydhill"},
+  {"date": "2029-12-31", "label": "Target: project complete (CDOT says 2029, no month)", "target": true, "source": "https://www.codot.gov/projects/i70floydhill"}
+ ],
+ "contracts": {
+  "East Section": "East: top of Floyd Hill to the US 6 exit",
+  "Early Access": "Central, early work",
+  "Central Section": "Central: US 6 to Hidden Valley, the new bridges",
+  "West Section": "West: Hidden Valley to Idaho Springs"
+ }
+}

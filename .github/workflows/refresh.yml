@@ -43,6 +43,7 @@ jobs:
           python-version: "3.12"
       - name: Install browser
         run: |
+          pip install --quiet pypdf rasterio numpy pillow   # scripts/floyd.py: CDOT dashboard PDFs and satellite pictures
           npm install --no-save playwright@1
           npx playwright install --with-deps chromium
       - name: Rebuild both tabs

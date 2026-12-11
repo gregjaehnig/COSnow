@@ -16,6 +16,8 @@ python3 scripts/weather.py   # snow forecast and history rows
 python3 scripts/best.py      # best-bet ranking for today and tomorrow
 python3 scripts/roads.py       # CDOT incidents and road conditions (needs COTRIP_API_KEY)
 python3 scripts/traveltimes.py # log CDOT I-70 travel times (needs COTRIP_API_KEY)
+python3 scripts/floyd.py     # once a day: CDOT's Floyd Hill dashboards, updates, satellite picture, cameras (history/floyd*)
+python3 scripts/floydtab.py  # Floyd Hill tab
 python3 scripts/roadwatch.py   # comments on an open "Watch I-70 today" issue with new closures, incidents and delays
 python3 scripts/extras.py    # snow stake webcams and I-70 traffic tab
 python3 scripts/histlog.py   # daily logs for later comparison (history/*.csv)
@@ -25,4 +27,5 @@ python3 scripts/historytab.py # resort histories from content/history.json
 python3 scripts/page.py      # assemble dist/index.html
 cp site/manifest.webmanifest site/sw.js site/icon-180.png site/icon-192.png site/icon-512.png dist/
 echo "Built dist/index.html"
-mkdir -p dist/photos && cp photos/* dist/photos/ 2>/dev/null || true   # served with the page; kept once in photos/, not committed twice
+mkdir -p dist/photos && cp photos/* dist/photos/ 2>/dev/null || true
+cp -r photos/floyd dist/photos/ 2>/dev/null || true   # served with the page; kept once in photos/, not committed twice
