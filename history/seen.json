@@ -20,7 +20,51 @@
 },
 "aspenhighlands": {
 "lifts": [],
-"trails": []
+"trails": [
+"Golden Barrel",
+"Jerome Park",
+"Park Avenue",
+"Upper Jerome",
+"Apple Strudel",
+"Exhibition",
+"Moment Catwalk",
+"Nugget",
+"Prospector",
+"Prospector Gulch",
+"Red Onion",
+"Riverside Drive",
+"Robinson's Run",
+"Willy's",
+"Deception",
+"Face of Oly",
+"Lower Olympic",
+"Oly Bowl Catwalk",
+"Boomerang",
+"Cakewalk",
+"Golden Horn",
+"Smuggler",
+"T-Lazy-7 Catwalk",
+"Thunderbowl",
+"Broadway",
+"Deane's",
+"Easy Street",
+"Grand Prix",
+"Gunbarrel",
+"Hayden",
+"Heatherbedlam",
+"I-70",
+"Kandahar",
+"Le Chamonix",
+"Meadows",
+"Midway",
+"Mousetrap",
+"Pyramid Park",
+"Sashay",
+"Scarlett's ",
+"Upper Meadows",
+"Upper Robinson's",
+"Wine Ridge"
+]
 },
 "aspenmountain": {
 "lifts": [
@@ -132,9 +176,35 @@
 ]
 },
 "buttermilk": {
-"lifts": [],
+"lifts": [
+"Magic Carpet"
+],
 "trails": [
-"Main Buttermilk Uphill Route"
+"Main Buttermilk Uphill Route",
+"Bear",
+"Columbine",
+"Friedl's",
+"Homestead Road",
+"Lover's Lane",
+"Lower Savio ",
+"Midway Avenue",
+"No Problem",
+"Northeast Passage",
+"Panda Hill",
+"Ridge Trail",
+"Sterner Catwalk",
+"Red's Rover",
+"Buckskin",
+"Eagle Hill",
+"Javelin",
+"Klaus' Way",
+"Magic Carpet",
+"Oregon Trail",
+"Ptarmigan",
+"Racer's Edge",
+"Sterner",
+"Sterner Gulch",
+"Tiehack Trail"
 ]
 },
 "copper": {

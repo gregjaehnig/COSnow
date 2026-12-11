@@ -1414,5 +1414,549 @@
 "kind": "trail",
 "item": "White Rabbit Lower",
 "diff": "g"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Golden Barrel",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Jerome Park",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Park Avenue",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Upper Jerome",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Apple Strudel",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Exhibition",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Moment Catwalk",
+"diff": "k"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Nugget",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Prospector",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Prospector Gulch",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Red Onion",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Riverside Drive",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Robinson's Run",
+"diff": "k"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Willy's",
+"diff": "k"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Deception",
+"diff": "k"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Face of Oly",
+"diff": "k"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Lower Olympic",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Oly Bowl Catwalk",
+"diff": "k"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Boomerang",
+"diff": "k"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Cakewalk",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Golden Horn",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Smuggler",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "T-Lazy-7 Catwalk",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Thunderbowl",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Broadway",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Deane's",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Easy Street",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Grand Prix",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Gunbarrel",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Hayden",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Heatherbedlam",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "I-70",
+"diff": "k"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Kandahar",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Le Chamonix",
+"diff": "k"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Meadows",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Midway",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Mousetrap",
+"diff": "k"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Pyramid Park",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Sashay",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Scarlett's ",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Upper Meadows",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Upper Robinson's",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Wine Ridge",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "lift",
+"item": "Magic Carpet",
+"diff": null
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Bear",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Columbine",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Friedl's",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Homestead Road",
+"diff": "g"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Lover's Lane",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Lower Savio ",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Midway Avenue",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "No Problem",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Northeast Passage",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Panda Hill",
+"diff": "g"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Ridge Trail",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Sterner Catwalk",
+"diff": "g"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Red's Rover",
+"diff": "p"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Buckskin",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Eagle Hill",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Javelin",
+"diff": "k"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Klaus' Way",
+"diff": "k"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Magic Carpet",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Oregon Trail",
+"diff": "g"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Ptarmigan",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Racer's Edge",
+"diff": "k"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Sterner",
+"diff": "k"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Sterner Gulch",
+"diff": "b"
+},
+{
+"t": "2026-12-11T15:39:37.442169-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Tiehack Trail",
+"diff": "k"
 }
 ]
