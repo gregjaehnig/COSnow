@@ -166,6 +166,42 @@ def drive_now():
     base='Delay is the extra time over the quickest drive this page has logged for that stretch.' if len(rows)>=20 else 'Delays will appear once the page has logged enough readings to know the clear-road time.'
     return f'<section class="panel"><h3>Drive time right now</h3><p class="note" style="margin-bottom:8px">CDOT travel times on I-70 as of <b>{when}</b>. {base}{stale}</p><div class="drv">{wb}{eb}</div></section>'
 T.append(drive_now())
+# --- the Wooly Mammoth park-and-ride (I-70 exit 259, a mile west of C-470): drive to each resort and back, right now.
+# CDOT's live times cover the I-70 part; the last leg off the interstate is a fixed free-flow figure of mine.
+def mammoth():
+    try:
+        cols=json.load(open('history/traveltimes_cols.json')); rows=[r.strip().split(',') for r in open('history/traveltimes.csv') if r.strip()]
+    except Exception: return ''
+    if not rows: return ''
+    last=rows[-1]; at=datetime.datetime.strptime(last[0],'%y%m%d%H%M').replace(tzinfo=NOW.tzinfo)
+    if (NOW-at).total_seconds()>90*60: return ''
+    def seg(name):
+        if name not in cols: return None
+        i=cols.index(name)+1; v=[int(r[i]) for r in rows if len(r)>i and r[i] and int(r[i])>0]
+        cur=int(last[i]) if len(last)>i and last[i] and int(last[i])>0 else None
+        return None if cur is None else (cur,min(v) if len(v)>=20 else cur)
+    W='070W260 DEN/C-470 (VMS) to '; TUN=W+'Tunnel (east entrance)'
+    # each trip: CDOT pieces to add, pieces to subtract, minutes off the interstate
+    OUT=[('Loveland',[TUN],[],2),('Arapahoe Basin',[TUN],[],14),
+         ('Keystone',[TUN,'070W224 Silverplume Chainup to Silverthorne'],['070W224 Silverplume Chainup to Tunnel (East Entrance)'],12),
+         ('Breckenridge',[TUN,'070W232 US 40/Empire to Frisco'],['070W232 US 40/Empire to Tunnel (east entrance)'],18),
+         ('Copper Mountain',[W+'Vail'],['070W195 Copper (VMS) to Vail'],3),('Vail',[W+'Vail'],[],3),('Winter Park',[W+'Idaho Springs'],[],56)]
+    E=' to DEN/C-470'
+    BACK={'Loveland':(['070E224 Silver Plume'+E],10),'Arapahoe Basin':(['070E224 Silver Plume'+E],24),'Keystone':(['070E204 Silverthorne'+E],12),'Breckenridge':(['070E201 Frisco (VMS)'+E],18),
+          'Copper Mountain':(['070E195 Copper (VMS)'+E],3),'Vail':(['070E177 Vail (VMS)'+E],3),'Winter Park':(['070E236 Fall River'+E],52)}
+    def trip(add,sub_,extra):
+        a=[seg(x) for x in add]; b=[seg(x) for x in sub_]
+        if any(x is None for x in a+b): return None
+        cur=sum(x[0] for x in a)-sum(x[0] for x in b)+extra-1; best=sum(x[1] for x in a)-sum(x[1] for x in b)+extra-1   # the lot is a mile, about a minute, short of C-470
+        return (cur,max(0,cur-best)) if cur>0 else None
+    def cell(t):
+        if not t: return '<td class="num"><span class="dly ok">no reading</span></td>'
+        cur,extra=t; tag='' if extra<5 else f' <span class="dly {"l1" if extra<15 else "l2" if extra<35 else "l3"}">+{extra}</span>'
+        return f'<td class="num"><b>{cur//60}:{cur%60:02d}</b>{tag}</td>' if cur>=60 else f'<td class="num"><b>{cur} min</b>{tag}</td>'
+    body=''.join(f'<tr><td>{esc(n)}</td>{cell(trip(a,b,x))}{cell(trip(BACK[n][0],[],BACK[n][1]))}</tr>' for n,a,b,x in OUT)
+    return (f'<section class="panel"><h3>Wooly Mammoth lot</h3><p class="mnote">I-70 exit 259. Right now, as of {at.strftime("%-I:%M %p").lower()}.</p><div class="tw wm"><table><thead><tr><th>Resort</th><th class="num">Out</th><th class="num">Back</th></tr></thead><tbody>{body}</tbody></table></div>'
+            '<p class="lede">Drive times between the Wooly Mammoth park-and-ride at I-70 exit 259 and each resort. The I-70 part is CDOT\'s live travel time, measured to C-470 a mile past the lot; the part off the interstate (Loveland Pass, US 6, CO 9, or US 40 over Berthoud Pass for Winter Park) is a fixed clear-road figure, so snow on those roads is not counted. The orange or red figure is the extra time over the quickest this page has logged.</p></section>')
+T.append(mammoth())
 # --- incidents, closures and road conditions from CDOT (scripts/roads.py)
 def detours(mp):
     """Fixed suggestions by where I-70 is shut. They are this page's rules of thumb, not live routing."""
