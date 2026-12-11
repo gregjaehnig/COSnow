@@ -7,7 +7,7 @@
 "closed": 0,
 "msg": "Between Montezuma Road and I-70; Loveland Pass (1 to 10 miles east of the Keystone area) from Mile Point 220 to Mile Point 229. Passenger vehicles that are all-",
 "start": "2612091013",
-"last": "2612111340",
+"last": "2612111410",
 "miss": 0
 },
 "OpenTMS-Incident36886646564": {
@@ -18,7 +18,7 @@
 "closed": 0,
 "msg": "",
 "start": "2612110639",
-"last": "2612111340",
+"last": "2612111410",
 "miss": 0
 },
 "OpenTMS-Event36758672848": {
@@ -29,7 +29,7 @@
 "closed": 0,
 "msg": "Between Exit 243: Hidden Valley (near Central City) and Exit 248: Beaver Brook/Floyd Hill (Floyd Hill) from Mile Point 243.5 to Mile Point 244.5. Right lane clo",
 "start": "2612110709",
-"last": "2612111340",
+"last": "2612111410",
 "miss": 0
 },
 "OpenTMS-Event36758676678": {
@@ -40,7 +40,7 @@
 "closed": 0,
 "msg": "Between Exit 248: Beaver Brook/Floyd Hill and Exit 244: US 6 (near Floyd Hill) from Mile Point 244.5 to Mile Point 244.3. Road construction. Starting tomorrow a",
 "start": "2612110910",
-"last": "2612111340",
+"last": "2612111410",
 "miss": 0
 },
 "OpenTMS-Incident36892204457": {
@@ -52,6 +52,6 @@
 "msg": "Between CO 91 and Exit 198: Officers Gulch (1 mile east of the Copper Mountain area) at Mile Point 197. The left lane is closed due to a crash.",
 "start": "2612111340",
 "last": "2612111340",
-"miss": 0
+"miss": 1
 }
 }

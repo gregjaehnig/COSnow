@@ -1398,5 +1398,21 @@
 "kind": "trail",
 "item": "Cranmer",
 "diff": "b"
+},
+{
+"t": "2026-12-11T14:09:57.364690-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "White Rabbit",
+"diff": "b"
+},
+{
+"t": "2026-12-11T14:09:57.364690-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "White Rabbit Lower",
+"diff": "g"
 }
 ]
