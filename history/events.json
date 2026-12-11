@@ -1382,5 +1382,13 @@
 "kind": "trail",
 "item": "Professor",
 "diff": "g"
+},
+{
+"t": "2026-12-11T11:39:58.183753-07:00",
+"resort": "eldora",
+"rname": "Eldora",
+"kind": "trail",
+"item": "Ryder's",
+"diff": "g"
 }
 ]
