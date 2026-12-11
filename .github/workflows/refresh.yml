@@ -10,6 +10,10 @@ on:
         description: refresh, or relay (only keeps the hourly chain alive overnight)
         type: string
         default: refresh
+  issues:
+    # Opening a "Watch ..." issue (the alert buttons on the page) starts a refresh at once, so the watch is confirmed
+    # within a few minutes and, for an I-70 watch, the evening hours below take effect. Only the owner's issues count.
+    types: [opened]
   schedule:
     # GitHub starts this repository's scheduled runs many hours late, so the timing does not rely on them.
     # Each run ends with a "next" job that waits for the next half-hour slot and starts the following run.
@@ -23,7 +27,7 @@ permissions:
   id-token: write
 jobs:
   refresh:
-    if: inputs.mode != 'relay'
+    if: inputs.mode != 'relay' && (github.event_name != 'issues' || (github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, 'Watch ')))
     runs-on: ubuntu-latest
     concurrency:
       group: refresh
@@ -89,9 +93,10 @@ jobs:
   next:
     # Keeps the page updating on time without GitHub's scheduler: wait for the next slot
     # (:07 and :37 past the hour, 4:07 am to 7:37 pm MST), then start the next run.
+    # While the owner has a "Watch I-70" issue open the slots run on to 11:37 pm, for the drive home.
     # A newer run cancels an older waiting one, so there is only ever one chain.
     needs: refresh
-    if: always()
+    if: always() && (github.event_name != 'issues' || (github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, 'Watch ')))
     runs-on: ubuntu-latest
     timeout-minutes: 330
     concurrency:
@@ -102,14 +107,18 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          # an open I-70 watch from the owner keeps the page refreshing through the evening
+          LATE=$(gh api "repos/$GITHUB_REPOSITORY/issues?state=open&creator=$GITHUB_REPOSITORY_OWNER&per_page=100" -q '[.[]|select(.pull_request|not)|select(.title|test("^\\s*watch\\s+i-?\\s?70";"i"))]|length' || echo 0)
+          export LATE
           read -r WAIT MODE <<< "$(python3 - <<'PY'
-          import datetime as d
+          import datetime as d, os
+          last=6 if os.environ.get('LATE','0') not in ('','0') else 2   # last slot hour in UTC: 06:37 is 11:37 pm MST, 02:37 is 7:37 pm
           now=d.datetime.now(d.timezone.utc); t=(now+d.timedelta(minutes=15)).replace(second=0,microsecond=0)
-          while not (t.minute in (7,37) and (11<=t.hour<=23 or t.hour<=2)): t+=d.timedelta(minutes=1)
+          while not (t.minute in (7,37) and (11<=t.hour<=23 or t.hour<=last)): t+=d.timedelta(minutes=1)
           wait=int((t-now).total_seconds()); cap=5*3600
           print(min(wait,cap), 'refresh' if wait<=cap else 'relay')
           PY
           )"
-          echo "waiting $WAIT seconds, then starting a $MODE run"
+          echo "I-70 watch open: $LATE; waiting $WAIT seconds, then starting a $MODE run"
           sleep "$WAIT"
           gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/refresh.yml/dispatches" -f ref=main -f "inputs[mode]=$MODE"

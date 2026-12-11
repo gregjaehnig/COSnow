@@ -54,7 +54,7 @@ for i in issues:
         lines=[f'- {v}' for k,v in now.items()] or (['- Nothing reported by CDOT right now.'] if R else ['- CDOT could not be read on this check.'])
         lines+=[f'- {lb}: {hm(c)}'+(f' (+{d} min)' if d>=5 else ' (clear)') for lb,(c,d) in delays.items()]
         for lb,(c,d) in delays.items(): w['tier'][lb]=d//15
-        comment(n,'Watching **I-70 between Golden and Vail** until tomorrow morning. Right now:\n'+'\n'.join(lines)+f'\n\nI will comment here when something new is reported or a delay passes 15, 30 or 45 minutes. Checks run about every 30 minutes, 4 am to 7:30 pm.\n\n{SITE}')
+        comment(n,'Watching **I-70 between Golden and Vail** until tomorrow morning. Right now:\n'+'\n'.join(lines)+f'\n\nI will comment here when something new is reported or a delay passes 15, 30 or 45 minutes. Checks run about every 30 minutes, 4 am to 11:30 pm while this watch is open.\n\n{SITE}')
     else:
         lines=[f'- {v}' for k,v in now.items() if k not in w['sent']]
         for lb,(c,d) in delays.items():
