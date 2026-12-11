@@ -31,6 +31,11 @@ def texts():
         if f.endswith('.json'): s=s.replace('\\n','\n').replace('\\"','"').replace('","','"\n"')
         s=html.unescape(html.unescape(re.sub(r'<[^>]+>','\n',s))).replace('\xa0',' ')
         yield k,s
+import difflib
+_sk=lambda t:re.sub(r'\d+','#',t.lower())
+def alike(a,b):
+    """Two sentences that say the same thing with small edits: a count that went up, a lift added to a list."""
+    return difflib.SequenceMatcher(None,_sk(a),_sk(b)).ratio()>=0.72
 found={}
 for k,s in texts():
     for seg in re.split(r'[\n\r]+|(?<=[.!?])\s+',s):
@@ -41,16 +46,21 @@ for k,hits in found.items():
     first=k not in said; d=said.setdefault(k,{})
     for h,seg in hits.items():
         if h in d: d[h]['last']=stamp
-        else: d[h]=dict(s=seg,first=stamp,last=stamp,base=first)
+        else:
+            old=[v for v in d.values() if alike(v['s'],seg)]   # a reworded or renumbered version of a sentence already seen
+            d[h]=dict(s=seg,first=stamp,last=stamp,base=first or (bool(old) and all(v.get('base') for v in old)),rev=bool(old))
 for k in said:   # forget sentences gone from the page for two weeks
     said[k]={h:v for h,v in said[k].items() if (NOW-datetime.datetime.fromisoformat(v['last'])).days<14}
 os.makedirs('history',exist_ok=True); json.dump(said,open(SF,'w'),indent=0,ensure_ascii=False)
-fresh=sorted(((v['first'],k,v['s']) for k,d in said.items() for v in d.values() if not v.get('base') and (NOW-datetime.datetime.fromisoformat(v['first'])).days<3 and (NOW-datetime.datetime.fromisoformat(v['last'])).total_seconds()<86400),reverse=True)
+cand=sorted(((v['first'],k,v['s']) for k,d in said.items() for v in d.values() if not v.get('base') and (NOW-datetime.datetime.fromisoformat(v['first'])).days<3 and (NOW-datetime.datetime.fromisoformat(v['last'])).total_seconds()<86400),reverse=True)
+fresh=[]   # newest wording of each update only; earlier versions of the same sentence are folded into it
+for t,k,x in cand:
+    if not any(k==k2 and alike(x,x2) for _,k2,x2 in fresh): fresh.append((t,k,x))
 def when(t):
     t=datetime.datetime.fromisoformat(t); return t.strftime('%a ')+t.strftime('%-I:%M %p').lower()
 out=''
 if fresh:
-    out='<section class="said"><h3>What the resorts are saying</h3><p class="lede">Sentences about ropes dropping or terrain about to open, found in the resorts\' own report pages in the last three days. Read from the pages this site already checks, not from social media.</p><ul>'+''.join(f'<li data-resort="{k}"><b>{esc(NAMES[k])}</b> <span class="dim">first seen {when(t)}</span><br>{esc(s)}</li>' for t,k,s in fresh[:30])+'</ul></section>'
+    out='<section class="said"><h3>What the resorts are saying</h3><p class="lede">Sentences about ropes dropping or terrain about to open, found in the resorts\' own report pages in the last three days. Read from the pages this site already checks, not from social media.</p><ul>'+''.join(f'<li data-resort="{k}"><b>{esc(NAMES[k])}</b> <span class="dim">{when(t)}</span><br>{esc(s)}</li>' for t,k,s in fresh[:30])+'</ul></section>'
 open('data/said.html','w').write(out)
 print('watch: opening sentences',{k:len(v) for k,v in found.items()},'| shown',len(fresh))
 
@@ -92,7 +102,7 @@ for i in issues:
     lifts=[e['item'] for e in ev if e['kind']=='lift']; runs=[e['item'] for e in ev if e['kind']=='trail']
     if lifts: lines.append('- **Lift'+('s' if len(lifts)>1 else '')+':** '+', '.join(lifts))
     if runs: lines.append('- **Run'+('s' if len(runs)>1 else '')+':** '+', '.join(runs))
-    sy=[(h,v) for h,v in (said.get(k) or {}).items() if not v.get('base') and datetime.datetime.fromisoformat(v['first'])>since and h not in w['sent']]
+    sy=[(h,v) for h,v in (said.get(k) or {}).items() if not v.get('base') and not v.get('rev') and datetime.datetime.fromisoformat(v['first'])>since and h not in w['sent']]   # a small rewording of something already reported is not sent again
     lines+=[f'- **From the resort\'s report:** "{v["s"]}"' for h,v in sy]
     if lines:
         comment(n,f'@{OWNER} **New at {name}** ({NOW.strftime("%-I:%M %p").lower()} check)\n'+'\n'.join(lines)+f'\n\n{SITE}#{k}')
