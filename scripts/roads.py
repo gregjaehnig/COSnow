@@ -78,7 +78,20 @@ st={k:v for k,v in st.items() if (NOW-datetime.datetime.fromisoformat(v)).days<1
 json.dump(st,open(SF,'w'),indent=1)
 if new: json.dump([dict(dir=(c['dir']+'bound ' if c['dir'] else ''),where=c['where'][:300]) for c in new],open('data/road_alert_new.json','w'))
 esc=html.escape
-if cl and os.path.exists('data/banner.html'):
-    open('data/banner.html','a').write(''.join(f'<div class="siren" role="alert"><span class="lamp" aria-hidden="true"></span><p><b>I-70 closed{" "+esc(c["dir"])+"bound" if c["dir"] else ""}</b> {esc(c["where"][:220])} <a href="#traffic" style="color:#fff">Details and detours</a></p><span class="lamp" aria-hidden="true"></span></div>' for c in cl))
+def road_banner(cl):
+    """One slim red bar for every full closure: a one-line summary that opens on a tap, and a large X that dismisses it
+    until the list of closures changes."""
+    dirs={c['dir'] for c in cl if c['dir']}
+    head='I-70 closed'+(f' {next(iter(dirs))}bound' if len(dirs)==1 and all(c['dir'] for c in cl) else '')
+    def item(c):
+        w=c['where']; first=re.split(r'(?<=[a-z0-9)])\.\s',w,1)[0].rstrip('.')
+        cause=re.search(r'due to (?:an? )?([^.]+)',w,re.I); note=re.search(r'Comment:\s*([^.]+)',w)
+        txt=first+(f' ({cause.group(1).strip()})' if cause else '')+(f'. {note.group(1).strip().capitalize()}' if note else '')
+        return f'<li>{(esc(c["dir"]).capitalize()+"bound: ") if c["dir"] and len(dirs)>1 else ""}{esc(txt[:240])}. <a href="#traffic">Details and detours</a></li>'
+    key=esc('|'.join(sorted(str(c['id']) for c in cl)))
+    n=f'{len(cl)} closures' if len(cl)>1 else 'tap for details'
+    return (f'<div class="rdbar" role="alert" data-key="{key}"><button type="button" class="rdsum" aria-expanded="false"><span class="lamp" aria-hidden="true"></span><b>{esc(head)}</b><span class="rdn">{n}</span></button>'
+            f'<button type="button" class="rdx" aria-label="Dismiss this warning">×</button><ul class="rdmore" hidden>{"".join(item(c) for c in cl)}</ul></div>')
+if cl and os.path.exists('data/banner.html'): open('data/banner.html','a').write(road_banner(cl))
 json.dump(out,open('data/roads.json','w'))
 print('roads:',len(out['i70']['incidents']),'I-70 incidents,',len(cl),'closures,',len(new),'new,',len(out['i70']['segs']),'I-70 condition segments,',sum(len(o['incidents']) for o in out['others']),'incidents on other roads')
