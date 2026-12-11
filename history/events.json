@@ -1254,5 +1254,13 @@
 "kind": "trail",
 "item": "Kid\u2019s Arena",
 "diff": "g"
+},
+{
+"t": "2026-12-11T08:40:17.959495-07:00",
+"resort": "monarch",
+"rname": "Monarch",
+"kind": "lift",
+"item": "Kaleidoscope (Tubing Park)",
+"diff": null
 }
 ]
