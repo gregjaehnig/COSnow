@@ -1230,5 +1230,21 @@
 "kind": "trail",
 "item": "Lodgepole - Lower",
 "diff": "b"
+},
+{
+"t": "2026-12-10T17:09:37.342946-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Easy Way",
+"diff": "g"
+},
+{
+"t": "2026-12-10T17:09:37.342946-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Jack Kendrick",
+"diff": "g"
 }
 ]
