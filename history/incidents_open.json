@@ -7,7 +7,7 @@
 "closed": 0,
 "msg": "Between Montezuma Road and I-70; Loveland Pass (1 to 10 miles east of the Keystone area) from Mile Point 220 to Mile Point 229. Passenger vehicles that are all-",
 "start": "2612091013",
-"last": "2612102210",
+"last": "2612102235",
 "miss": 0
 },
 "OpenTMS-Incident36879455272": {
@@ -18,7 +18,7 @@
 "closed": 1,
 "msg": "Between CO 9 and Exit 216: US 6; Loveland Pass (6 to 8 miles east of the Dillon area) from Mile Point 213 to Mile Point 215. Road closed expect delays due to a ",
 "start": "2612102141",
-"last": "2612102210",
+"last": "2612102235",
 "miss": 0
 },
 "OpenTMS-Incident36879626043": {
@@ -29,7 +29,7 @@
 "closed": 1,
 "msg": "Between Exit 203: East Frisco and Exit 205: US 6; Silverthorne (Silverthorne) at Mile Point 205. Road closed expect delays due to safety concerns. Slower speeds",
 "start": "2612102141",
-"last": "2612102210",
+"last": "2612102235",
 "miss": 0
 },
 "OpenTMS-Event36758672987": {
@@ -40,7 +40,7 @@
 "closed": 1,
 "msg": "Between Exit 243: Hidden Valley and Exit 248: Beaver Brook/Floyd Hill (near Floyd Hill) from Mile Point 244 to Mile Point 247. Road closed due to road construct",
 "start": "2612102141",
-"last": "2612102210",
+"last": "2612102235",
 "miss": 0
 },
 "OpenTMS-Incident36880015959": {
@@ -52,6 +52,6 @@
 "msg": "At Exit 259: Morrison Road (near Lakewood) at Mile Point 258.75. Vehicle fire.",
 "start": "2612102210",
 "last": "2612102210",
-"miss": 0
+"miss": 1
 }
 }
