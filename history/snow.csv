@@ -120,7 +120,7 @@ date,resort,new_in,base_in,season_in,lifts_open,lifts_total,runs_open,runs_total
 261211,monarch,0,22,51,5,9,54,80,68
 261211,powderhorn,0,15,34,1,5,3,54,1
 261211,purgatory,0,24,48,7,12,81,114,71
-261211,silverton,0,22,118,,1,,69,
+261211,silverton,0,0,118,,1,,69,
 261211,skicooper,0,8,51,4,5,41,64,64
 261211,snowmass,0,26,61,5,20,7,98,4
 261211,steamboat,0,14,23,11,23,14,184,4
