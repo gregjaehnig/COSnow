@@ -1958,5 +1958,141 @@
 "kind": "trail",
 "item": "Tiehack Trail",
 "diff": "k"
+},
+{
+"t": "2026-12-11T16:09:55.825414-07:00",
+"resort": "breckenridge",
+"rname": "Breckenridge",
+"kind": "lift",
+"item": "E-Chair",
+"diff": null
+},
+{
+"t": "2026-12-11T16:09:55.825414-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Jerome Bowl",
+"diff": "k"
+},
+{
+"t": "2026-12-11T16:09:55.825414-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Alps",
+"diff": "k"
+},
+{
+"t": "2026-12-11T16:09:55.825414-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "lift",
+"item": "Panda Peak",
+"diff": null
+},
+{
+"t": "2026-12-11T16:09:55.825414-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "lift",
+"item": "Summit Express",
+"diff": null
+},
+{
+"t": "2026-12-11T16:09:55.825414-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "lift",
+"item": "Tiehack Express",
+"diff": null
+},
+{
+"t": "2026-12-11T16:09:55.825414-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "lift",
+"item": "West Buttermilk Express",
+"diff": null
+},
+{
+"t": "2026-12-11T16:09:55.825414-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Savio (Upper)",
+"diff": "b"
+},
+{
+"t": "2026-12-11T16:09:55.825414-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Timberdoodle Glad",
+"diff": "k"
+},
+{
+"t": "2026-12-11T16:09:55.825414-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Big Face Hollow",
+"diff": "b"
+},
+{
+"t": "2026-12-11T16:09:55.825414-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Blue Grouse",
+"diff": "g"
+},
+{
+"t": "2026-12-11T16:09:55.825414-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Camp Bird",
+"diff": "b"
+},
+{
+"t": "2026-12-11T16:09:55.825414-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Larkspur",
+"diff": "g"
+},
+{
+"t": "2026-12-11T16:09:55.825414-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Teaser",
+"diff": "b"
+},
+{
+"t": "2026-12-11T16:09:55.825414-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Tom's Thumb",
+"diff": "g"
+},
+{
+"t": "2026-12-11T16:09:55.825414-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Westward Ho",
+"diff": "g"
+},
+{
+"t": "2026-12-11T16:09:55.825414-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Tiehack Uphill Route",
+"diff": "k"
 }
 ]

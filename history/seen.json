@@ -63,7 +63,9 @@
 "Scarlett's ",
 "Upper Meadows",
 "Upper Robinson's",
-"Wine Ridge"
+"Wine Ridge",
+"Jerome Bowl",
+"Alps"
 ]
 },
 "aspenmountain": {
@@ -156,7 +158,8 @@
 "BR Kids Carpet",
 "Camelback Carpet",
 "Village Carpet A",
-"Village Carpet B"
+"Village Carpet B",
+"E-Chair"
 ],
 "trails": [
 "Middle 4 O'Clock",
@@ -177,7 +180,11 @@
 },
 "buttermilk": {
 "lifts": [
-"Magic Carpet"
+"Magic Carpet",
+"Panda Peak",
+"Summit Express",
+"Tiehack Express",
+"West Buttermilk Express"
 ],
 "trails": [
 "Main Buttermilk Uphill Route",
@@ -204,7 +211,17 @@
 "Racer's Edge",
 "Sterner",
 "Sterner Gulch",
-"Tiehack Trail"
+"Tiehack Trail",
+"Savio (Upper)",
+"Timberdoodle Glad",
+"Big Face Hollow",
+"Blue Grouse",
+"Camp Bird",
+"Larkspur",
+"Teaser",
+"Tom's Thumb",
+"Westward Ho",
+"Tiehack Uphill Route"
 ]
 },
 "copper": {
