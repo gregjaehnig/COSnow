@@ -1390,5 +1390,13 @@
 "kind": "trail",
 "item": "Ryder's",
 "diff": "g"
+},
+{
+"t": "2026-12-11T12:39:44.921664-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Cranmer",
+"diff": "b"
 }
 ]
