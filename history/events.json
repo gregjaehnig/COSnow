@@ -2390,5 +2390,13 @@
 "kind": "lift",
 "item": "Bear Bottom Carpet",
 "diff": null
+},
+{
+"t": "2026-12-12T08:09:42.780828-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Dallas Freeway",
+"diff": "b"
 }
 ]
