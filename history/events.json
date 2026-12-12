@@ -2622,5 +2622,29 @@
 "kind": "trail",
 "item": "Adam's Avenue (Upper)",
 "diff": "b"
+},
+{
+"t": "2026-12-12T11:09:35.854012-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Jack Face",
+"diff": "k"
+},
+{
+"t": "2026-12-12T11:09:35.854012-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Timberline",
+"diff": "b"
+},
+{
+"t": "2026-12-12T11:09:35.854012-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Sunnyside",
+"diff": "b"
 }
 ]
