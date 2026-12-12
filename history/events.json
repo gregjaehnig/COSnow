@@ -2206,5 +2206,125 @@
 "kind": "trail",
 "item": "Sawmill",
 "diff": "g"
+},
+{
+"t": "2026-12-12T05:39:40.926715-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "lift",
+"item": "Timberline Express",
+"diff": null
+},
+{
+"t": "2026-12-12T05:39:40.926715-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Andy's Encore (L)",
+"diff": "b"
+},
+{
+"t": "2026-12-12T05:39:40.926715-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Andy's Encore (U)",
+"diff": "b"
+},
+{
+"t": "2026-12-12T05:39:40.926715-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Minor Matter",
+"diff": "g"
+},
+{
+"t": "2026-12-12T05:39:40.926715-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Rosi's Run",
+"diff": "k"
+},
+{
+"t": "2026-12-12T05:39:40.926715-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "West Encore",
+"diff": "b"
+},
+{
+"t": "2026-12-12T05:39:40.926715-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Windsong",
+"diff": "b"
+},
+{
+"t": "2026-12-12T05:39:40.926715-07:00",
+"resort": "monarch",
+"rname": "Monarch",
+"kind": "lift",
+"item": "Tomichi",
+"diff": null
+},
+{
+"t": "2026-12-12T05:39:40.926715-07:00",
+"resort": "monarch",
+"rname": "Monarch",
+"kind": "trail",
+"item": "Eureka",
+"diff": "b"
+},
+{
+"t": "2026-12-12T05:39:40.926715-07:00",
+"resort": "monarch",
+"rname": "Monarch",
+"kind": "trail",
+"item": "Mule Train",
+"diff": "b"
+},
+{
+"t": "2026-12-12T05:39:40.926715-07:00",
+"resort": "monarch",
+"rname": "Monarch",
+"kind": "trail",
+"item": "Prospector",
+"diff": "b"
+},
+{
+"t": "2026-12-12T05:39:40.926715-07:00",
+"resort": "monarch",
+"rname": "Monarch",
+"kind": "trail",
+"item": "Riches",
+"diff": "b"
+},
+{
+"t": "2026-12-12T05:39:40.926715-07:00",
+"resort": "monarch",
+"rname": "Monarch",
+"kind": "trail",
+"item": "Snowblind",
+"diff": "b"
+},
+{
+"t": "2026-12-12T05:39:40.926715-07:00",
+"resort": "monarch",
+"rname": "Monarch",
+"kind": "trail",
+"item": "North Star Glades",
+"diff": "k"
+},
+{
+"t": "2026-12-12T05:39:40.926715-07:00",
+"resort": "monarch",
+"rname": "Monarch",
+"kind": "trail",
+"item": "White Pine",
+"diff": "k"
 }
 ]

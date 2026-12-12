@@ -250,7 +250,8 @@
 "Woodward Express",
 "Kokomo Express",
 "Rugrat",
-"Slingshot/Glide"
+"Slingshot/Glide",
+"Timberline Express"
 ],
 "trails": [
 "Bouncer (L)",
@@ -274,7 +275,13 @@
 "Bariloche",
 "Woodwinds Traverse",
 "Roundabout (L)",
-"Kid\u2019s Arena"
+"Kid\u2019s Arena",
+"Andy's Encore (L)",
+"Andy's Encore (U)",
+"Minor Matter",
+"Rosi's Run",
+"West Encore",
+"Windsong"
 ]
 },
 "crestedbutte": {
@@ -404,7 +411,8 @@
 "Tumbelina",
 "Pioneer",
 "Breezeway",
-"Kaleidoscope (Tubing Park)"
+"Kaleidoscope (Tubing Park)",
+"Tomichi"
 ],
 "trails": [
 "Drifter",
@@ -461,7 +469,14 @@
 "Doc\u2019s Run",
 "Lower Hall\u2019s Alley",
 "B\u2019s Bash",
-"Upper Hall\u2019s Alley"
+"Upper Hall\u2019s Alley",
+"Eureka",
+"Mule Train",
+"Prospector",
+"Riches",
+"Snowblind",
+"North Star Glades",
+"White Pine"
 ]
 },
 "purgatory": {
