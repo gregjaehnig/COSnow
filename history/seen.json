@@ -19,7 +19,12 @@
 ]
 },
 "aspenhighlands": {
-"lifts": [],
+"lifts": [
+"Exhibition",
+"Thunderbowl",
+"Cloud Nine",
+"Loge Peak"
+],
 "trails": [
 "Golden Barrel",
 "Jerome Park",
@@ -65,7 +70,8 @@
 "Upper Robinson's",
 "Wine Ridge",
 "Jerome Bowl",
-"Alps"
+"Alps",
+"Moment of Truth"
 ]
 },
 "aspenmountain": {

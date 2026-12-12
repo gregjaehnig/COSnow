@@ -2094,5 +2094,45 @@
 "kind": "trail",
 "item": "Tiehack Uphill Route",
 "diff": "k"
+},
+{
+"t": "2026-12-11T17:09:39.999669-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "lift",
+"item": "Exhibition",
+"diff": null
+},
+{
+"t": "2026-12-11T17:09:39.999669-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "lift",
+"item": "Thunderbowl",
+"diff": null
+},
+{
+"t": "2026-12-11T17:09:39.999669-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "lift",
+"item": "Cloud Nine",
+"diff": null
+},
+{
+"t": "2026-12-11T17:09:39.999669-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "lift",
+"item": "Loge Peak",
+"diff": null
+},
+{
+"t": "2026-12-11T17:09:39.999669-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Moment of Truth",
+"diff": "k"
 }
 ]

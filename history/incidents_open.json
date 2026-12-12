@@ -7,7 +7,7 @@
 "closed": 0,
 "msg": "Between Montezuma Road and I-70; Loveland Pass (1 to 10 miles east of the Keystone area) from Mile Point 220 to Mile Point 229. Passenger vehicles that are all-",
 "start": "2612091013",
-"last": "2612111640",
+"last": "2612111709",
 "miss": 0
 },
 "OpenTMS-Incident36886646564": {
@@ -18,7 +18,7 @@
 "closed": 0,
 "msg": "",
 "start": "2612110639",
-"last": "2612111640",
+"last": "2612111709",
 "miss": 0
 },
 "OpenTMS-Event36758672848": {
@@ -30,6 +30,6 @@
 "msg": "Between Exit 243: Hidden Valley (near Central City) and Exit 248: Beaver Brook/Floyd Hill (Floyd Hill) from Mile Point 243.5 to Mile Point 244.5. Right lane clo",
 "start": "2612110709",
 "last": "2612111640",
-"miss": 0
+"miss": 1
 }
 }
