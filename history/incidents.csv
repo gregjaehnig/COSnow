@@ -63,3 +63,5 @@ first_seen,last_seen,road,dir,mile,type,full_closure,message
 2612120809,2612120909,I-70,west,221.3,3+ Vehicle Crash,0,At Exit 221: Bakerville (3 miles west of the Silver Plume area) at Mile Point 221.3. The right lane is closed due to a crash.
 2612120839,2612120940,CO 82,east,10,3+ Vehicle Crash,0,Between Cattle Creek Road and Satank Road (1 mile west of the Carbondale area) at Mile Point 10. The right lane is closed due to a crash.
 2612120839,2612120940,CO 82,east,15,Crash Unknown,0,Between Crystal Springs Road and Catherine Store Road (near Mulford) at Mile Point 15. The right lane is closed due to a crash.
+2612112131,2612121040,I-70,east,184,Chain Law Code 18,0,Between Exit 176: Vail (Vail) and Exit 190: Vail Pass Summit (near Copper Mountain) from Mile Point 178 to Mile Point 190. Commercial Motor Vehicles (CMV) must 
+2612120909,2612121040,CO 82,east,10.5,3+ Vehicle Crash,0,At Satank Road (1 mile west of the Carbondale area) at Mile Point 10.5. The right lane is closed due to a crash.
