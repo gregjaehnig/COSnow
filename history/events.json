@@ -2326,5 +2326,13 @@
 "kind": "trail",
 "item": "White Pine",
 "diff": "k"
+},
+{
+"t": "2026-12-12T06:09:36.069182-07:00",
+"resort": "loveland",
+"rname": "Loveland",
+"kind": "lift",
+"item": "Lift 3",
+"diff": null
 }
 ]
