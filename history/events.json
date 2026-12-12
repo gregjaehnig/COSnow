@@ -2342,5 +2342,53 @@
 "kind": "trail",
 "item": "Miners",
 "diff": "g"
+},
+{
+"t": "2026-12-12T07:39:44.069626-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Born Free - Upper Middle",
+"diff": "g"
+},
+{
+"t": "2026-12-12T07:39:44.069626-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "lift",
+"item": "Silver Queen Express",
+"diff": null
+},
+{
+"t": "2026-12-12T07:39:44.069626-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Upper Park",
+"diff": "b"
+},
+{
+"t": "2026-12-12T07:39:44.069626-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Windy Gap",
+"diff": "b"
+},
+{
+"t": "2026-12-12T07:39:44.069626-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Upper Keystone",
+"diff": "k"
+},
+{
+"t": "2026-12-12T07:39:44.069626-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "lift",
+"item": "Bear Bottom Carpet",
+"diff": null
 }
 ]

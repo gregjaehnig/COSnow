@@ -290,7 +290,8 @@
 "Red Lady Express",
 "Aspen Carpet",
 "Peachtree Lift",
-"Paradise Express"
+"Paradise Express",
+"Silver Queen Express"
 ],
 "trails": [
 "Bubba's Shortcut",
@@ -309,7 +310,10 @@
 "Lower Forest Queen",
 "Paradise Bowl",
 "Upper Canaan",
-"Upper Forest Queen"
+"Upper Forest Queen",
+"Upper Park",
+"Windy Gap",
+"Upper Keystone"
 ]
 },
 "eldora": {
@@ -577,7 +581,8 @@
 "Elk Camp Gondola",
 "Meadows Carpet",
 "Meadows Chairlift",
-"Big Burn"
+"Big Burn",
+"Bear Bottom Carpet"
 ],
 "trails": [
 "Fanny Hill",
@@ -689,7 +694,8 @@
 "The Woods",
 "Overeasy",
 "Mid-Vail Express",
-"Challenge"
+"Challenge",
+"Born Free - Upper Middle"
 ]
 },
 "winterpark": {
