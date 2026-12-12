@@ -2814,5 +2814,13 @@
 "kind": "trail",
 "item": "G-8",
 "diff": "k"
+},
+{
+"t": "2026-12-12T12:39:57.020007-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Keith Glen",
+"diff": "k"
 }
 ]
