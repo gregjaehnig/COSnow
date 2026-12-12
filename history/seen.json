@@ -150,7 +150,9 @@
 "Intertwine - Lower",
 "Primrose- Straw. Park to BG",
 "Stacker - Lower",
-"Centennial - Spruce Face"
+"Centennial - Spruce Face",
+"Maverick",
+"Bitterroot"
 ]
 },
 "breckenridge": {
@@ -399,7 +401,10 @@
 "Freda's",
 "Hoodoo",
 "Miners",
-"Gassy Thompson"
+"Gassy Thompson",
+"Bachelor",
+"Wild Irishman",
+"Upper Frenchman"
 ]
 },
 "loveland": {
@@ -611,7 +616,12 @@
 "Fanny Hill Park",
 "Mick's Gully",
 "Sneaky's",
-"Dallas Freeway"
+"Dallas Freeway",
+"Jack of Hearts",
+"Whispering Jesse",
+"Wineskin",
+"Adam's Avenue (Lower)",
+"Adam's Avenue (Upper)"
 ]
 },
 "steamboat": {
@@ -723,7 +733,9 @@
 "Gemini Express",
 "Gondola",
 "Prospector Express",
-"Explorer Express"
+"Explorer Express",
+"Looking Glass",
+"Olympia Express"
 ],
 "trails": [
 "Re-railer",
@@ -749,7 +761,8 @@
 "Jack Kendrick",
 "Cranmer",
 "White Rabbit",
-"White Rabbit Lower"
+"White Rabbit Lower",
+"Tweedle Dee"
 ]
 }
 }

@@ -2518,5 +2518,109 @@
 "kind": "trail",
 "item": "Centennial - Spruce Face",
 "diff": "k"
+},
+{
+"t": "2026-12-12T10:39:58.077787-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "lift",
+"item": "Looking Glass",
+"diff": null
+},
+{
+"t": "2026-12-12T10:39:58.077787-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "lift",
+"item": "Olympia Express",
+"diff": null
+},
+{
+"t": "2026-12-12T10:39:58.077787-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Tweedle Dee",
+"diff": "b"
+},
+{
+"t": "2026-12-12T10:39:58.077787-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Bachelor",
+"diff": "b"
+},
+{
+"t": "2026-12-12T10:39:58.077787-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Wild Irishman",
+"diff": "b"
+},
+{
+"t": "2026-12-12T10:39:58.077787-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Upper Frenchman",
+"diff": "k"
+},
+{
+"t": "2026-12-12T10:39:58.077787-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Maverick",
+"diff": "g"
+},
+{
+"t": "2026-12-12T10:39:58.077787-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Bitterroot",
+"diff": "b"
+},
+{
+"t": "2026-12-12T10:39:58.077787-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Jack of Hearts",
+"diff": "b"
+},
+{
+"t": "2026-12-12T10:39:58.077787-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Whispering Jesse",
+"diff": "b"
+},
+{
+"t": "2026-12-12T10:39:58.077787-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Wineskin",
+"diff": "b"
+},
+{
+"t": "2026-12-12T10:39:58.077787-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Adam's Avenue (Lower)",
+"diff": "b"
+},
+{
+"t": "2026-12-12T10:39:58.077787-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Adam's Avenue (Upper)",
+"diff": "b"
 }
 ]
