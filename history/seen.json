@@ -74,7 +74,12 @@
 "Moment of Truth",
 "Suzi Q",
 "Upper Stein",
-"Aspen Highlands (Lower)"
+"Aspen Highlands (Lower)",
+"Child's Play",
+"G-3",
+"G-4",
+"G-6",
+"G-8"
 ]
 },
 "aspenmountain": {
@@ -113,7 +118,14 @@
 "Sunrise/Sunset",
 "One And Two Leaf",
 "Tourtelotte Park",
-"Aspen Mountain Uphill Route"
+"Aspen Mountain Uphill Route",
+"Bellissimo (Lower)",
+"Blazing Star",
+"Midway Road",
+"Gretl's",
+"Back of Bell #1",
+"Back of Bell #2",
+"Northstar (Upper)"
 ]
 },
 "beavercreek": {
@@ -351,7 +363,10 @@
 "Chute",
 "Uncle Bob's",
 "Crewcut",
-"Ryder's"
+"Ryder's",
+"Lower Around the Horn",
+"Upper Around the Horn",
+"Wayback"
 ]
 },
 "keystone": {
@@ -405,7 +420,12 @@
 "Bachelor",
 "Wild Irishman",
 "Upper Frenchman",
-"Jack Face"
+"Jack Face",
+"Bobtail",
+"Whipsaw",
+"Ambush",
+"Bullet",
+"Powdercap"
 ]
 },
 "loveland": {

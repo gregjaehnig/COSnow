@@ -2654,5 +2654,165 @@
 "kind": "trail",
 "item": "One O'Clock",
 "diff": "b"
+},
+{
+"t": "2026-12-12T12:09:44.195846-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Bobtail",
+"diff": "b"
+},
+{
+"t": "2026-12-12T12:09:44.195846-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Whipsaw",
+"diff": "b"
+},
+{
+"t": "2026-12-12T12:09:44.195846-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Ambush",
+"diff": "k"
+},
+{
+"t": "2026-12-12T12:09:44.195846-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Bullet",
+"diff": "k"
+},
+{
+"t": "2026-12-12T12:09:44.195846-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Powdercap",
+"diff": "k"
+},
+{
+"t": "2026-12-12T12:09:44.195846-07:00",
+"resort": "eldora",
+"rname": "Eldora",
+"kind": "trail",
+"item": "Lower Around the Horn",
+"diff": "b"
+},
+{
+"t": "2026-12-12T12:09:44.195846-07:00",
+"resort": "eldora",
+"rname": "Eldora",
+"kind": "trail",
+"item": "Upper Around the Horn",
+"diff": "b"
+},
+{
+"t": "2026-12-12T12:09:44.195846-07:00",
+"resort": "eldora",
+"rname": "Eldora",
+"kind": "trail",
+"item": "Wayback",
+"diff": "b"
+},
+{
+"t": "2026-12-12T12:09:44.195846-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Bellissimo (Lower)",
+"diff": "b"
+},
+{
+"t": "2026-12-12T12:09:44.195846-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Blazing Star",
+"diff": "k"
+},
+{
+"t": "2026-12-12T12:09:44.195846-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Midway Road",
+"diff": "b"
+},
+{
+"t": "2026-12-12T12:09:44.195846-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Gretl's",
+"diff": "b"
+},
+{
+"t": "2026-12-12T12:09:44.195846-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Back of Bell #1",
+"diff": "k"
+},
+{
+"t": "2026-12-12T12:09:44.195846-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Back of Bell #2",
+"diff": "k"
+},
+{
+"t": "2026-12-12T12:09:44.195846-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Northstar (Upper)",
+"diff": "b"
+},
+{
+"t": "2026-12-12T12:09:44.195846-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Child's Play",
+"diff": "k"
+},
+{
+"t": "2026-12-12T12:09:44.195846-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "G-3",
+"diff": "k"
+},
+{
+"t": "2026-12-12T12:09:44.195846-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "G-4",
+"diff": "k"
+},
+{
+"t": "2026-12-12T12:09:44.195846-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "G-6",
+"diff": "k"
+},
+{
+"t": "2026-12-12T12:09:44.195846-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "G-8",
+"diff": "k"
 }
 ]
