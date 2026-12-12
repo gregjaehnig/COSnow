@@ -2822,5 +2822,13 @@
 "kind": "trail",
 "item": "Keith Glen",
 "diff": "k"
+},
+{
+"t": "2026-12-12T13:09:39.861526-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "lift",
+"item": "Sam's Knob",
+"diff": null
 }
 ]
