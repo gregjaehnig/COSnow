@@ -2494,5 +2494,29 @@
 "kind": "lift",
 "item": "Strawberry Park Express",
 "diff": null
+},
+{
+"t": "2026-12-12T10:09:49.098810-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Fawn",
+"diff": "b"
+},
+{
+"t": "2026-12-12T10:09:49.098810-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Gassy Thompson",
+"diff": "b"
+},
+{
+"t": "2026-12-12T10:09:49.098810-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Centennial - Spruce Face",
+"diff": "k"
 }
 ]
