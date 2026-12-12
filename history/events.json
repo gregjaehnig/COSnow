@@ -2830,5 +2830,21 @@
 "kind": "lift",
 "item": "Sam's Knob",
 "diff": null
+},
+{
+"t": "2026-12-12T14:09:39.648600-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Flintlock",
+"diff": "b"
+},
+{
+"t": "2026-12-12T14:09:39.648600-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Quickdraw",
+"diff": "b"
 }
 ]
