@@ -72,7 +72,9 @@
 "Jerome Bowl",
 "Alps",
 "Moment of Truth",
-"Suzi Q"
+"Suzi Q",
+"Upper Stein",
+"Aspen Highlands (Lower)"
 ]
 },
 "aspenmountain": {
@@ -317,7 +319,8 @@
 "Upper Keystone",
 "Yellow Brick Road",
 "Silver Queen Road",
-"Triangle"
+"Triangle",
+"Ruby Access"
 ]
 },
 "eldora": {
@@ -328,7 +331,8 @@
 "Race",
 "Sunkid",
 "Caribou",
-"Tenderfoot"
+"Tenderfoot",
+"Corona"
 ],
 "trails": [
 "Bunnyfair",
@@ -648,7 +652,9 @@
 "Wildwood Express #3",
 "Gondola One",
 "Gopher Hill #12",
-"Game Creek Express #7"
+"Game Creek Express #7",
+"Elvis Bahn #25",
+"Patty Bahn"
 ],
 "trails": [
 "Chair 15",

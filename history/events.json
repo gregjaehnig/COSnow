@@ -2430,5 +2430,53 @@
 "kind": "trail",
 "item": "Suzi Q",
 "diff": "k"
+},
+{
+"t": "2026-12-12T09:09:51.993243-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "lift",
+"item": "Elvis Bahn #25",
+"diff": null
+},
+{
+"t": "2026-12-12T09:09:51.993243-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "lift",
+"item": "Patty Bahn",
+"diff": null
+},
+{
+"t": "2026-12-12T09:09:51.993243-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Ruby Access",
+"diff": "b"
+},
+{
+"t": "2026-12-12T09:09:51.993243-07:00",
+"resort": "eldora",
+"rname": "Eldora",
+"kind": "lift",
+"item": "Corona",
+"diff": null
+},
+{
+"t": "2026-12-12T09:09:51.993243-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Upper Stein",
+"diff": "k"
+},
+{
+"t": "2026-12-12T09:09:51.993243-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Aspen Highlands (Lower)",
+"diff": "b"
 }
 ]
