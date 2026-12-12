@@ -68,3 +68,6 @@ first_seen,last_seen,road,dir,mile,type,full_closure,message
 2612112131,2612121309,US 24,east,151,Traction Law Code 15,0,Between Cross Creek Road (Minturn) and Water Street (near Red Cliff) from Mile Point 148 to Mile Point 154. Passenger vehicles that are all-wheel drive (AWD) or
 2612112131,2612121309,US 24,east,151,Chain Law Code 18,0,Between Cross Creek Road (Minturn) and Water Street (near Red Cliff) from Mile Point 148 to Mile Point 154. Commercial Motor Vehicles (CMV) must have chains or 
 2612112131,2612121339,I-70,east,184,Traction Law Code 15,0,Between Exit 176: Vail (Vail) and Exit 190: Vail Pass Summit (near Copper Mountain) from Mile Point 178 to Mile Point 190. Passenger vehicles that are all-wheel
+2612120609,2612121539,I-70,west,237.1,MEXL Open,0,
+2612121510,2612121539,US 285,north,244.7,1 Vehicle Crash,0,At Summer Road (near Indian Hills) at Mile Point 244.65. The right lane is closed due to a crash.
+2612121510,2612121539,US 24,west,144,1 Vehicle Crash,1,Between Williams Street and Minturn Road (Minturn) at Mile Point 144. Crash expect delays. There is alternating traffic. Slower speeds are advised.<br/>Between 
