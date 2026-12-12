@@ -2134,5 +2134,45 @@
 "kind": "trail",
 "item": "Moment of Truth",
 "diff": "k"
+},
+{
+"t": "2026-12-12T04:09:45.427037-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Intertwine - Upper",
+"diff": "g"
+},
+{
+"t": "2026-12-12T04:09:45.427037-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Sawbuck",
+"diff": "g"
+},
+{
+"t": "2026-12-12T04:09:45.427037-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Intertwine - Lower",
+"diff": "g"
+},
+{
+"t": "2026-12-12T04:09:45.427037-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Primrose- Straw. Park to BG",
+"diff": "g"
+},
+{
+"t": "2026-12-12T04:09:45.427037-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Stacker - Lower",
+"diff": "b"
 }
 ]
