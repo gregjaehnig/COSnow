@@ -2334,5 +2334,13 @@
 "kind": "lift",
 "item": "Lift 3",
 "diff": null
+},
+{
+"t": "2026-12-12T06:39:48.821712-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Miners",
+"diff": "g"
 }
 ]
