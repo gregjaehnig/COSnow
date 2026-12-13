@@ -3078,5 +3078,61 @@
 "kind": "trail",
 "item": "Rabbit Run",
 "diff": "b"
+},
+{
+"t": "2026-12-13T11:09:59.435706-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Sunshine Lift Line Upper",
+"diff": "b"
+},
+{
+"t": "2026-12-13T11:09:59.435706-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Bull Run",
+"diff": "b"
+},
+{
+"t": "2026-12-13T11:09:59.435706-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Grey Wolf",
+"diff": "b"
+},
+{
+"t": "2026-12-13T11:09:59.435706-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Howler",
+"diff": "k"
+},
+{
+"t": "2026-12-13T11:09:59.435706-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Moonshine",
+"diff": "b"
+},
+{
+"t": "2026-12-13T11:09:59.435706-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Pipeline",
+"diff": "b"
+},
+{
+"t": "2026-12-13T11:09:59.435706-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "G-2",
+"diff": "k"
 }
 ]

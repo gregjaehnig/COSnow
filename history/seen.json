@@ -80,7 +80,8 @@
 "G-4",
 "G-6",
 "G-8",
-"Aspen Highlands (Upper)"
+"Aspen Highlands (Upper)",
+"G-2"
 ]
 },
 "aspenmountain": {
@@ -663,7 +664,12 @@
 "Slot (Upper)",
 "Ute Chute",
 "Wildcat (Upper)",
-"Zugspitze"
+"Zugspitze",
+"Bull Run",
+"Grey Wolf",
+"Howler",
+"Moonshine",
+"Pipeline"
 ]
 },
 "steamboat": {
@@ -698,7 +704,8 @@
 "Fawn",
 "One O'Clock",
 "Flintlock",
-"Quickdraw"
+"Quickdraw",
+"Sunshine Lift Line Upper"
 ]
 },
 "vail": {
