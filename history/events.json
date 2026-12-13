@@ -3070,5 +3070,13 @@
 "kind": "trail",
 "item": "Zugspitze",
 "diff": "k"
+},
+{
+"t": "2026-12-13T10:09:38.453782-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Rabbit Run",
+"diff": "b"
 }
 ]
