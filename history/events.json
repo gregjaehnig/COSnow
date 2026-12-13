@@ -3390,5 +3390,13 @@
 "kind": "trail",
 "item": "Timber Ridge",
 "diff": "b"
+},
+{
+"t": "2026-12-13T15:39:40.682164-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Lower Larkspur",
+"diff": "k"
 }
 ]

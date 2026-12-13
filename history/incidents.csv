@@ -89,3 +89,5 @@ first_seen,last_seen,road,dir,mile,type,full_closure,message
 2612131139,2612131209,US 24,west,148.8,1 Vehicle Crash,1,Between Eagle River and Forest Service Road 762 (Minturn) at Mile Point 148.8. Road closed expect delays due to a crash.
 2612112218,2612131239,US 6,east,224.5,Chain Law Code 18,0,Between Montezuma Road and I-70; Loveland Pass (1 to 10 miles east of the Keystone area) from Mile Point 220 to Mile Point 229. Commercial Motor Vehicles (CMV) 
 2612120410,2612131340,CO 9,south,76,Chain Law Code 18,0,Between Quandary Drive (near Blue River) and Alma Placer Sand and Gravel (near Alma) from Mile Point 80 to Mile Point 72. Commercial Motor Vehicles (CMV) must h
+2612131009,2612131439,I-70,east,237.1,MEXL Open,0,
+2612131439,2612131439,I-70,east,235,3+ Vehicle Crash,0,At Exit 235: Dumont (Downieville-Lawson-Dumont) at Mile Point 235. The left lane is closed due to a crash.
