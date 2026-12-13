@@ -3326,5 +3326,21 @@
 "kind": "trail",
 "item": "West Side",
 "diff": "k"
+},
+{
+"t": "2026-12-13T14:09:59.298116-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Broadway",
+"diff": "g"
+},
+{
+"t": "2026-12-13T14:09:59.298116-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Santa Fe",
+"diff": "b"
 }
 ]
