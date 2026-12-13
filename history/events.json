@@ -3310,5 +3310,21 @@
 "kind": "trail",
 "item": "Faro",
 "diff": "k"
+},
+{
+"t": "2026-12-13T13:09:45.100156-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Rendezvous Way",
+"diff": "g"
+},
+{
+"t": "2026-12-13T13:09:45.100156-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "West Side",
+"diff": "k"
 }
 ]
