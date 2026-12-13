@@ -3286,5 +3286,13 @@
 "kind": "trail",
 "item": "Sandy Park",
 "diff": "b"
+},
+{
+"t": "2026-12-13T12:09:29.559846-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Berries - Lower",
+"diff": "k"
 }
 ]
