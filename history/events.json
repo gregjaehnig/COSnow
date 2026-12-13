@@ -3294,5 +3294,21 @@
 "kind": "trail",
 "item": "Berries - Lower",
 "diff": "k"
+},
+{
+"t": "2026-12-13T12:39:32.173910-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Deuces Wild",
+"diff": "k"
+},
+{
+"t": "2026-12-13T12:39:32.173910-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Faro",
+"diff": "k"
 }
 ]
