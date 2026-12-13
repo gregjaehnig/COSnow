@@ -2846,5 +2846,13 @@
 "kind": "trail",
 "item": "Quickdraw",
 "diff": "b"
+},
+{
+"t": "2026-12-13T04:09:31.985359-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "President Ford's - Lower",
+"diff": "b"
 }
 ]
