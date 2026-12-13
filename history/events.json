@@ -2886,5 +2886,29 @@
 "kind": "trail",
 "item": "Frontier",
 "diff": "g"
+},
+{
+"t": "2026-12-13T06:39:40.069586-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Game Trail",
+"diff": "g"
+},
+{
+"t": "2026-12-13T06:39:40.069586-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Riperoo's Forest",
+"diff": "g"
+},
+{
+"t": "2026-12-13T06:39:40.069586-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Riperoo's Glade",
+"diff": "g"
 }
 ]
