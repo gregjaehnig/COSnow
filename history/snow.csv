@@ -163,7 +163,7 @@ date,resort,new_in,base_in,season_in,lifts_open,lifts_total,runs_open,runs_total
 261213,buttermilk,1,12,32,5,5,33,44,86
 261213,copper,1,23,41,13,23,22,162,11
 261213,crestedbutte,1,29,56,0,15,24,168,14
-261213,echomountain,0,4,28,,3,,7,
+261213,echomountain,0,0,28,,3,,7,
 261213,eldora,1,20,19,8,10,15,63,24
 261213,hesperus,0,3,15,,,,,
 261213,howelsenhill,1,12,5,2,3,,19,67
@@ -174,9 +174,9 @@ date,resort,new_in,base_in,season_in,lifts_open,lifts_total,runs_open,runs_total
 261213,purgatory,0,24,48,8,12,83,114,73
 261213,silverton,0,0,119,,1,,69,
 261213,skicooper,1,9,52,4,5,41,64,82
-261213,snowmass,1,30,69,8,20,17,98,11
+261213,snowmass,1,30,69,8,20,18,98,11
 261213,steamboat,5,21,38,11,23,18,184,5
-261213,sunlight,0,9,32,,,,,
+261213,sunlight,0,0,32,,3,,77,
 261213,telluride,0,29,80,2,17,14,149,9
 261213,vail,1,26,61,0,34,60,277,22
 261213,winterpark,1,18,55,12,24,29,171,7
