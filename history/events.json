@@ -3134,5 +3134,157 @@
 "kind": "trail",
 "item": "G-2",
 "diff": "k"
+},
+{
+"t": "2026-12-13T11:39:26.772585-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Rolex",
+"diff": "k"
+},
+{
+"t": "2026-12-13T11:39:26.772585-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Ha Ha - West",
+"diff": "g"
+},
+{
+"t": "2026-12-13T11:39:26.772585-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Minnie Ha Ha",
+"diff": "g"
+},
+{
+"t": "2026-12-13T11:39:26.772585-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Minnie's - Middle",
+"diff": "g"
+},
+{
+"t": "2026-12-13T11:39:26.772585-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Pika",
+"diff": "g"
+},
+{
+"t": "2026-12-13T11:39:26.772585-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Berries - Upper",
+"diff": "b"
+},
+{
+"t": "2026-12-13T11:39:26.772585-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Ledges - Upper",
+"diff": "b"
+},
+{
+"t": "2026-12-13T11:39:26.772585-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Lodgepole - Upper",
+"diff": "b"
+},
+{
+"t": "2026-12-13T11:39:26.772585-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Pickeroon - Upper",
+"diff": "b"
+},
+{
+"t": "2026-12-13T11:39:26.772585-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Pickeroon - Lower",
+"diff": "k"
+},
+{
+"t": "2026-12-13T11:39:26.772585-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Cold Feet",
+"diff": "g"
+},
+{
+"t": "2026-12-13T11:39:26.772585-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Avanti - Upper",
+"diff": "b"
+},
+{
+"t": "2026-12-13T11:39:26.772585-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Avanti - Middle",
+"diff": "k"
+},
+{
+"t": "2026-12-13T11:39:26.772585-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Cookshack",
+"diff": "k"
+},
+{
+"t": "2026-12-13T11:39:26.772585-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Lost Mine",
+"diff": "g"
+},
+{
+"t": "2026-12-13T11:39:26.772585-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "lift",
+"item": "Elk Camp Chairlift",
+"diff": null
+},
+{
+"t": "2026-12-13T11:39:26.772585-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Bear Bottom",
+"diff": "b"
+},
+{
+"t": "2026-12-13T11:39:26.772585-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Gunner's View",
+"diff": "b"
+},
+{
+"t": "2026-12-13T11:39:26.772585-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Sandy Park",
+"diff": "b"
 }
 ]

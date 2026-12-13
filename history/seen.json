@@ -436,7 +436,8 @@
 "Bullet",
 "Powdercap",
 "Riperoo's Forest",
-"Riperoo's Glade"
+"Riperoo's Glade",
+"Lost Mine"
 ]
 },
 "loveland": {
@@ -632,7 +633,8 @@
 "Meadows Chairlift",
 "Big Burn",
 "Bear Bottom Carpet",
-"Sam's Knob"
+"Sam's Knob",
+"Elk Camp Chairlift"
 ],
 "trails": [
 "Fanny Hill",
@@ -669,7 +671,10 @@
 "Grey Wolf",
 "Howler",
 "Moonshine",
-"Pipeline"
+"Pipeline",
+"Bear Bottom",
+"Gunner's View",
+"Sandy Park"
 ]
 },
 "steamboat": {
@@ -705,7 +710,8 @@
 "One O'Clock",
 "Flintlock",
 "Quickdraw",
-"Sunshine Lift Line Upper"
+"Sunshine Lift Line Upper",
+"Rolex"
 ]
 },
 "vail": {
@@ -784,7 +790,20 @@
 "Owl's Roost 2",
 "Vail Village Catwalk - Lower",
 "Vail Village Catwalk - Middle",
-"Vail Village Catwalk - Upper"
+"Vail Village Catwalk - Upper",
+"Ha Ha - West",
+"Minnie Ha Ha",
+"Minnie's - Middle",
+"Pika",
+"Berries - Upper",
+"Ledges - Upper",
+"Lodgepole - Upper",
+"Pickeroon - Upper",
+"Pickeroon - Lower",
+"Cold Feet",
+"Avanti - Upper",
+"Avanti - Middle",
+"Cookshack"
 ]
 },
 "winterpark": {
