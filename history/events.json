@@ -2942,5 +2942,69 @@
 "kind": "lift",
 "item": "Wagon Train",
 "diff": null
+},
+{
+"t": "2026-12-13T07:39:39.628172-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Wild Card",
+"diff": "k"
+},
+{
+"t": "2026-12-13T07:39:39.628172-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Bwana Junction",
+"diff": "g"
+},
+{
+"t": "2026-12-13T07:39:39.628172-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Owl's Roost 1",
+"diff": "g"
+},
+{
+"t": "2026-12-13T07:39:39.628172-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Owl's Roost 2",
+"diff": "g"
+},
+{
+"t": "2026-12-13T07:39:39.628172-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Vail Village Catwalk - Lower",
+"diff": "g"
+},
+{
+"t": "2026-12-13T07:39:39.628172-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Vail Village Catwalk - Middle",
+"diff": "g"
+},
+{
+"t": "2026-12-13T07:39:39.628172-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Vail Village Catwalk - Upper",
+"diff": "g"
+},
+{
+"t": "2026-12-13T07:39:39.628172-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Mousetrap",
+"diff": "b"
 }
 ]

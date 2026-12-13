@@ -654,7 +654,8 @@
 "Adam's Avenue (Lower)",
 "Adam's Avenue (Upper)",
 "Timberline",
-"Sunnyside"
+"Sunnyside",
+"Mousetrap"
 ]
 },
 "steamboat": {
@@ -761,7 +762,14 @@
 "Game Trail",
 "10% Road",
 "12 to 1 Connector",
-"Gopher Hill"
+"Gopher Hill",
+"Wild Card",
+"Bwana Junction",
+"Owl's Roost 1",
+"Owl's Roost 2",
+"Vail Village Catwalk - Lower",
+"Vail Village Catwalk - Middle",
+"Vail Village Catwalk - Upper"
 ]
 },
 "winterpark": {
