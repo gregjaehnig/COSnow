@@ -4118,5 +4118,13 @@
 "kind": "trail",
 "item": "Why Not",
 "diff": "k"
+},
+{
+"t": "2026-12-14T15:09:38.896348-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Dawdler",
+"diff": "g"
 }
 ]
