@@ -3550,5 +3550,29 @@
 "kind": "trail",
 "item": "Whistlestop",
 "diff": "g"
+},
+{
+"t": "2026-12-14T05:39:41.228194-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "lift",
+"item": "Sierra",
+"diff": null
+},
+{
+"t": "2026-12-14T05:39:41.228194-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Easy Road",
+"diff": "g"
+},
+{
+"t": "2026-12-14T05:39:41.228194-07:00",
+"resort": "loveland",
+"rname": "Loveland",
+"kind": "trail",
+"item": "Zig Zag",
+"diff": "g"
 }
 ]
