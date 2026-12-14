@@ -3886,5 +3886,61 @@
 "kind": "trail",
 "item": "Upper Richards Run",
 "diff": "b"
+},
+{
+"t": "2026-12-14T09:39:39.734462-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Frenchman",
+"diff": "b"
+},
+{
+"t": "2026-12-14T09:39:39.734462-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Summit",
+"diff": "k"
+},
+{
+"t": "2026-12-14T09:39:39.734462-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "FIS Trail",
+"diff": "k"
+},
+{
+"t": "2026-12-14T09:39:39.734462-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Percy",
+"diff": "k"
+},
+{
+"t": "2026-12-14T09:39:39.734462-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Red's",
+"diff": "k"
+},
+{
+"t": "2026-12-14T09:39:39.734462-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Troyer's",
+"diff": "b"
+},
+{
+"t": "2026-12-14T09:39:39.734462-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Baby Doe",
+"diff": "b"
 }
 ]

@@ -81,7 +81,8 @@
 "G-6",
 "G-8",
 "Aspen Highlands (Upper)",
-"G-2"
+"G-2",
+"Troyer's"
 ]
 },
 "aspenmountain": {
@@ -130,7 +131,11 @@
 "Northstar (Upper)",
 "Keith Glen",
 "Gent's Flats",
-"Northstar Steeps"
+"Northstar Steeps",
+"Summit",
+"FIS Trail",
+"Percy",
+"Red's"
 ]
 },
 "beavercreek": {
@@ -298,7 +303,8 @@
 "Tiehack Uphill Route",
 "Rabbit Run",
 "Lower Larkspur",
-"West Buttermilk Route"
+"West Buttermilk Route",
+"Baby Doe"
 ]
 },
 "copper": {
@@ -480,7 +486,8 @@
 "Riperoo's Forest",
 "Riperoo's Glade",
 "Lost Mine",
-"Santa Fe"
+"Santa Fe",
+"Frenchman"
 ]
 },
 "loveland": {
