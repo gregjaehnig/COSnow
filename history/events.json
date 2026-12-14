@@ -4126,5 +4126,13 @@
 "kind": "trail",
 "item": "Dawdler",
 "diff": "g"
+},
+{
+"t": "2026-12-14T16:39:38.315577-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "lift",
+"item": "Painter Boy Lift",
+"diff": null
 }
 ]

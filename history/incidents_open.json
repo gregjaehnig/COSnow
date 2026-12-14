@@ -7,7 +7,7 @@
 "closed": 0,
 "msg": "Between Montezuma Road and I-70; Loveland Pass (1 to 10 miles east of the Keystone area) from Mile Point 220 to Mile Point 229. Passenger vehicles that are all-",
 "start": "2612091013",
-"last": "2612141609",
+"last": "2612141639",
 "miss": 0
 },
 "OpenTMS-Incident36896173653": {
@@ -18,7 +18,7 @@
 "closed": 0,
 "msg": "Between Kemry Lane and Forest Service Road 296 (3 to 10 miles east of the Steamboat Springs area) from Mile Point 139 to Mile Point 146.5. Passenger vehicles th",
 "start": "2612111840",
-"last": "2612141609",
+"last": "2612141639",
 "miss": 0
 },
 "OpenTMS-Incident36897623461": {
@@ -29,7 +29,7 @@
 "closed": 0,
 "msg": "Between Howard Colburn and County Road 20 (10 to 23 miles east of the Steamboat Springs area) from Mile Point 159 to Mile Point 146.5. Passenger vehicles that a",
 "start": "2612112131",
-"last": "2612141609",
+"last": "2612141639",
 "miss": 0
 },
 "OpenTMS-Incident36897636529": {
@@ -40,7 +40,7 @@
 "closed": 0,
 "msg": "Between Howard Colburn and County Road 20 (10 to 23 miles east of the Steamboat Springs area) from Mile Point 159 to Mile Point 146.5. Commercial Motor Vehicles",
 "start": "2612112131",
-"last": "2612141609",
+"last": "2612141639",
 "miss": 0
 },
 "OpenTMS-Incident36902290027": {
@@ -51,7 +51,7 @@
 "closed": 0,
 "msg": "Between Alma Placer Sand and Gravel (near Alma) and Quandary Drive (near Blue River) from Mile Point 72 to Mile Point 80. Passenger vehicles that are all-wheel ",
 "start": "2612120410",
-"last": "2612141609",
+"last": "2612141639",
 "miss": 0
 },
 "OpenTMS-Incident36902547361": {
@@ -63,7 +63,7 @@
 "msg": "Between US 24 (near Leadville) and I-70 (Copper Mountain) from Mile Point 0 to Mile Point 22. Passenger vehicles that are all-wheel drive (AWD) or four-wheel dr",
 "start": "2612120410",
 "last": "2612141609",
-"miss": 0
+"miss": 1
 },
 "OpenTMS-Incident36950103538": {
 "road": "US 6",
@@ -73,7 +73,7 @@
 "closed": 0,
 "msg": "Between Montezuma Road and I-70; Loveland Pass (1 to 10 miles east of the Keystone area) from Mile Point 220 to Mile Point 229. Commercial Motor Vehicles (CMV) ",
 "start": "2612141409",
-"last": "2612141609",
+"last": "2612141639",
 "miss": 0
 },
 "OpenTMS-Incident36950538465": {
@@ -84,7 +84,7 @@
 "closed": 0,
 "msg": "Between Exit 203: East Frisco (Silverthorne) and Exit 221: Bakerville (4 miles west of the Silver Plume area) from Mile Point 205 to Mile Point 221. Passenger v",
 "start": "2612141439",
-"last": "2612141609",
+"last": "2612141639",
 "miss": 0
 }
 }
