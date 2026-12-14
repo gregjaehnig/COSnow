@@ -3774,5 +3774,21 @@
 "kind": "lift",
 "item": "Riverfront Express Gondola",
 "diff": null
+},
+{
+"t": "2026-12-14T07:56:25.755648-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "lift",
+"item": "Northwoods Express #11",
+"diff": null
+},
+{
+"t": "2026-12-14T07:56:25.755648-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "West Buttermilk Route",
+"diff": "g"
 }
 ]
