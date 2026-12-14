@@ -3790,5 +3790,93 @@
 "kind": "trail",
 "item": "West Buttermilk Route",
 "diff": "g"
+},
+{
+"t": "2026-12-14T08:40:12.925524-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Leav the Beav",
+"diff": "g"
+},
+{
+"t": "2026-12-14T08:40:12.925524-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Sheephorn - Escape",
+"diff": "b"
+},
+{
+"t": "2026-12-14T08:40:12.925524-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Borders",
+"diff": "g"
+},
+{
+"t": "2026-12-14T08:40:12.925524-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Creekside",
+"diff": "g"
+},
+{
+"t": "2026-12-14T08:40:12.925524-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Easy Come Easy Go",
+"diff": "g"
+},
+{
+"t": "2026-12-14T08:40:12.925524-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Lamplighter",
+"diff": "g"
+},
+{
+"t": "2026-12-14T08:40:12.925524-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Meander",
+"diff": "g"
+},
+{
+"t": "2026-12-14T08:40:12.925524-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Pines/Chateau",
+"diff": "g"
+},
+{
+"t": "2026-12-14T08:40:12.925524-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Solitaire",
+"diff": "g"
+},
+{
+"t": "2026-12-14T08:40:12.925524-07:00",
+"resort": "loveland",
+"rname": "Loveland",
+"kind": "trail",
+"item": "Turtle Creek",
+"diff": "g"
+},
+{
+"t": "2026-12-14T08:40:12.925524-07:00",
+"resort": "loveland",
+"rname": "Loveland",
+"kind": "trail",
+"item": "Switchback",
+"diff": "b"
 }
 ]
