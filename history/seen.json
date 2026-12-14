@@ -144,7 +144,10 @@
 "Birds of Prey Express",
 "Bachelor Gulch Express",
 "Strawberry Park Express",
-"Wagon Train"
+"Wagon Train",
+"Lower BC Mtn Express",
+"Upper BC Mtn Express",
+"Riverfront Express Gondola"
 ],
 "trails": [
 "Haymeadow",
@@ -746,7 +749,8 @@
 "Rendezvous Way",
 "West Side",
 "Broadway",
-"Ramrod"
+"Ramrod",
+"South Peak Flats"
 ]
 },
 "vail": {

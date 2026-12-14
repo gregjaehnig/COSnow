@@ -3742,5 +3742,37 @@
 "kind": "trail",
 "item": "Northstar Steeps",
 "diff": "k"
+},
+{
+"t": "2026-12-14T07:09:54.107272-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "South Peak Flats",
+"diff": "g"
+},
+{
+"t": "2026-12-14T07:09:54.107272-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "lift",
+"item": "Lower BC Mtn Express",
+"diff": null
+},
+{
+"t": "2026-12-14T07:09:54.107272-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "lift",
+"item": "Upper BC Mtn Express",
+"diff": null
+},
+{
+"t": "2026-12-14T07:09:54.107272-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "lift",
+"item": "Riverfront Express Gondola",
+"diff": null
 }
 ]
