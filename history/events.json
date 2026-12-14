@@ -3542,5 +3542,13 @@
 "kind": "trail",
 "item": "South Rim",
 "diff": "k"
+},
+{
+"t": "2026-12-14T05:09:37.521424-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Whistlestop",
+"diff": "g"
 }
 ]
