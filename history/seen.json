@@ -82,14 +82,21 @@
 "G-8",
 "Aspen Highlands (Upper)",
 "G-2",
-"Troyer's"
+"Troyer's",
+"Ace's & 8\"s",
+"Aerobie",
+"Spring Time",
+"Why",
+"Why Not"
 ]
 },
 "aspenmountain": {
 "lifts": [
 "Silver Queen Gondola",
 "Ajax Express",
-"Nell Bell"
+"Nell Bell",
+"F.I.S.",
+"Ruthies"
 ],
 "trails": [
 "Bellissimo (Upper)",
@@ -135,7 +142,12 @@
 "Summit",
 "FIS Trail",
 "Percy",
-"Red's"
+"Red's",
+"International (Upper)",
+"Gene Reardon's Run",
+"Roch Run",
+"Roch Run (Upper)",
+"Ruthie's Run"
 ]
 },
 "beavercreek": {

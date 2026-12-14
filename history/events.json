@@ -4022,5 +4022,101 @@
 "kind": "trail",
 "item": "Spruce Face",
 "diff": "b"
+},
+{
+"t": "2026-12-14T14:09:46.284838-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "lift",
+"item": "F.I.S.",
+"diff": null
+},
+{
+"t": "2026-12-14T14:09:46.284838-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "lift",
+"item": "Ruthies",
+"diff": null
+},
+{
+"t": "2026-12-14T14:09:46.284838-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "International (Upper)",
+"diff": "k"
+},
+{
+"t": "2026-12-14T14:09:46.284838-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Gene Reardon's Run",
+"diff": "b"
+},
+{
+"t": "2026-12-14T14:09:46.284838-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Roch Run",
+"diff": "b"
+},
+{
+"t": "2026-12-14T14:09:46.284838-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Roch Run (Upper)",
+"diff": "b"
+},
+{
+"t": "2026-12-14T14:09:46.284838-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Ruthie's Run",
+"diff": "b"
+},
+{
+"t": "2026-12-14T14:09:46.284838-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Ace's & 8\"s",
+"diff": "k"
+},
+{
+"t": "2026-12-14T14:09:46.284838-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Aerobie",
+"diff": "k"
+},
+{
+"t": "2026-12-14T14:09:46.284838-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Spring Time",
+"diff": "k"
+},
+{
+"t": "2026-12-14T14:09:46.284838-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Why",
+"diff": "k"
+},
+{
+"t": "2026-12-14T14:09:46.284838-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Why Not",
+"diff": "k"
 }
 ]
