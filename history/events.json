@@ -3982,5 +3982,21 @@
 "kind": "lift",
 "item": "Coney Express",
 "diff": null
+},
+{
+"t": "2026-12-14T11:08:18.037614-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Coney Glade",
+"diff": "b"
+},
+{
+"t": "2026-12-14T11:08:18.037614-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Banzai Ridge",
+"diff": "b"
 }
 ]
