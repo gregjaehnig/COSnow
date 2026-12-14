@@ -165,9 +165,9 @@ def drive_now():
     wb=table('Westbound (out)',[('C-470 to Idaho Springs','070W260 DEN/C-470 (VMS) to Idaho Springs'),('C-470 to the tunnel','070W260 DEN/C-470 (VMS) to Tunnel (east entrance)'),('C-470 to Vail','070W260 DEN/C-470 (VMS) to Vail'),('Empire (US 40) to Silverthorne','070W232 US 40/Empire to Silverthorne'),('Empire (US 40) to Frisco','070W232 US 40/Empire to Frisco'),('Silverthorne to Vail','070W205 Silverthorne to Vail')])
     if not (eb or wb): return ''
     when=at.strftime('%-I:%M %p').lower()+('' if at.date()==TODAY else at.strftime(' on %A'))
-    stale=' This reading is more than an hour old; the page refreshes every half hour from 4 am to 7:30 pm.' if age>75 else ''
-    base='Delay is the extra time over the quickest drive this page has logged for that stretch.' if len(rows)>=20 else 'Delays will appear once the page has logged enough readings to know the clear-road time.'
-    return f'<section class="panel"><h3>Drive time right now</h3><p class="note" style="margin-bottom:8px">CDOT travel times on I-70 as of <b>{when}</b>. {base}{stale}</p><div class="drv">{wb}{eb}</div></section>'
+    stale=' More than an hour old.' if age>75 else ''
+    base='Delay is extra time over the quickest logged.' if len(rows)>=20 else 'Delays appear once enough readings are logged.'
+    return f'<section class="panel t-drive"><h3>Drive time right now</h3><p class="note" style="margin-bottom:8px">CDOT, as of <b>{when}</b>.{stale} {base}</p><div class="drv">{wb}{eb}</div></section>'
 T.append(drive_now())
 # --- the Wooly Mammoth park-and-ride (I-70 exit 259, a mile west of C-470): drive to each resort and back, right now.
 # CDOT's live times cover the I-70 part; the last leg off the interstate is a fixed free-flow figure of mine.
@@ -202,8 +202,8 @@ def mammoth():
         cur,extra=t; tag='' if extra<5 else f' <span class="dly {"l1" if extra<15 else "l2" if extra<35 else "l3"}">+{extra}</span>'
         return f'<td class="num"><b>{cur//60}:{cur%60:02d}</b>{tag}</td>' if cur>=60 else f'<td class="num"><b>{cur} min</b>{tag}</td>'
     body=''.join(f'<tr><td>{esc(n)}</td>{cell(trip(a,b,x))}{cell(trip(BACK[n][0],[],BACK[n][1]))}</tr>' for n,a,b,x in OUT)
-    return (f'<section class="panel"><h3>Wooly Mammoth lot</h3><p class="mnote">I-70 exit 259. Right now, as of {at.strftime("%-I:%M %p").lower()}.</p><div class="tw wm"><table><thead><tr><th>Resort</th><th class="num">Out</th><th class="num">Back</th></tr></thead><tbody>{body}</tbody></table></div>'
-            '<p class="lede">Drive times between the Wooly Mammoth park-and-ride at I-70 exit 259 and each resort. The I-70 part is CDOT\'s live travel time, measured to C-470 a mile past the lot; the part off the interstate (Loveland Pass, US 6, CO 9, or US 40 over Berthoud Pass for Winter Park) is a fixed clear-road figure, so snow on those roads is not counted. The orange or red figure is the extra time over the quickest this page has logged.</p></section>')
+    return (f'<section class="panel t-wm"><h3>Wooly Mammoth lot</h3><p class="mnote">I-70 exit 259. Right now, as of {at.strftime("%-I:%M %p").lower()}.</p><div class="tw wm"><table><thead><tr><th>Resort</th><th class="num">Out</th><th class="num">Back</th></tr></thead><tbody>{body}</tbody></table></div>'
+            '<p class="lede">The I-70 part is the live CDOT travel time, measured to C-470 a mile past the lot. The part off the interstate is a fixed clear-road figure, so snow on those roads is not counted. The coloured figure is the extra time over the quickest this page has logged.</p></section>')
 T.append(mammoth())
 # --- incidents, closures and road conditions from CDOT (scripts/roads.py)
 def detours(mp):
@@ -233,28 +233,28 @@ def roads():
         cond='; '.join(dict.fromkeys(s['cond'] for s in r['segs'])) or 'no report'; bad=any(s['closed'] for s in r['segs']) or any(x['closed'] for x in r['incidents'])
         o.append(f'<li class="{"bad" if bad else ""}"><b>{esc(r["label"])}</b><span>{esc(cond.capitalize())}.'+''.join(f' <em>{esc(x["type"])}{" (closed)" if x["closed"] else ""}:</em> {esc(x["msg"])}' for x in r['incidents'])+'</span></li>')
     if o: out.append('<h4>Other roads to the resorts</h4><ul class="incs other">'+''.join(o)+'</ul>')
-    return f'<section class="panel"><h3>What\'s happening on I-70</h3><p class="note" style="margin-bottom:8px">Crashes, closures and road conditions reported by CDOT as of <b>{esc(R["at"])}</b>. This updates with the page every half hour, so for anything urgent check <a href="https://maps.cotrip.org/">COtrip\'s live map</a>.</p>'+''.join(out)+'</section>'
+    return f'<section class="panel t-roads"><h3>What\'s happening on I-70</h3><p class="note" style="margin-bottom:8px">Crashes, closures and road conditions reported by CDOT as of <b>{esc(R["at"])}</b>. This updates with the page every half hour, so for anything urgent check <a href="https://maps.cotrip.org/">COtrip\'s live map</a>.</p>'+''.join(out)+'</section>'
 T.append(roads())
 used=sorted({x['src'] for x in days})
 head='GoI70 '+esc(title) if used==['GoI70'] else 'Seven-day outlook'
 src_note=('<p class="note" style="margin-bottom:8px">Days marked GoI70 are from the <a href="https://goi70.com/travel/">GoI70 '+esc(title.lower())+'</a>. ' if 'GoI70' in used else '<p class="note" style="margin-bottom:8px">GoI70 has not posted a forecast for the coming weekend yet; it usually arrives on Thursday. ')+('Days marked Estimate are this page\'s own rule-of-thumb guess from the day of the week, the point in the season and the snow forecast. It is not measured traffic.</p>' if 'Estimate' in used else '</p>')
-T.append(f'<section class="panel"><h3>{head}</h3>{src_note}'+(''.join(f'<p class="note" style="margin-bottom:8px">{esc(x)}</p>' for x in intro[:2]) if 'GoI70' in used else '')+'<div class="tw"><table class="tf"><thead><tr><th>Day</th><th>Westbound (out)</th><th>Eastbound (home)</th></tr></thead><tbody>')
+T.append(f'<details class="panel fold"><summary><h3>{head}</h3></summary>{src_note}'+(''.join(f'<p class="note" style="margin-bottom:8px">{esc(x)}</p>' for x in intro[:2]) if 'GoI70' in used else '')+'<div class="tw"><table class="tf"><thead><tr><th>Day</th><th>Westbound (out)</th><th>Eastbound (home)</th></tr></thead><tbody>')
 for dt in dict.fromkeys(x['date'] for x in days):
     def cell(dr):
         x=next(x for x in days if x['date']==dt and x['dir']==dr)
         return f'<td class="{"ok" if x["none"] else "busy l"+str(x.get("lv",2))}">{esc(x["text"])} <span class="src">{x["src"]}</span></td>'
     x0=next(x for x in days if x['date']==dt)
     T.append(f'<tr{" class=today" if x0["today"] else ""}><th>{esc(x0["label"])}{" (today)" if x0["today"] else ""}</th>{cell("WB")}{cell("EB")}</tr>')
-T.append('</tbody></table></div></section>')
+T.append('</tbody></table></div></details>')
 eb=[x for x in days if x['dir']=='EB' and (x['today'] or x['build'] is not None)][:4]
-T.append('<section><h3>When to leave the lot</h3><p class="lede">To be ahead of the eastbound bubble: leave early enough to pass the usual choke point before the time traffic is expected to build, with '+str(CUSHION)+' minutes to get out of the lot. Drive times to the choke point are rough free-flow figures of mine, and snow on the road will stretch them.</p><div class="lots">')
+T.append('<details class="fold bare"><summary><h3>When to leave the lot</h3></summary><p class="lede">To be ahead of the eastbound bubble: leave early enough to pass the usual choke point before the time traffic is expected to build, with '+str(CUSHION)+' minutes to get out of the lot. Drive times to the choke point are rough free-flow figures of mine, and snow on the road will stretch them.</p><div class="lots">')
 for x in eb:
     hd=f'<h2>{esc(x["day"])}</h2><p class="meta"><span class="tag">{x["src"]}</span><span>{esc(x["label"])}</span></p>'
     if x['build'] is None:
         T.append(f'<article class="lot{" today" if x["today"] else ""}">{hd}<p class="big-ok">No eastbound bubble expected</p><p class="note">{esc(x["text"])} Leave when the legs say so.</p></article>'); continue
     rows=''.join(f'<tr data-pass="{of(k)}"><td>{esc(n)}<small>{m} min to {esc(cp)}</small></td><td class="num"><b>{tfmt(x["build"]-m-CUSHION)}</b></td><td class="num">{tfmt(x["end"]-m) if x["end"] else "–"}</td></tr>' for k,n,m,cp in LOTS)
     T.append(f'<article class="lot{" today" if x["today"] else ""}">{hd}<p class="note">Builds from {tfmt(x["build"])}'+(f', easing by {tfmt(x["end"])}' if x['end'] else '')+f'. {esc(x["text"])}</p><div class="tw"><table><thead><tr><th>From</th><th class="num">Leave lot by</th><th class="num">Or after</th></tr></thead><tbody>{rows}</tbody></table></div></article>')
-T.append('</div></section>')
+T.append('</div></details>')
 wb=[x for x in days if x['dir']=='WB' and x['build'] is not None][:4]
 if wb: T.append('<section class="panel"><h3>Leaving the Front Range</h3>'+''.join(f'<p class="note"><b>{esc(x["label"])}:</b> be past Golden (C-470 and I-70) by <b>{tfmt(x["build"]-CUSHION)}</b>. {esc(x["text"])} <span class="src">{x["src"]}</span></p>' for x in wb)+'</section>')
 links=''.join(f'<li data-pass="{of(k)}"><span>{esc(n)}</span><a href="{gm(n+" ski area, Colorado","Denver, CO")}">Drive home now</a><a href="{gm("Denver, CO",n+" ski area, Colorado")}">Drive there now</a></li>' for k,n,m,cp in LOTS+[('eldora','Eldora',0,''),('monarch','Monarch Mountain',0,''),('crestedbutte','Crested Butte Mountain Resort',0,'')])

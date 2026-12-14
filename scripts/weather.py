@@ -110,7 +110,7 @@ MD=max([MD]+[v for e in EST.values() for v in e[0]])   # one inch scale for past
 rows=[]
 for k,w in sorted(W.items(),key=lambda kv:-((kv[1]['fs'][0]['s'] if kv[1]['fs'] else 0) or 0)):
     ps=P.get(k,'other'); rr=w.get('rr') or {}; now=w['now']; hd=w['hd'][-15:]; fd=w['fd'][:15]
-    s=[f'<svg viewBox="0 0 {WIDTH} 162" width="{WIDTH}" class="tl" role="img" aria-label="{esc(w["name"])}: daily snowfall for the past 15 days and the daily outlook for the next 15">']
+    s=[f'<svg viewBox="0 0 {WIDTH} 162" width="{WIDTH}" data-full="0 0 {WIDTH} 162" data-short="{XH+10*CW-4} 0 {XF+5*CW-(XH+10*CW)+8} 162" class="tl" role="img" aria-label="{esc(w["name"])}: daily snowfall for the past 15 days and the daily outlook for the next 15">']
     s.append(f'<path class="ax" d="M{XH},{BASE} H{XC-6} M{XF},{BASE} H{WIDTH-6}"/>')
     ht=['Prev 11–15 days','Prev 6–10 days','Prev 1–5 days']; ft=['Next 1–5 days','Next 6–10 days','Next 11–15 days']
     for i,e in enumerate(w['hs'][:3]): s.append(bracket(XH+i*5*CW,XH+(i+1)*5*CW,ht[i],f'{n(e["s"])}″'))

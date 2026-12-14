@@ -84,7 +84,7 @@ def render(frac_for_month,months):
     z=[f'<svg id="fhins" class="fhsvg" xmlns="http://www.w3.org/2000/svg" viewBox="{bx0:.1f} {by0:.1f} {bx1-bx0:.1f} {by1-by0:.1f}" role="img" aria-label="Enlarged view of the central section, coloured by what the satellite shows">',
        f'<rect class="land" x="{bx0:.0f}" y="{by0:.0f}" width="{bx1-bx0:.0f}" height="{by1-by0:.0f}"/>',base(' thin'),roads(' thin'),steps('i'),'</svg>']
     bar=lambda idn,name,cls,tick='':f'<div class="fhbarr"><span>{name}</span><b id="fhp{idn}"></b><div class="trk"><i id="fhb{idn}" class="{cls}"></i>{tick}</div></div>'
-    html=(f'<section class="panel"><h3>What is built</h3><div class="fhctl"><button type="button" id="fhgo" class="btn"><span aria-hidden="true">&#9654;&#xFE0E;</span> Play</button><input type="range" id="fhsl" min="0" max="__N__" value="__N__" aria-label="Satellite date"><b id="fhmo"></b></div>'
+    html=(f'<section class="panel fh-map"><h3>What is built</h3><div class="fhctl"><button type="button" id="fhgo" class="btn"><span aria-hidden="true">&#9654;&#xFE0E;</span> Play</button><input type="range" id="fhsl" min="0" max="__N__" value="__N__" aria-label="Satellite date"><b id="fhmo"></b></div>'
           f'<div class="fhscroll">{"".join(s)}</div>'
           '<p class="fhkey"><span><i class="ln built"></i>Built</span><span><i class="ln tobuild"></i>To build</span><span><i class="ln bridge"></i>New bridge</span><span><i class="ln today"></i>I-70 today</span></p>'
           '<div class="fhsec">'+bar('west','West','filld')+bar('central','Central','filld')+bar('east','East','filld')+'</div>'

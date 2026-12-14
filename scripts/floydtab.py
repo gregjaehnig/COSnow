@@ -55,7 +55,7 @@ if central and central['proj'] and central['cend']:
     late=round((central['proj']-central['cend']).days/30.4)
     stats.append(('Central section at its recent pace',mon(central['proj']),(f'about {late} months after' if late>0 else f'about {-late} months before' if late<0 else 'in line with')+f' its contract date of {mon(central["cend"])}'))
 out.append('<dl class="fhs">'+''.join(f'<div><dt>{a}</dt><dd>{b}</dd><p>{c}</p></div>' for a,b,c in stats)+'</dl>')
-out.append('<p class="fhkey"><span><i class="sq" style="background:var(--line)"></i>Time passed</span><span><i class="sq" style="background:var(--obs)"></i>Work paid for</span><span><i class="sq dia"></i>Original completion date</span></p></section>')
+out.append('<p class="fhkey"><span><i class="sq" style="background:var(--line)"></i>Time passed</span><span><i class="sq" style="background:var(--build)"></i>Work paid for</span><span><i class="sq dia"></i>Original completion date</span></p></section>')
 # ---------- timeline
 def mdate(s): return (D(s) if len(s)==10 else datetime.date(int(s[:4]),int(s[5:7]) if len(s)>4 else 7,1)), (day(D(s)) if len(s)==10 else mon(datetime.date(int(s[:4]),int(s[5:7]),1)) if len(s)>4 else s)
 items=[]
@@ -64,7 +64,7 @@ for m in C['milestones']:
     if tgt: lab='End of '+str(d.year) if d.month==12 and d.day==31 else lab
     items.append((d,f'<li class="{"todo" if d>TODAY else "done"}"><time>{esc(lab if not (tgt and d==end) else str(end.year))}</time><span>{esc(m["label"])} <a href="{esc(m["source"])}">source</a></span></li>'))
 items.append((TODAY,f'<li class="now"><time>{day(TODAY)}</time><span><b>Today.</b> {tpct*100:.0f}% of the scheduled time has passed.</span></li>'))
-out.append('<section class="panel"><h3>Timeline</h3><ol class="fht">'+''.join(x for _,x in sorted(items,key=lambda t:t[0]))+'</ol></section>')
+out.append('<section class="panel fh-time"><h3>Timeline</h3><ol class="fht">'+''.join(x for _,x in sorted(items,key=lambda t:t[0]))+'</ol></section>')
 # ---------- cartoon of the corridor, driven by the contracts' payment history
 def series(k,months):
     """Share of the contract paid in each month: history as reported, then a straight line to its expected finish."""
@@ -113,7 +113,7 @@ if sat:
 cams=[c for c in (S.get('cams') or []) if c.get('img')]
 if cams:
     out.append('<section class="panel"><h3>CDOT cameras in the work zone</h3><div class="camgrid">'+''.join(f'<figure class="cam"><img class="rimg" data-src="{esc(c["img"])}" alt="{esc(c["name"])}" width="640" height="360"><figcaption><p class="meta"><span>{esc(c["name"])}</span></p></figcaption></figure>' for c in cams[:9])+'</div></section>')
-out.append('<p class="lede">Progress here is measured two ways, and neither is the amount of concrete in the ground. "Schedule used" is simply how much of the time between the start of construction and CDOT\'s completion year has passed; CDOT gives only the year 2029, so the bar assumes the end of that year. "Paid for" is the share of the four construction contracts that CDOT\'s monthly dashboards report as paid to the contractor; payments trail the work and the contracts are about three quarters of the total project cost. The finish estimate for each contract carries its last six months of payments forward at the same rate, which is crude: spending usually speeds up through the middle of a job and slows at the end. CDOT posts dashboards a few months in arrears. On the map, road shapes and the new alignment are from OpenStreetMap. The central section is read from satellite pictures every 10 metres along the new alignment: \"started\" means the plant cover has gone, \"surfaced\" means the ground has turned much brighter than asphalt, as concrete, bridge deck or fresh fill does. It cannot see individual piers, cannot tell a finished deck from fill, and asphalt paving will not register as surfaced. Winter pictures are left out because low sun and snow mislead it. The west and east sections and the three bars under the map fill by the share of each contract CDOT has paid for. Satellite pictures are from the European Sentinel-2 satellites at 10 metres a pixel, one clear picture kept per month.</p>')
+out.append('<p class="lede">Schedule used is the share of time passed between the start of construction and the end of 2029; CDOT gives only the year. Paid for is the share of the four construction contracts CDOT reports as paid, which trails the work. Each finish estimate carries the last six months of payments forward, which is crude. On the map, the central section is read from satellite pictures every 10 metres: started means the plant cover has gone, surfaced means the ground has turned much brighter than asphalt. It cannot see individual piers, and asphalt will not register as surfaced.</p>')
 out.append('</div>')
 os.makedirs('data',exist_ok=True); open('data/floyd.html','w').write(''.join(out))
 print('floydtab:',len(K),'contracts,',f'time {tpct*100:.0f}%,',f'paid {mpct*100:.0f}%' if mpct else 'no payments,',len(sat),'satellite pictures,',len(cams),'cameras')
