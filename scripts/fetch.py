@@ -49,6 +49,9 @@ def days(fd,semi):
         o['cond']=day[0].get('conditions_label'); o['wind']=max((e['wind_speed'] for e in parts if e.get('wind_speed') is not None),default=None)
         o['gust']=max((e['wind_gust_speed'] for e in day if e.get('wind_gust_speed') is not None),default=None)
         cc=[e['cloud_cover'] for e in day if e.get('cloud_cover') is not None]; o['cloud']=sum(cc)/len(cc) if cc else None
+        nt=[e for e in parts if e.get('day_period')=='night']   # the night that follows this day: for the surface hoar outlook on the Research tab
+        if nt: o.update(ncloud=nt[0].get('cloud_cover'),nwind=nt[0].get('wind_speed'),nrh=nt[0].get('relative_humidity'),nmin=nt[0].get('temp_min'))
+        if day and day[0].get('slr'): o['slr']=day[0]['slr']
     return out
 locs={};W={}
 for s in SLUGS:

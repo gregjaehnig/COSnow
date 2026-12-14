@@ -14,6 +14,7 @@ python3 scripts/nws.py       # log the National Weather Service snowfall forecas
 python3 scripts/openmeteo.py # log the GFS and ECMWF snowfall forecasts from Open-Meteo (history/forecast_om.csv)
 python3 scripts/weather.py   # snow forecast and history rows
 python3 scripts/best.py      # best-bet ranking for today and tomorrow
+python3 scripts/research.py  # Research tab: snow crystal science with this morning's forecast
 python3 scripts/roads.py       # CDOT incidents and road conditions (needs COTRIP_API_KEY)
 python3 scripts/traveltimes.py # log CDOT I-70 travel times (needs COTRIP_API_KEY)
 python3 scripts/floyd.py     # once a day: CDOT's Floyd Hill dashboards, updates, satellite picture, cameras (history/floyd*)
