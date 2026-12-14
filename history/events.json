@@ -4006,5 +4006,21 @@
 "kind": "trail",
 "item": "Powerline",
 "diff": "k"
+},
+{
+"t": "2026-12-14T12:09:29.459260-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Ben's Face",
+"diff": "b"
+},
+{
+"t": "2026-12-14T12:09:29.459260-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Spruce Face",
+"diff": "b"
 }
 ]
