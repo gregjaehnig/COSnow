@@ -3398,5 +3398,149 @@
 "kind": "trail",
 "item": "Lower Larkspur",
 "diff": "k"
+},
+{
+"t": "2026-12-14T00:07:27.504026-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Practice Parkway",
+"diff": "g"
+},
+{
+"t": "2026-12-14T00:07:27.504026-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Gitalong Road - Upper",
+"diff": "g"
+},
+{
+"t": "2026-12-14T00:07:27.504026-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Prima - Brown's Face",
+"diff": "k"
+},
+{
+"t": "2026-12-14T00:07:27.504026-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Prima - Middle",
+"diff": "k"
+},
+{
+"t": "2026-12-14T00:07:27.504026-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Riva Ridge - Upper",
+"diff": "k"
+},
+{
+"t": "2026-12-14T00:07:27.504026-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Prima - Upper",
+"diff": "k"
+},
+{
+"t": "2026-12-14T00:07:27.504026-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Flap Jack - Lower",
+"diff": "g"
+},
+{
+"t": "2026-12-14T00:07:27.504026-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Timberline Catwalk",
+"diff": "g"
+},
+{
+"t": "2026-12-14T00:07:27.504026-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Northwoods",
+"diff": "b"
+},
+{
+"t": "2026-12-14T00:07:27.504026-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Northwoods - Yeti's Face",
+"diff": "b"
+},
+{
+"t": "2026-12-14T00:07:27.504026-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Snag Park",
+"diff": "b"
+},
+{
+"t": "2026-12-14T00:07:27.504026-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Timberline Face - East",
+"diff": "b"
+},
+{
+"t": "2026-12-14T00:07:27.504026-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Timberline Face - South",
+"diff": "b"
+},
+{
+"t": "2026-12-14T00:07:27.504026-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "First Step",
+"diff": "k"
+},
+{
+"t": "2026-12-14T00:07:27.504026-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "North Rim",
+"diff": "k"
+},
+{
+"t": "2026-12-14T00:07:27.504026-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Northstar",
+"diff": "k"
+},
+{
+"t": "2026-12-14T00:07:27.504026-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Pronto",
+"diff": "k"
+},
+{
+"t": "2026-12-14T00:07:27.504026-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "South Rim",
+"diff": "k"
 }
 ]
