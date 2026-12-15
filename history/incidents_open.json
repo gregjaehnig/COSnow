@@ -7,7 +7,7 @@
 "closed": 0,
 "msg": "Between Montezuma Road and I-70; Loveland Pass (1 to 10 miles east of the Keystone area) from Mile Point 220 to Mile Point 229. Passenger vehicles that are all-",
 "start": "2612091013",
-"last": "2612141909",
+"last": "2612141940",
 "miss": 0
 },
 "OpenTMS-Incident36896173653": {
@@ -19,7 +19,7 @@
 "msg": "Between Kemry Lane and Forest Service Road 296 (3 to 10 miles east of the Steamboat Springs area) from Mile Point 139 to Mile Point 146.5. Passenger vehicles th",
 "start": "2612111840",
 "last": "2612141909",
-"miss": 0
+"miss": 1
 },
 "OpenTMS-Incident36897623461": {
 "road": "US 40",
@@ -27,9 +27,9 @@
 "mp": 152.8,
 "type": "Traction Law Code 15",
 "closed": 0,
-"msg": "Between Howard Colburn and County Road 20 (10 to 23 miles east of the Steamboat Springs area) from Mile Point 159 to Mile Point 146.5. Passenger vehicles that a",
+"msg": "Between County Road 20 and Howard Colburn (10 to 23 miles east of the Steamboat Springs area) from Mile Point 146.5 to Mile Point 159. Passenger vehicles that a",
 "start": "2612112131",
-"last": "2612141909",
+"last": "2612141940",
 "miss": 0
 },
 "OpenTMS-Incident36897636529": {
@@ -38,9 +38,9 @@
 "mp": 152.8,
 "type": "Chain Law Code 18",
 "closed": 0,
-"msg": "Between Howard Colburn and County Road 20 (10 to 23 miles east of the Steamboat Springs area) from Mile Point 159 to Mile Point 146.5. Commercial Motor Vehicles",
+"msg": "Between County Road 20 and Howard Colburn (10 to 23 miles east of the Steamboat Springs area) from Mile Point 146.5 to Mile Point 159. Commercial Motor Vehicles",
 "start": "2612112131",
-"last": "2612141909",
+"last": "2612141940",
 "miss": 0
 },
 "OpenTMS-Incident36902290027": {
@@ -51,7 +51,7 @@
 "closed": 0,
 "msg": "Between Alma Placer Sand and Gravel (near Alma) and Quandary Drive (near Blue River) from Mile Point 72 to Mile Point 80. Passenger vehicles that are all-wheel ",
 "start": "2612120410",
-"last": "2612141909",
+"last": "2612141940",
 "miss": 0
 },
 "OpenTMS-Incident36950103538": {
@@ -62,7 +62,7 @@
 "closed": 0,
 "msg": "Between Montezuma Road and I-70; Loveland Pass (1 to 10 miles east of the Keystone area) from Mile Point 220 to Mile Point 229. Commercial Motor Vehicles (CMV) ",
 "start": "2612141409",
-"last": "2612141909",
+"last": "2612141940",
 "miss": 0
 },
 "OpenTMS-Incident36950538465": {
@@ -73,7 +73,7 @@
 "closed": 0,
 "msg": "Between Exit 203: East Frisco (Silverthorne) and Exit 221: Bakerville (4 miles west of the Silver Plume area) from Mile Point 205 to Mile Point 221. Passenger v",
 "start": "2612141439",
-"last": "2612141909",
+"last": "2612141940",
 "miss": 0
 },
 "OpenTMS-Incident36953507410": {
@@ -84,7 +84,7 @@
 "closed": 1,
 "msg": "Between JW Drive (El Jebel) and Crystal Springs Road (near Mulford) from Mile Point 18 to Mile Point 15. Road closed expect delays due to a crash. See map for d",
 "start": "2612141840",
-"last": "2612141909",
+"last": "2612141940",
 "miss": 0
 },
 "OpenTMS-Incident36954186067": {
@@ -96,6 +96,6 @@
 "msg": "Between Kemry Lane and County Road 14A (3 to 18 miles east of the Steamboat Springs area) from Mile Point 139 to Mile Point 154. Passenger vehicles that are all",
 "start": "2612141909",
 "last": "2612141909",
-"miss": 0
+"miss": 1
 }
 }
