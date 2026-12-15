@@ -211,14 +211,14 @@ date,resort,new_in,base_in,season_in,lifts_open,lifts_total,runs_open,runs_total
 261215,aspenhighlands,3,33,67,4,5,91,117,82
 261215,aspenmountain,1,23,57,5,6,39,104,46
 261215,beavercreek,2,20,57,0,25,33,182,18
-261215,breckenridge,0,18,43,0,35,38,226,17
+261215,breckenridge,0,18,43,9,35,38,226,17
 261215,buttermilk,0,19,33,5,5,36,44,87
 261215,copper,2,22,44,13,23,28,162,14
 261215,crestedbutte,1,29,58,0,15,24,168,14
 261215,echomountain,0,3,28,,3,,7,
 261215,eldora,1,21,20,8,10,15,63,24
 261215,hesperus,0,2,15,,,,,
-261215,howelsenhill,0,12,6,2,3,,19,67
+261215,howelsenhill,0,12,4,2,3,,19,67
 261215,keystone,5,18,62,0,21,31,144,22
 261215,loveland,3,19,35,5,10,11,94,9
 261215,monarch,1,25,55,7,9,61,80,76
