@@ -7,7 +7,7 @@
 "closed": 0,
 "msg": "Between Montezuma Road and I-70; Loveland Pass (1 to 10 miles east of the Keystone area) from Mile Point 220 to Mile Point 229. Passenger vehicles that are all-",
 "start": "2612091013",
-"last": "2612151539",
+"last": "2612151609",
 "miss": 0
 },
 "OpenTMS-Incident36902290027": {
@@ -18,7 +18,7 @@
 "closed": 0,
 "msg": "Between Alma Placer Sand and Gravel (near Alma) and Quandary Drive (near Blue River) from Mile Point 72 to Mile Point 80. Passenger vehicles that are all-wheel ",
 "start": "2612120410",
-"last": "2612151539",
+"last": "2612151609",
 "miss": 0
 },
 "OpenTMS-Incident36950103538": {
@@ -29,7 +29,7 @@
 "closed": 0,
 "msg": "Between Montezuma Road and I-70; Loveland Pass (1 to 10 miles east of the Keystone area) from Mile Point 220 to Mile Point 229. Commercial Motor Vehicles (CMV) ",
 "start": "2612141409",
-"last": "2612151539",
+"last": "2612151609",
 "miss": 0
 },
 "OpenTMS-Incident36962281167": {
@@ -40,7 +40,7 @@
 "closed": 0,
 "msg": "Between Exit 176: Vail (Vail) and Exit 190: Vail Pass Summit (near Copper Mountain) from Mile Point 178 to Mile Point 190. Passenger vehicles that are all-wheel",
 "start": "2612150539",
-"last": "2612151539",
+"last": "2612151609",
 "miss": 0
 },
 "OpenTMS-Event36916424761": {
@@ -51,7 +51,7 @@
 "closed": 0,
 "msg": "Between Exit 243: Hidden Valley (near Central City) and Exit 248: Beaver Brook/Floyd Hill (Floyd Hill) from Mile Point 243.5 to Mile Point 244.5. Right lane clo",
 "start": "2612150710",
-"last": "2612151539",
+"last": "2612151609",
 "miss": 0
 },
 "OpenTMS-Incident36969818439": {
@@ -63,7 +63,7 @@
 "msg": "Between CO 119 and US 40; US 6 (near Floyd Hill) at Mile Point 258. Crash expect delays. There is alternating traffic. Comment: WB lane is blcoked due to a cras",
 "start": "2612151440",
 "last": "2612151539",
-"miss": 0
+"miss": 1
 },
 "OpenTMS-Incident36970057733": {
 "road": "US 6",
@@ -74,6 +74,6 @@
 "msg": "Between I-70; US 6 and US 40; US 6 (near Floyd Hill) at Mile Point 257.5. Safety closure. There is alternating traffic. Slower speeds are advised. Comment: Safe",
 "start": "2612151517",
 "last": "2612151539",
-"miss": 0
+"miss": 1
 }
 }
