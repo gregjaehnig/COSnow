@@ -133,3 +133,4 @@ first_seen,last_seen,road,dir,mile,type,full_closure,message
 2612150410,2612150940,US 24,east,165,Chain Law Code 18,0,Between Camp Hale Pond (7 miles east of the Red Cliff area) and County Road 21 (3 miles west of the Leadville North area) from Mile Point 161 to Mile Point 169.
 2612150156,2612151009,US 40,east,149,Traction Law Code 15,0,Between Kemry Lane and Howard Colburn (3 to 23 miles east of the Steamboat Springs area) from Mile Point 139 to Mile Point 159. Passenger vehicles that are all-
 2612150156,2612151040,US 40,east,146.5,Chain Law Code 18,0,Between Kemry Lane and County Road 14A (3 to 18 miles east of the Steamboat Springs area) from Mile Point 139 to Mile Point 154. Commercial Motor Vehicles (CMV)
+2612150156,2612151110,CO 9,south,76,Chain Law Code 18 Lifted,0,Between Quandary Drive (near Blue River) and Alma Placer Sand and Gravel (near Alma) from Mile Point 80 to Mile Point 72. Chain law is lifted for all Commercial
