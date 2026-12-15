@@ -124,3 +124,6 @@ first_seen,last_seen,road,dir,mile,type,full_closure,message
 2612150156,2612150510,I-70,east,184,Chain Law Code 18,0,Between Exit 176: Vail (Vail) and Exit 190: Vail Pass Summit (near Copper Mountain) from Mile Point 178 to Mile Point 190. Commercial Motor Vehicles (CMV) must 
 2612150410,2612150539,I-70,east,243.2,Planned road construction,0,Between I-70 Business (Idaho Springs) and Exit 244: US 6 (near Central City) from Mile Point 243 to Mile Point 243.5. Left lane closed due to road construction.
 2612150740,2612150809,I-70,east,244,Safety Closure,1,Between Exit 243: Hidden Valley and Exit 244: US 6 (near Floyd Hill) at Mile Point 244. Road closed expect delays due to safety concerns. Comment: Due to sun gl
+2612150156,2612150839,I-70,west,218,Chain Law Code 18,0,Between Exit 221: Bakerville (4 miles west of the Silver Plume area) and CO 9 (8 miles east of the Dillon area) from Mile Point 221 to Mile Point 215. Commercia
+2612150156,2612150839,I-70,east,209,Chain Law Code 18,0,Between Exit 203: East Frisco (Silverthorne) and Exit 216: US 6; Loveland Pass (6 miles east of the Dillon area) from Mile Point 205 to Mile Point 213. Commerci
+2612150809,2612150839,US 6,east,223,2 Vehicle Crash,1,Between Mile Point 222 and I-70; Loveland Pass (4 miles east of the Keystone area) at Mile Point 223. Crash expect delays. There is alternating traffic.

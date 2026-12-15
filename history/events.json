@@ -4238,5 +4238,29 @@
 "kind": "trail",
 "item": "Teaser Park",
 "diff": "p"
+},
+{
+"t": "2026-12-15T09:40:10.051224-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Splain's Gulch",
+"diff": "g"
+},
+{
+"t": "2026-12-15T09:40:10.051224-07:00",
+"resort": "loveland",
+"rname": "Loveland",
+"kind": "trail",
+"item": "Waterfall",
+"diff": "b"
+},
+{
+"t": "2026-12-15T09:40:10.051224-07:00",
+"resort": "loveland",
+"rname": "Loveland",
+"kind": "trail",
+"item": "Nix Nox",
+"diff": "b"
 }
 ]
