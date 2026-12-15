@@ -120,3 +120,5 @@ first_seen,last_seen,road,dir,mile,type,full_closure,message
 2612112131,2612141940,US 40,west,152.8,Chain Law Code 18,0,Between County Road 20 and Howard Colburn (10 to 23 miles east of the Steamboat Springs area) from Mile Point 146.5 to Mile Point 159. Commercial Motor Vehicles
 2612141840,2612141940,CO 82,west,16.5,1 Vehicle Crash,1,Between JW Drive (El Jebel) and Crystal Springs Road (near Mulford) from Mile Point 18 to Mile Point 15. Road closed expect delays due to a crash. See map for d
 2612150156,2612150440,I-70,east,245.2,Planned road construction,1,Between Exit 243: Hidden Valley and Exit 248: Beaver Brook/Floyd Hill (near Floyd Hill) from Mile Point 244 to Mile Point 246.5. Road closed due to road constru
+2612150156,2612150510,I-70,east,184,Traction Law Code 15,0,Between Exit 176: Vail (Vail) and Exit 190: Vail Pass Summit (near Copper Mountain) from Mile Point 178 to Mile Point 190. Passenger vehicles that are all-wheel
+2612150156,2612150510,I-70,east,184,Chain Law Code 18,0,Between Exit 176: Vail (Vail) and Exit 190: Vail Pass Summit (near Copper Mountain) from Mile Point 178 to Mile Point 190. Commercial Motor Vehicles (CMV) must 
