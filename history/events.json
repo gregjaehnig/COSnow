@@ -4134,5 +4134,85 @@
 "kind": "lift",
 "item": "Painter Boy Lift",
 "diff": null
+},
+{
+"t": "2026-12-15T07:10:16.560208-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "lift",
+"item": "Wrangler",
+"diff": null
+},
+{
+"t": "2026-12-15T07:10:16.560208-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Boulevard",
+"diff": "g"
+},
+{
+"t": "2026-12-15T07:10:16.560208-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Jess' Cut-Off",
+"diff": "b"
+},
+{
+"t": "2026-12-15T07:10:16.560208-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Short Cut",
+"diff": "g"
+},
+{
+"t": "2026-12-15T07:10:16.560208-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Sitz",
+"diff": "b"
+},
+{
+"t": "2026-12-15T07:10:16.560208-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Sitzback",
+"diff": "g"
+},
+{
+"t": "2026-12-15T07:10:16.560208-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Skidaddle",
+"diff": "b"
+},
+{
+"t": "2026-12-15T07:10:16.560208-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Stampede",
+"diff": "g"
+},
+{
+"t": "2026-12-15T07:10:16.560208-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Vogue",
+"diff": "b"
+},
+{
+"t": "2026-12-15T07:10:16.560208-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Lil' Rodeo Park",
+"diff": "p"
 }
 ]
