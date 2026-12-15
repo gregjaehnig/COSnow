@@ -4310,5 +4310,13 @@
 "kind": "trail",
 "item": "Liberty",
 "diff": "b"
+},
+{
+"t": "2026-12-15T13:40:03.690422-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Baby Powder",
+"diff": "b"
 }
 ]
