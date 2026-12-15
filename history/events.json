@@ -4262,5 +4262,21 @@
 "kind": "trail",
 "item": "Nix Nox",
 "diff": "b"
+},
+{
+"t": "2026-12-15T10:09:40.163706-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Mock Turtle",
+"diff": "g"
+},
+{
+"t": "2026-12-15T10:09:40.163706-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Rendezvous",
+"diff": "b"
 }
 ]
