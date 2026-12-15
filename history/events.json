@@ -4334,5 +4334,21 @@
 "kind": "trail",
 "item": "Woodwinds",
 "diff": "g"
+},
+{
+"t": "2026-12-15T15:39:35.489458-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "lift",
+"item": "Riva Bahn Express #6",
+"diff": null
+},
+{
+"t": "2026-12-15T15:39:35.489458-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "lift",
+"item": "Sourdough Express #14",
+"diff": null
 }
 ]
