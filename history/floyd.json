@@ -1,5 +1,12 @@
 {
- "changes": [],
+ "changes": [
+  {
+   "date": "2026-12-15",
+   "kind": "update",
+   "text": "New weekly update from CDOT: I-70 Floyd Hill Project Update Week of Dec. 13, 2026",
+   "url": "https://www.codot.gov/projects/i70floydhill/newsletter-links/i-70-floyd-hill-project-update-week-of-dec-13-2026"
+  }
+ ],
  "sat": [
   {
    "date": "2023-07-15",
@@ -66,6 +73,10 @@
  "cost": "In 2020, the estimated Project cost was $700 million based on a preliminary conceptual design. As design progressed toward final, more Project details became known. Since 2020, the transportation industry faced cost pressures such as rising construction and material costs, which directly impacted the I-70 Floyd Hill Project. The 2025 cost to deliver the Project as scoped is now $905 million.",
  "updates": [
   {
+   "url": "https://www.codot.gov/projects/i70floydhill/newsletter-links/i-70-floyd-hill-project-update-week-of-dec-13-2026",
+   "title": "I-70 Floyd Hill Project Update Week of Dec. 13, 2026"
+  },
+  {
    "url": "https://www.codot.gov/projects/i70floydhill/newsletter-links/i-70-floyd-hill-project-update-week-of-dec-6-2026",
    "title": "I-70 Floyd Hill Project Update Week of Dec. 6, 2026"
   },
@@ -80,11 +91,7 @@
   {
    "url": "https://www.codot.gov/projects/i70floydhill/newsletter-links/i-70-floyd-hill-project-update-week-of-nov-15-2026",
    "title": "I-70 Floyd Hill Project Update Week of Nov. 15, 2026"
-  },
-  {
-   "url": "https://www.codot.gov/projects/i70floydhill/newsletter-links/i-70-floyd-hill-project-update-week-of-nov-8-2026",
-   "title": "I-70 Floyd Hill Project Update Week of Nov. 8, 2026"
   }
  ],
- "checked": "2026-12-14"
+ "checked": "2026-12-15"
 }
