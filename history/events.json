@@ -4422,5 +4422,101 @@
 "kind": "trail",
 "item": "Kit",
 "diff": "b"
+},
+{
+"t": "2026-12-16T06:39:39.856062-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Riva Catwalk",
+"diff": "b"
+},
+{
+"t": "2026-12-16T06:39:39.856062-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Ruder's - Lower",
+"diff": "b"
+},
+{
+"t": "2026-12-16T06:39:39.856062-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Ruder's - Upper",
+"diff": "b"
+},
+{
+"t": "2026-12-16T06:39:39.856062-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Klickity Klack",
+"diff": "k"
+},
+{
+"t": "2026-12-16T06:39:39.856062-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Northface Catwalk",
+"diff": "g"
+},
+{
+"t": "2026-12-16T06:39:39.856062-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Prima - Lower",
+"diff": "b"
+},
+{
+"t": "2026-12-16T06:39:39.856062-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Boomer",
+"diff": "g"
+},
+{
+"t": "2026-12-16T06:39:39.856062-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Sourdough",
+"diff": "g"
+},
+{
+"t": "2026-12-16T06:39:39.856062-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Sourdough - Lower",
+"diff": "g"
+},
+{
+"t": "2026-12-16T06:39:39.856062-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Tin Pants",
+"diff": "g"
+},
+{
+"t": "2026-12-16T06:39:39.856062-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Log Chute",
+"diff": "k"
+},
+{
+"t": "2026-12-16T06:39:39.856062-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Riva Ridge - Lower",
+"diff": "b"
 }
 ]
