@@ -4414,5 +4414,13 @@
 "kind": "trail",
 "item": "High Point Bypass",
 "diff": "g"
+},
+{
+"t": "2026-12-16T06:10:06.686489-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Kit",
+"diff": "b"
 }
 ]
