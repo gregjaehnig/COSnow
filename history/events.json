@@ -4678,5 +4678,13 @@
 "kind": "trail",
 "item": "White Kitchen",
 "diff": "k"
+},
+{
+"t": "2026-12-16T14:09:39.557670-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Sunshine Lift Line Lower",
+"diff": "b"
 }
 ]
