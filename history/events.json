@@ -4526,5 +4526,29 @@
 "kind": "trail",
 "item": "Whiskey Jack",
 "diff": "b"
+},
+{
+"t": "2026-12-16T07:39:40.733453-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Brisk Walk",
+"diff": "g"
+},
+{
+"t": "2026-12-16T07:39:40.733453-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Brisk Walk - Lower",
+"diff": "g"
+},
+{
+"t": "2026-12-16T07:39:40.733453-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Brisk Walk - Upper",
+"diff": "g"
 }
 ]
