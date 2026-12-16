@@ -7,7 +7,7 @@
 "closed": 0,
 "msg": "Between Montezuma Road and I-70; Loveland Pass (1 to 10 miles east of the Keystone area) from Mile Point 220 to Mile Point 229. Passenger vehicles that are all-",
 "start": "2612091013",
-"last": "2612161439",
+"last": "2612161510",
 "miss": 0
 },
 "OpenTMS-Incident36902290027": {
@@ -18,30 +18,8 @@
 "closed": 0,
 "msg": "Between Alma Placer Sand and Gravel (near Alma) and Quandary Drive (near Blue River) from Mile Point 72 to Mile Point 80. Passenger vehicles that are all-wheel ",
 "start": "2612120410",
-"last": "2612161439",
+"last": "2612161510",
 "miss": 0
-},
-"OpenTMS-Incident36950103538": {
-"road": "US 6",
-"dir": "east",
-"mp": 224.5,
-"type": "Chain Law Code 18",
-"closed": 0,
-"msg": "Between Montezuma Road and I-70; Loveland Pass (1 to 10 miles east of the Keystone area) from Mile Point 220 to Mile Point 229. Commercial Motor Vehicles (CMV) ",
-"start": "2612141409",
-"last": "2612161409",
-"miss": 1
-},
-"OpenTMS-Incident36975209400": {
-"road": "CO 9",
-"dir": "south",
-"mp": 76.0,
-"type": "Chain Law Code 18",
-"closed": 0,
-"msg": "Between Quandary Drive (near Blue River) and Alma Placer Sand and Gravel (near Alma) from Mile Point 80 to Mile Point 72. Commercial Motor Vehicles (CMV) must h",
-"start": "2612152213",
-"last": "2612161409",
-"miss": 1
 },
 "OpenTMS-Incident36979118601": {
 "road": "US 285",
@@ -51,7 +29,7 @@
 "closed": 0,
 "msg": "Between Forest Service Road 56 (19 miles north of the Fairplay area) and Frontage Road (21 miles south of the Aspen Park area) from Mile Point 203 to Mile Point",
 "start": "2612160409",
-"last": "2612161439",
+"last": "2612161510",
 "miss": 0
 },
 "OpenTMS-Incident36976127013": {
@@ -62,7 +40,7 @@
 "closed": 0,
 "msg": "Between Resolution Creek FS702 (6 miles east of the Red Cliff area) and Tennessee Creek Road (2 miles west of the Leadville North area) from Mile Point 160 to M",
 "start": "2612160409",
-"last": "2612161439",
+"last": "2612161510",
 "miss": 0
 },
 "OpenTMS-Incident36976100193": {
@@ -73,7 +51,7 @@
 "closed": 0,
 "msg": "Between Resolution Creek FS702 (6 miles east of the Red Cliff area) and Tennessee Creek Road (2 miles west of the Leadville North area) from Mile Point 160 to M",
 "start": "2612160409",
-"last": "2612161439",
+"last": "2612161510",
 "miss": 0
 },
 "OpenTMS-Incident36980921453": {
@@ -85,7 +63,7 @@
 "msg": "Between US 24 (near Leadville) and I-70 (Copper Mountain) from Mile Point 0 to Mile Point 22. Commercial Motor Vehicles (CMV) must have chains or approved alter",
 "start": "2612160439",
 "last": "2612161439",
-"miss": 0
+"miss": 1
 },
 "OpenTMS-Incident36980901089": {
 "road": "CO 91",
@@ -95,7 +73,7 @@
 "closed": 0,
 "msg": "Between US 24 (near Leadville) and I-70 (Copper Mountain) from Mile Point 0 to Mile Point 22. Passenger vehicles that are all-wheel drive (AWD) or four-wheel dr",
 "start": "2612160439",
-"last": "2612161439",
+"last": "2612161510",
 "miss": 0
 },
 "OpenTMS-Event36916425739": {
@@ -106,7 +84,7 @@
 "closed": 0,
 "msg": "Between Exit 243: Hidden Valley (near Central City) and Exit 248: Beaver Brook/Floyd Hill (Floyd Hill) from Mile Point 243.5 to Mile Point 244.5. The right lane",
 "start": "2612160710",
-"last": "2612161439",
+"last": "2612161510",
 "miss": 0
 },
 "OpenTMS-Event36916429435": {
@@ -118,6 +96,17 @@
 "msg": "Between Exit 248: Beaver Brook/Floyd Hill and Exit 243: Hidden Valley (near Floyd Hill) from Mile Point 244.5 to Mile Point 244. Road construction. Until today ",
 "start": "2612160910",
 "last": "2612161439",
+"miss": 1
+},
+"OpenTMS-Incident36989194854": {
+"road": "I-70",
+"dir": "east",
+"mp": 206.0,
+"type": "Disabled Vehicle",
+"closed": 0,
+"msg": "Between CO 9 and Exit 216: US 6; Loveland Pass (near Dillon) at Mile Point 206. The right lane is closed due to a stalled vehicle.",
+"start": "2612161510",
+"last": "2612161510",
 "miss": 0
 }
 }
