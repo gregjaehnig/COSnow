@@ -153,3 +153,5 @@ first_seen,last_seen,road,dir,mile,type,full_closure,message
 2612160409,2612160710,US 285,north,239.5,Traction Law Code 15 Lifted,0,Between Pine Valley Road (7 miles south of the Aspen Park area) and C-470 (Dakota Ridge) from Mile Point 229 to Mile Point 250. Traction law is lifted for all p
 2612160439,2612160739,US 6,east,225.5,Safety Closure,1,Between Mile Point 222 and I-70; Loveland Pass (3 to 10 miles east of the Keystone area) from Mile Point 222 to Mile Point 229. Road closed expect delays due to
 2612160639,2612160810,I-70,west,218,Chain Law Code 18,0,Between Exit 221: Bakerville (4 miles west of the Silver Plume area) and CO 9 (8 miles east of the Dillon area) from Mile Point 221 to Mile Point 215. Commercia
+2612160409,2612160839,US 285,north,209,Chain Law Code 18 Lifted,0,Between Forest Service Road 56 (19 miles north of the Fairplay area) and Frontage Road (21 miles south of the Aspen Park area) from Mile Point 203 to Mile Point
+2612160810,2612160839,I-70,east,244,Safety Closure,1,Between Exit 243: Hidden Valley and Exit 244: US 6 (near Floyd Hill) at Mile Point 244. Road closed expect delays due to safety concerns. Comment: Due to sun gl

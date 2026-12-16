@@ -4550,5 +4550,29 @@
 "kind": "trail",
 "item": "Brisk Walk - Upper",
 "diff": "g"
+},
+{
+"t": "2026-12-16T09:39:37.805753-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Memory Lane",
+"diff": "b"
+},
+{
+"t": "2026-12-16T09:39:37.805753-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "El's Wood",
+"diff": "k"
+},
+{
+"t": "2026-12-16T09:39:37.805753-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Jug's Hill",
+"diff": "k"
 }
 ]
