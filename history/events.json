@@ -4574,5 +4574,77 @@
 "kind": "trail",
 "item": "Jug's Hill",
 "diff": "k"
+},
+{
+"t": "2026-12-16T12:09:43.575902-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "lift",
+"item": "Hi-Lonesome Express",
+"diff": null
+},
+{
+"t": "2026-12-16T12:09:43.575902-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Be One",
+"diff": "k"
+},
+{
+"t": "2026-12-16T12:09:43.575902-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Bear Hollow Road",
+"diff": "k"
+},
+{
+"t": "2026-12-16T12:09:43.575902-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Hines Sight",
+"diff": "k"
+},
+{
+"t": "2026-12-16T12:09:43.575902-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Middle Fork",
+"diff": "k"
+},
+{
+"t": "2026-12-16T12:09:43.575902-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "North Fork",
+"diff": "k"
+},
+{
+"t": "2026-12-16T12:09:43.575902-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Northwoods",
+"diff": "k"
+},
+{
+"t": "2026-12-16T12:09:43.575902-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "OZone",
+"diff": "k"
+},
+{
+"t": "2026-12-16T12:09:43.575902-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "South Fork",
+"diff": "k"
 }
 ]
