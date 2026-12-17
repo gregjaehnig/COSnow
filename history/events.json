@@ -4830,5 +4830,13 @@
 "kind": "trail",
 "item": "Lower Chisholm Trail",
 "diff": "g"
+},
+{
+"t": "2026-12-17T07:10:37.089920-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Starfire",
+"diff": "k"
 }
 ]
