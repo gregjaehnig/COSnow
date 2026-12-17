@@ -4742,5 +4742,93 @@
 "kind": "trail",
 "item": "Triple Treat",
 "diff": "k"
+},
+{
+"t": "2026-12-17T05:39:47.113321-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Butchs Breezeway",
+"diff": "b"
+},
+{
+"t": "2026-12-17T05:39:47.113321-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Dilly Dally Alley",
+"diff": "b"
+},
+{
+"t": "2026-12-17T05:39:47.113321-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "High Lonesome Trail",
+"diff": "g"
+},
+{
+"t": "2026-12-17T05:39:47.113321-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Hobo Alley",
+"diff": "g"
+},
+{
+"t": "2026-12-17T05:39:47.113321-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Hook Up",
+"diff": "g"
+},
+{
+"t": "2026-12-17T05:39:47.113321-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Jabberwocky",
+"diff": "b"
+},
+{
+"t": "2026-12-17T05:39:47.113321-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Lonesome Whistle Lower",
+"diff": "b"
+},
+{
+"t": "2026-12-17T05:39:47.113321-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Lonesome Whistle Upper",
+"diff": "g"
+},
+{
+"t": "2026-12-17T05:39:47.113321-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Ski Papa",
+"diff": "g"
+},
+{
+"t": "2026-12-17T05:39:47.113321-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Switchyard",
+"diff": "g"
+},
+{
+"t": "2026-12-17T05:39:47.113321-07:00",
+"resort": "arapahoebasin",
+"rname": "Arapahoe Basin",
+"kind": "trail",
+"item": "Lower Chisholm Trail",
+"diff": "g"
 }
 ]
