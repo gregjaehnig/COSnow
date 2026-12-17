@@ -186,3 +186,6 @@ first_seen,last_seen,road,dir,mile,type,full_closure,message
 2612120410,2612170940,CO 9,north,76,Traction Law Code 15 Lifted,0,Between Alma Placer Sand and Gravel (near Alma) and Quandary Drive (near Blue River) from Mile Point 72 to Mile Point 80. Traction law is lifted for all passeng
 2612170910,2612170940,I-70,west,198.5,2 Vehicle Crash,0,Between Exit 201: Frisco (1 mile west of the Frisco area) and Exit 198: Officers Gulch (2 miles east of the Copper Mountain area) from Mile Point 199 to Mile Po
 2612171309,2612171309,I-70,west,226,Disabled Vehicle,0,Between Exit 228: Georgetown and Exit 226: Silver Plume (Silver Plume) at Mile Point 226. Stalled vehicle.
+2612160409,2612171430,US 24,east,165,Traction Law Code 15,0,Between Resolution Creek FS702 (6 miles east of the Red Cliff area) and Tennessee Creek Road (2 miles west of the Leadville North area) from Mile Point 160 to M
+2612160439,2612171430,CO 91,north,11,Traction Law Code 15,0,Between US 24 (near Leadville) and I-70 (Copper Mountain) from Mile Point 0 to Mile Point 22. Passenger vehicles that are all-wheel drive (AWD) or four-wheel dr
+2612170910,2612171430,I-70,west,244.2,Planned road construction,0,Between Exit 248: Beaver Brook/Floyd Hill and Exit 243: Hidden Valley (near Floyd Hill) from Mile Point 244.5 to Mile Point 244. Road construction. Until today 
