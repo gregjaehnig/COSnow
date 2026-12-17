@@ -4910,5 +4910,109 @@
 "kind": "trail",
 "item": "Oops",
 "diff": "k"
+},
+{
+"t": "2026-12-17T13:09:46.050737-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Club Walk",
+"diff": "g"
+},
+{
+"t": "2026-12-17T13:09:46.050737-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Faro Glade",
+"diff": "k"
+},
+{
+"t": "2026-12-17T13:09:46.050737-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Ouzo",
+"diff": "k"
+},
+{
+"t": "2026-12-17T13:09:46.050737-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Ouzo - Lower",
+"diff": "k"
+},
+{
+"t": "2026-12-17T13:09:46.050737-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Ouzo Glade",
+"diff": "k"
+},
+{
+"t": "2026-12-17T13:09:46.050737-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Kubler",
+"diff": "g"
+},
+{
+"t": "2026-12-17T13:09:46.050737-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Mineral Point",
+"diff": "g"
+},
+{
+"t": "2026-12-17T13:09:46.050737-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Poverty Gulch",
+"diff": "g"
+},
+{
+"t": "2026-12-17T13:09:46.050737-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Rollercoaster",
+"diff": "g"
+},
+{
+"t": "2026-12-17T13:09:46.050737-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Lower Smith Hill",
+"diff": "b"
+},
+{
+"t": "2026-12-17T13:09:46.050737-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Tulsa",
+"diff": "b"
+},
+{
+"t": "2026-12-17T13:09:46.050737-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Upper Smith Hill",
+"diff": "b"
+},
+{
+"t": "2026-12-17T13:09:46.050737-07:00",
+"resort": "eldora",
+"rname": "Eldora",
+"kind": "trail",
+"item": "Corona",
+"diff": "k"
 }
 ]

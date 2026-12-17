@@ -446,7 +446,14 @@
 "Silver Queen Road",
 "Triangle",
 "Ruby Access",
-"Splain's Gulch"
+"Splain's Gulch",
+"Kubler",
+"Mineral Point",
+"Poverty Gulch",
+"Rollercoaster",
+"Lower Smith Hill",
+"Tulsa",
+"Upper Smith Hill"
 ]
 },
 "eldora": {
@@ -475,7 +482,8 @@
 "Ryder's",
 "Lower Around the Horn",
 "Upper Around the Horn",
-"Wayback"
+"Wayback",
+"Corona"
 ]
 },
 "keystone": {
@@ -990,7 +998,12 @@
 "Whiskey Jack",
 "Brisk Walk",
 "Brisk Walk - Lower",
-"Brisk Walk - Upper"
+"Brisk Walk - Upper",
+"Club Walk",
+"Faro Glade",
+"Ouzo",
+"Ouzo - Lower",
+"Ouzo Glade"
 ]
 },
 "winterpark": {
