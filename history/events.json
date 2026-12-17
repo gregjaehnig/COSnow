@@ -4838,5 +4838,53 @@
 "kind": "trail",
 "item": "Starfire",
 "diff": "k"
+},
+{
+"t": "2026-12-17T11:39:48.758260-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "lift",
+"item": "Lionshead Magic Carpet #34",
+"diff": null
+},
+{
+"t": "2026-12-17T11:39:48.758260-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Ida Belle",
+"diff": "k"
+},
+{
+"t": "2026-12-17T11:39:48.758260-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Gentleman's Ridge",
+"diff": "k"
+},
+{
+"t": "2026-12-17T11:39:48.758260-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Glade #1",
+"diff": "k"
+},
+{
+"t": "2026-12-17T11:39:48.758260-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Glade #2",
+"diff": "k"
+},
+{
+"t": "2026-12-17T11:39:48.758260-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Glade #3",
+"diff": "k"
 }
 ]
