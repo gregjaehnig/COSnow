@@ -5014,5 +5014,13 @@
 "kind": "trail",
 "item": "Corona",
 "diff": "k"
+},
+{
+"t": "2026-12-17T13:39:41.874941-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Ballhooter",
+"diff": "b"
 }
 ]
