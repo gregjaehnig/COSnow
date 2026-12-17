@@ -4894,5 +4894,21 @@
 "kind": "trail",
 "item": "Kaboom",
 "diff": "k"
+},
+{
+"t": "2026-12-17T12:40:04.575998-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Heavenly Daze",
+"diff": "b"
+},
+{
+"t": "2026-12-17T12:40:04.575998-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Oops",
+"diff": "k"
 }
 ]
