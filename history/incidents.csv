@@ -183,3 +183,5 @@ first_seen,last_seen,road,dir,mile,type,full_closure,message
 2612170409,2612170539,I-70,east,243.2,Planned road construction,0,Between I-70 Business (Idaho Springs) and Exit 244: US 6 (near Central City) from Mile Point 243 to Mile Point 243.5. Left lane closed due to road construction.
 2612170409,2612170539,I-70,west,242.5,Planned road construction,0,Between Exit 243: Hidden Valley and I-70 Business (Idaho Springs) from Mile Point 243 to Mile Point 242. Right lane closed due to road construction. Starting to
 2612170740,2612170740,I-70,east,244,Safety Closure,1,Between Exit 243: Hidden Valley and Exit 244: US 6 (near Floyd Hill) at Mile Point 244. Road closed expect delays due to safety concerns.
+2612120410,2612170940,CO 9,north,76,Traction Law Code 15 Lifted,0,Between Alma Placer Sand and Gravel (near Alma) and Quandary Drive (near Blue River) from Mile Point 72 to Mile Point 80. Traction law is lifted for all passeng
+2612170910,2612170940,I-70,west,198.5,2 Vehicle Crash,0,Between Exit 201: Frisco (1 mile west of the Frisco area) and Exit 198: Officers Gulch (2 miles east of the Copper Mountain area) from Mile Point 199 to Mile Po
