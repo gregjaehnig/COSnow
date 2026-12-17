@@ -5054,5 +5054,13 @@
 "kind": "trail",
 "item": "Bouncer (U)",
 "diff": "b"
+},
+{
+"t": "2026-12-17T16:40:15.893515-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Ruby Steep",
+"diff": "b"
 }
 ]
