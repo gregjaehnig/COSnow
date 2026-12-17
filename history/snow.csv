@@ -269,14 +269,14 @@ date,resort,new_in,base_in,season_in,lifts_open,lifts_total,runs_open,runs_total
 261217,crestedbutte,0,30,59,0,15,25,168,15
 261217,echomountain,0,3,29,,3,,7,
 261217,eldora,0,20,23,8,10,15,63,24
-261217,hesperus,,2,15,,,,,
+261217,hesperus,0,2,15,,,,,
 261217,howelsenhill,0,12,4,2,3,,19,67
 261217,keystone,0,18,64,0,21,36,144,25
 261217,loveland,0,20,37,5,10,13,94,10
 261217,monarch,0,24,57,6,9,61,80,76
 261217,powderhorn,0,21,46,1,5,5,54,9
 261217,purgatory,0,24,48,9,12,84,114,74
-261217,silverton,,22,120,,1,,69,
+261217,silverton,0,22,120,,1,,69,
 261217,skicooper,0,9,55,4,5,41,64,64
 261217,snowmass,0,29,72,8,20,36,98,26
 261217,steamboat,3,22,54,13,23,41,184,15
