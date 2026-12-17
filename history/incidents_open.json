@@ -7,7 +7,7 @@
 "closed": 0,
 "msg": "Between Montezuma Road and I-70; Loveland Pass (1 to 10 miles east of the Keystone area) from Mile Point 220 to Mile Point 229. Passenger vehicles that are all-",
 "start": "2612091013",
-"last": "2612170810",
+"last": "2612170841",
 "miss": 0
 },
 "OpenTMS-Incident36902290027": {
@@ -18,7 +18,7 @@
 "closed": 0,
 "msg": "Between Alma Placer Sand and Gravel (near Alma) and Quandary Drive (near Blue River) from Mile Point 72 to Mile Point 80. Traction law is lifted for all passeng",
 "start": "2612120410",
-"last": "2612170810",
+"last": "2612170841",
 "miss": 0
 },
 "OpenTMS-Incident36976100193": {
@@ -29,7 +29,7 @@
 "closed": 0,
 "msg": "Between Resolution Creek FS702 (6 miles east of the Red Cliff area) and Tennessee Creek Road (2 miles west of the Leadville North area) from Mile Point 160 to M",
 "start": "2612160409",
-"last": "2612170810",
+"last": "2612170841",
 "miss": 0
 },
 "OpenTMS-Incident36980901089": {
@@ -40,7 +40,7 @@
 "closed": 0,
 "msg": "Between US 24 (near Leadville) and I-70 (Copper Mountain) from Mile Point 0 to Mile Point 22. Passenger vehicles that are all-wheel drive (AWD) or four-wheel dr",
 "start": "2612160439",
-"last": "2612170810",
+"last": "2612170841",
 "miss": 0
 },
 "OpenTMS-Event36916426635": {
@@ -51,18 +51,7 @@
 "closed": 0,
 "msg": "Between Exit 243: Hidden Valley (near Central City) and Exit 248: Beaver Brook/Floyd Hill (Floyd Hill) from Mile Point 243.5 to Mile Point 244.5. Right lane clo",
 "start": "2612170710",
-"last": "2612170810",
+"last": "2612170841",
 "miss": 0
-},
-"OpenTMS-Incident37002515666": {
-"road": "I-70",
-"dir": "east",
-"mp": 244.0,
-"type": "Safety Closure",
-"closed": 1,
-"msg": "Between Exit 243: Hidden Valley and Exit 244: US 6 (near Floyd Hill) at Mile Point 244. Road closed expect delays due to safety concerns.",
-"start": "2612170740",
-"last": "2612170740",
-"miss": 1
 }
 }
