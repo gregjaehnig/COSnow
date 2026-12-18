@@ -5,11 +5,14 @@ S=json.load(open('data/status.json')); F=json.load(open('data/fetched.json'))
 W=json.load(open('content/alerts.json')) if os.path.exists('content/alerts.json') else []
 st=json.load(open('history/alerts.json')) if os.path.exists('history/alerts.json') else {}
 norm=lambda s:re.sub(r'[^a-z0-9]+',' ',s.lower()).strip()
+_now=datetime.datetime.fromisoformat(F['at'])
+SEASON=_now.replace(year=_now.year-(_now.month<9),month=9,day=1,hour=0,minute=0,second=0,microsecond=0)   # a ski season runs from September 1
 new=[];banner=[]
 for w in W:
     key=w['resort']+'|'+norm(w['trail']); r=S.get(w['resort']) or {}
     hit=[t for t in r.get('trails',[]) if norm(t['name'])==norm(w['trail'])]
     is_open=any(t['open'] for t in hit)
+    if key in st and datetime.datetime.fromisoformat(st[key]['opened'])<SEASON: del st[key]   # opened in an earlier season: watch for it again
     if is_open and key not in st:
         st[key]=dict(opened=F['at'],label=F['label'],trail=w['trail'],resort=r.get('name',w['resort'])); new.append(st[key])
     if key in st and is_open and not st[key].get('dismissed'):   # dismissed: the owner closed this alert
