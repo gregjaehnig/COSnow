@@ -5150,5 +5150,21 @@
 "kind": "trail",
 "item": "All Smiles",
 "diff": "g"
+},
+{
+"t": "2026-12-18T09:09:38.316296-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Banzai (Lower)",
+"diff": "b"
+},
+{
+"t": "2026-12-18T09:09:38.316296-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Monkshood",
+"diff": "b"
 }
 ]
