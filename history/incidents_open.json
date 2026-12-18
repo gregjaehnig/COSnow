@@ -7,7 +7,7 @@
 "closed": 0,
 "msg": "Between County Road 20 and CO 14 (6 to 21 miles east of the Steamboat Springs area) from Mile Point 141.8 to Mile Point 157.1. Use slower speeds due to snow rem",
 "start": "2612180840",
-"last": "2612181239",
+"last": "2612181309",
 "miss": 0
 },
 "OpenTMS-Incident37022521979": {
@@ -18,7 +18,7 @@
 "closed": 0,
 "msg": "",
 "start": "2612180909",
-"last": "2612181239",
+"last": "2612181309",
 "miss": 0
 },
 "OpenTMS-Event36916429691": {
@@ -29,7 +29,7 @@
 "closed": 0,
 "msg": "Between Exit 248: Beaver Brook/Floyd Hill and Exit 243: Hidden Valley (near Floyd Hill) from Mile Point 244.5 to Mile Point 244. Road construction. Starting tom",
 "start": "2612180909",
-"last": "2612181239",
+"last": "2612181309",
 "miss": 0
 },
 "OpenTMS-Event36916427101": {
@@ -40,18 +40,7 @@
 "closed": 0,
 "msg": "Between Exit 243: Hidden Valley (near Central City) and Exit 248: Beaver Brook/Floyd Hill (Floyd Hill) from Mile Point 243.5 to Mile Point 244.5. Right lane clo",
 "start": "2612180909",
-"last": "2612181239",
+"last": "2612181309",
 "miss": 0
-},
-"OpenTMS-Incident37025162428": {
-"road": "US 285",
-"dir": "north",
-"mp": 193.0,
-"type": "Disabled Vehicle",
-"closed": 0,
-"msg": "Between Elkhorn Road and Packer Road (9 miles north of the Fairplay area) at Mile Point 193. Stalled vehicle.",
-"start": "2612181209",
-"last": "2612181209",
-"miss": 1
 }
 }
