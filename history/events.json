@@ -5126,5 +5126,21 @@
 "kind": "trail",
 "item": "Simba - Upper",
 "diff": "b"
+},
+{
+"t": "2026-12-18T08:09:48.410525-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Safari - West",
+"diff": "b"
+},
+{
+"t": "2026-12-18T08:09:48.410525-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "lift",
+"item": "Cadillac",
+"diff": null
 }
 ]
