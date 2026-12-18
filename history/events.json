@@ -5166,5 +5166,21 @@
 "kind": "trail",
 "item": "Monkshood",
 "diff": "b"
+},
+{
+"t": "2026-12-18T09:40:19.213373-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Alex's Alley (formerly Jacob's ladder)",
+"diff": "p"
+},
+{
+"t": "2026-12-18T09:40:19.213373-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Uncle Chucks Glades",
+"diff": "p"
 }
 ]
