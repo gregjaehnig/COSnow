@@ -293,11 +293,11 @@ date,resort,new_in,base_in,season_in,lifts_open,lifts_total,runs_open,runs_total
 261218,buttermilk,0,19,35,5,5,36,44,87
 261218,copper,0,24,47,14,23,50,162,25
 261218,crestedbutte,0,30,59,0,15,34,168,20
-261218,echomountain,,3,29,,3,,7,
+261218,echomountain,0,3,29,,3,,7,
 261218,eldora,0,20,23,8,10,16,63,25
-261218,hesperus,,2,15,,,,,
-261218,howelsenhill,,20,4,2,3,2,19,11
-261218,keystone,0,18,64,0,21,36,144,25
+261218,hesperus,0,2,15,,,,,
+261218,howelsenhill,0,20,4,2,3,2,19,11
+261218,keystone,0,18,64,0,21,33,144,23
 261218,loveland,0,20,37,5,10,13,94,10
 261218,monarch,0,24,57,6,9,61,80,76
 261218,powderhorn,0,0,52,0,5,6,57,11
