@@ -5422,5 +5422,77 @@
 "kind": "trail",
 "item": "Sunnyside",
 "diff": "b"
+},
+{
+"t": "2026-12-18T16:40:20.919804-07:00",
+"resort": "breckenridge",
+"rname": "Breckenridge",
+"kind": "lift",
+"item": "Independence SuperChair",
+"diff": null
+},
+{
+"t": "2026-12-18T16:40:20.919804-07:00",
+"resort": "breckenridge",
+"rname": "Breckenridge",
+"kind": "lift",
+"item": "Rocky Mountain SuperChair",
+"diff": null
+},
+{
+"t": "2026-12-18T16:40:20.919804-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Bushwacker",
+"diff": "b"
+},
+{
+"t": "2026-12-18T16:40:20.919804-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Paradise Access",
+"diff": "b"
+},
+{
+"t": "2026-12-18T16:40:20.919804-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Crystal",
+"diff": "k"
+},
+{
+"t": "2026-12-18T16:40:20.919804-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Jokerville",
+"diff": "k"
+},
+{
+"t": "2026-12-18T16:40:20.919804-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Middle Twister",
+"diff": "k"
+},
+{
+"t": "2026-12-18T16:40:20.919804-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Twister",
+"diff": "k"
+},
+{
+"t": "2026-12-18T16:40:20.919804-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Upper International",
+"diff": "k"
 }
 ]
