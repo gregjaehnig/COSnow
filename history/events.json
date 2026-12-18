@@ -5278,5 +5278,101 @@
 "kind": "trail",
 "item": "Colman's Retreat",
 "diff": "k"
+},
+{
+"t": "2026-12-18T12:09:46.376700-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "A+",
+"diff": "k"
+},
+{
+"t": "2026-12-18T12:09:46.376700-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Fran's Love",
+"diff": "k"
+},
+{
+"t": "2026-12-18T12:09:46.376700-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Garmisch",
+"diff": "k"
+},
+{
+"t": "2026-12-18T12:09:46.376700-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "GLE",
+"diff": "k"
+},
+{
+"t": "2026-12-18T12:09:46.376700-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Grand Reverse",
+"diff": "k"
+},
+{
+"t": "2026-12-18T12:09:46.376700-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Hot Ridge",
+"diff": "k"
+},
+{
+"t": "2026-12-18T12:09:46.376700-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Kessler's",
+"diff": "k"
+},
+{
+"t": "2026-12-18T12:09:46.376700-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Log Jam Gully",
+"diff": "k"
+},
+{
+"t": "2026-12-18T12:09:46.376700-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Snyder's Ridge",
+"diff": "k"
+},
+{
+"t": "2026-12-18T12:09:46.376700-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Soddbuster",
+"diff": "k"
+},
+{
+"t": "2026-12-18T12:09:46.376700-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "St. Moritz",
+"diff": "k"
+},
+{
+"t": "2026-12-18T12:09:46.376700-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "South Castle",
+"diff": "k"
 }
 ]
