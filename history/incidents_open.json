@@ -7,18 +7,18 @@
 "closed": 0,
 "msg": "Between Montezuma Road and I-70; Loveland Pass (1 to 10 miles east of the Keystone area) from Mile Point 220 to Mile Point 229. Passenger vehicles that are all-",
 "start": "2612091013",
-"last": "2612180710",
+"last": "2612180739",
 "miss": 0
 },
-"OpenTMS-Incident37013815509": {
+"OpenTMS-Incident37021485142": {
 "road": "I-70",
 "dir": "east",
-"mp": 261.9,
-"type": "Emergency Roadwork",
-"closed": 0,
-"msg": "Between US 40; West Colfax Avenue and Exit 263: Colorado Mills Parkway (Lakewood) at Mile Point 261.95. Two right lanes are closed due to emergency road work. C",
-"start": "2612180409",
-"last": "2612180639",
-"miss": 1
+"mp": 244.0,
+"type": "Safety Closure",
+"closed": 1,
+"msg": "Between Exit 243: Hidden Valley and Exit 244: US 6 (near Floyd Hill) at Mile Point 244. Road closed expect delays due to safety concerns.",
+"start": "2612180739",
+"last": "2612180739",
+"miss": 0
 }
 }

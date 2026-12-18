@@ -5070,5 +5070,61 @@
 "kind": "trail",
 "item": "Central Park on Loverly",
 "diff": "g"
+},
+{
+"t": "2026-12-18T07:39:47.111715-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "lift",
+"item": "Pride Express #26",
+"diff": null
+},
+{
+"t": "2026-12-18T07:39:47.111715-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "lift",
+"item": "Cascade Village #20",
+"diff": null
+},
+{
+"t": "2026-12-18T07:39:47.111715-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Post Road",
+"diff": "g"
+},
+{
+"t": "2026-12-18T07:39:47.111715-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Bwana - Upper",
+"diff": "b"
+},
+{
+"t": "2026-12-18T07:39:47.111715-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Pride - Upper",
+"diff": "b"
+},
+{
+"t": "2026-12-18T07:39:47.111715-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Safari - Middle",
+"diff": "b"
+},
+{
+"t": "2026-12-18T07:39:47.111715-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Simba - Upper",
+"diff": "b"
 }
 ]

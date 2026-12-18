@@ -889,7 +889,9 @@
 "Northwoods Express #11",
 "Riva Bahn Express #6",
 "Sourdough Express #14",
-"Lionshead Magic Carpet #34"
+"Lionshead Magic Carpet #34",
+"Pride Express #26",
+"Cascade Village #20"
 ],
 "trails": [
 "Chair 15",
@@ -1010,7 +1012,12 @@
 "Faro Glade",
 "Ouzo",
 "Ouzo - Lower",
-"Ouzo Glade"
+"Ouzo Glade",
+"Post Road",
+"Bwana - Upper",
+"Pride - Upper",
+"Safari - Middle",
+"Simba - Upper"
 ]
 },
 "winterpark": {
