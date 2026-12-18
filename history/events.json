@@ -5270,5 +5270,13 @@
 "kind": "trail",
 "item": "Drumstick",
 "diff": "b"
+},
+{
+"t": "2026-12-18T11:40:08.253681-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Colman's Retreat",
+"diff": "k"
 }
 ]
