@@ -12,7 +12,7 @@ for w in W:
     is_open=any(t['open'] for t in hit)
     if is_open and key not in st:
         st[key]=dict(opened=F['at'],label=F['label'],trail=w['trail'],resort=r.get('name',w['resort'])); new.append(st[key])
-    if key in st and is_open:
+    if key in st and is_open and not st[key].get('dismissed'):   # dismissed: the owner closed this alert
         age=(datetime.datetime.fromisoformat(F['at'])-datetime.datetime.fromisoformat(st[key]['opened'])).total_seconds()/3600
         if age<=48: banner.append(st[key])   # the siren stays up for two days after the opening is first seen
     if not hit and r: print('WARN alert: no trail named',w['trail'],'at',w['resort'])
