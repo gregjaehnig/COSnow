@@ -5206,5 +5206,69 @@
 "kind": "trail",
 "item": "Low Down Park",
 "diff": "p"
+},
+{
+"t": "2026-12-18T11:10:05.885647-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Ridge Route",
+"diff": "g"
+},
+{
+"t": "2026-12-18T11:10:05.885647-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Columbine - Upper",
+"diff": "b"
+},
+{
+"t": "2026-12-18T11:10:05.885647-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Ledges - Lower",
+"diff": "k"
+},
+{
+"t": "2026-12-18T11:10:05.885647-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Minnie's - Lower",
+"diff": "k"
+},
+{
+"t": "2026-12-18T11:10:05.885647-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Minnie's - Upper",
+"diff": "k"
+},
+{
+"t": "2026-12-18T11:10:05.885647-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Black Forest",
+"diff": "b"
+},
+{
+"t": "2026-12-18T11:10:05.885647-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Chaos Canyon",
+"diff": "b"
+},
+{
+"t": "2026-12-18T11:10:05.885647-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Drumstick",
+"diff": "b"
 }
 ]
