@@ -1,3 +1,10 @@
 [
- {"resort": "winterpark", "trail": "Dilly Dally Alley"}
+ {
+  "resort": "winterpark",
+  "trail": "Dilly Dally Alley"
+ },
+ {
+  "resort": "winterpark",
+  "lift": "Panoramic Express"
+ }
 ]
