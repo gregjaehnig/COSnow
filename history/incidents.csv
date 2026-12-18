@@ -198,3 +198,5 @@ first_seen,last_seen,road,dir,mile,type,full_closure,message
 2612091013,2612180956,US 6,east,224.5,Traction Law Code 15,0,Between Montezuma Road and I-70; Loveland Pass (1 to 10 miles east of the Keystone area) from Mile Point 220 to Mile Point 229. Passenger vehicles that are all-
 2612181209,2612181209,US 285,north,193,Disabled Vehicle,0,Between Elkhorn Road and Packer Road (9 miles north of the Fairplay area) at Mile Point 193. Stalled vehicle.
 2612180909,2612181340,I-70,east,244,Planned road construction,0,Between Exit 243: Hidden Valley (near Central City) and Exit 248: Beaver Brook/Floyd Hill (Floyd Hill) from Mile Point 243.5 to Mile Point 244.5. Right lane clo
+2612180840,2612181439,US 40,east,149.4,Snow Removal Operations,0,Between County Road 20 and CO 14 (6 to 21 miles east of the Steamboat Springs area) from Mile Point 141.8 to Mile Point 157.1. Use slower speeds due to snow rem
+2612180909,2612181439,I-70,west,244.2,Planned road construction,0,Between Exit 248: Beaver Brook/Floyd Hill and Exit 243: Hidden Valley (near Floyd Hill) from Mile Point 244.5 to Mile Point 244. Road construction. Starting tom
