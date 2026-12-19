@@ -5550,5 +5550,37 @@
 "kind": "trail",
 "item": "Spillway",
 "diff": "b"
+},
+{
+"t": "2026-12-19T04:39:44.199573-07:00",
+"resort": "purgatory",
+"rname": "Purgatory",
+"kind": "trail",
+"item": "Annie\u2019s Angels Tread",
+"diff": "g"
+},
+{
+"t": "2026-12-19T04:39:44.199573-07:00",
+"resort": "purgatory",
+"rname": "Purgatory",
+"kind": "trail",
+"item": "Columbine",
+"diff": "g"
+},
+{
+"t": "2026-12-19T04:39:44.199573-07:00",
+"resort": "purgatory",
+"rname": "Purgatory",
+"kind": "trail",
+"item": "Divinity",
+"diff": "g"
+},
+{
+"t": "2026-12-19T04:39:44.199573-07:00",
+"resort": "purgatory",
+"rname": "Purgatory",
+"kind": "trail",
+"item": "Lower Divinity",
+"diff": "g"
 }
 ]
