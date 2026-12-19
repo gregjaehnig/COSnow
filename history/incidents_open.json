@@ -1,15 +1,4 @@
 {
-"OpenTMS-Incident37022521979": {
-"road": "I-70",
-"dir": "west",
-"mp": 237.1,
-"type": "MEXL Open",
-"closed": 0,
-"msg": "",
-"start": "2612180909",
-"last": "2612181740",
-"miss": 1
-},
 "OpenTMS-Incident37029500298": {
 "road": "I-70",
 "dir": "east",
@@ -19,6 +8,6 @@
 "msg": "At Exit 243: Hidden Valley (Idaho Springs) at Mile Point 243. The left lane is closed due to a crash.",
 "start": "2612181740",
 "last": "2612181809",
-"miss": 0
+"miss": 1
 }
 }
