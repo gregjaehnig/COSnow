@@ -6006,5 +6006,157 @@
 "kind": "trail",
 "item": "Trestle",
 "diff": "b"
+},
+{
+"t": "2026-12-19T12:39:36.374730-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "lift",
+"item": "Hero's",
+"diff": null
+},
+{
+"t": "2026-12-19T12:39:36.374730-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Buddy System (Lower)",
+"diff": "b"
+},
+{
+"t": "2026-12-19T12:39:36.374730-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Buddy System (Upper)",
+"diff": "b"
+},
+{
+"t": "2026-12-19T12:39:36.374730-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Cory-Bob",
+"diff": "k"
+},
+{
+"t": "2026-12-19T12:39:36.374730-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Fat City",
+"diff": "k"
+},
+{
+"t": "2026-12-19T12:39:36.374730-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Here's to...",
+"diff": "k"
+},
+{
+"t": "2026-12-19T12:39:36.374730-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Hero's Chutes #1",
+"diff": "k"
+},
+{
+"t": "2026-12-19T12:39:36.374730-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Hodge Podge",
+"diff": "b"
+},
+{
+"t": "2026-12-19T12:39:36.374730-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Jim's",
+"diff": "k"
+},
+{
+"t": "2026-12-19T12:39:36.374730-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Kristi",
+"diff": "k"
+},
+{
+"t": "2026-12-19T12:39:36.374730-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Legal Tender",
+"diff": "k"
+},
+{
+"t": "2026-12-19T12:39:36.374730-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Lower Kristi",
+"diff": "k"
+},
+{
+"t": "2026-12-19T12:39:36.374730-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Lower Walsh\u2019s",
+"diff": "k"
+},
+{
+"t": "2026-12-19T12:39:36.374730-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Pancake House Glade",
+"diff": "k"
+},
+{
+"t": "2026-12-19T12:39:36.374730-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Papa Bear",
+"diff": "k"
+},
+{
+"t": "2026-12-19T12:39:36.374730-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Powerline",
+"diff": "k"
+},
+{
+"t": "2026-12-19T12:39:36.374730-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Rewrite",
+"diff": "k"
+},
+{
+"t": "2026-12-19T12:39:36.374730-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Rideout",
+"diff": "b"
+},
+{
+"t": "2026-12-19T12:39:36.374730-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Walsh's",
+"diff": "k"
 }
 ]
