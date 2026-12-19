@@ -5734,5 +5734,37 @@
 "kind": "lift",
 "item": "Alpine Springs",
 "diff": null
+},
+{
+"t": "2026-12-19T07:39:36.321788-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "lift",
+"item": "Ritz Bahn",
+"diff": null
+},
+{
+"t": "2026-12-19T07:39:36.321788-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "lift",
+"item": "Jitterbug",
+"diff": null
+},
+{
+"t": "2026-12-19T07:39:36.321788-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "lift",
+"item": "Magic Carpet",
+"diff": null
+},
+{
+"t": "2026-12-19T07:39:36.321788-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "lift",
+"item": "Trail Rider",
+"diff": null
 }
 ]
