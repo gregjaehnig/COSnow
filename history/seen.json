@@ -25,7 +25,8 @@
 "Exhibition",
 "Thunderbowl",
 "Cloud Nine",
-"Loge Peak"
+"Loge Peak",
+"Deep Temerity"
 ],
 "trails": [
 "Golden Barrel",
@@ -116,7 +117,8 @@
 "Snyder's Ridge",
 "Soddbuster",
 "St. Moritz",
-"South Castle"
+"South Castle",
+"Turk's Delight"
 ]
 },
 "aspenmountain": {
@@ -448,7 +450,8 @@
 "Jacque's Pique",
 "Hallelujah Ridge",
 "Union Park",
-"Sluice"
+"Sluice",
+"Spaulding Ridge"
 ]
 },
 "crestedbutte": {
@@ -459,7 +462,9 @@
 "Peachtree Lift",
 "Paradise Express",
 "Silver Queen Express",
-"Painter Boy Lift"
+"Painter Boy Lift",
+"Pine Carpet",
+"Spruce Carpet"
 ],
 "trails": [
 "Bubba's Shortcut",
@@ -502,7 +507,9 @@
 "Jokerville",
 "Middle Twister",
 "Twister",
-"Upper International"
+"Upper International",
+"Beginner Area - Pine Conveyor",
+"Beginner Area - Spruce Conveyor"
 ]
 },
 "eldora": {
@@ -605,7 +612,8 @@
 "Jacques St. James",
 "Missouri",
 "Anticipation",
-"Spillway"
+"Spillway",
+"Swandyke"
 ]
 },
 "loveland": {
@@ -1090,7 +1098,8 @@
 "Minnie's - Lower",
 "Minnie's - Upper",
 "Black Forest",
-"Chaos Canyon"
+"Chaos Canyon",
+"Born Free - Upper"
 ]
 },
 "winterpark": {

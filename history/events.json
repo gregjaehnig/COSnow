@@ -5790,5 +5790,77 @@
 "kind": "lift",
 "item": "Super Gauge Express",
 "diff": null
+},
+{
+"t": "2026-12-19T09:40:03.160834-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Born Free - Upper",
+"diff": "b"
+},
+{
+"t": "2026-12-19T09:40:03.160834-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Swandyke",
+"diff": "b"
+},
+{
+"t": "2026-12-19T09:40:03.160834-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "lift",
+"item": "Pine Carpet",
+"diff": null
+},
+{
+"t": "2026-12-19T09:40:03.160834-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "lift",
+"item": "Spruce Carpet",
+"diff": null
+},
+{
+"t": "2026-12-19T09:40:03.160834-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Beginner Area - Pine Conveyor",
+"diff": "g"
+},
+{
+"t": "2026-12-19T09:40:03.160834-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Beginner Area - Spruce Conveyor",
+"diff": "g"
+},
+{
+"t": "2026-12-19T09:40:03.160834-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Spaulding Ridge",
+"diff": "k"
+},
+{
+"t": "2026-12-19T09:40:03.160834-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "lift",
+"item": "Deep Temerity",
+"diff": null
+},
+{
+"t": "2026-12-19T09:40:03.160834-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Turk's Delight",
+"diff": "k"
 }
 ]
