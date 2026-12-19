@@ -378,7 +378,8 @@
 "Rugrat",
 "Slingshot/Glide",
 "Timberline Express",
-"Sierra"
+"Sierra",
+"Storm King"
 ],
 "trails": [
 "Bouncer (L)",
@@ -440,7 +441,8 @@
 "Snodeal",
 "Colman's Retreat",
 "Bucksaw",
-"Jacque's Pique"
+"Jacque's Pique",
+"Hallelujah Ridge"
 ]
 },
 "crestedbutte": {
@@ -634,7 +636,8 @@
 "Pioneer",
 "Breezeway",
 "Kaleidoscope (Tubing Park)",
-"Tomichi"
+"Tomichi",
+"Safari"
 ],
 "trails": [
 "Drifter",
@@ -698,7 +701,8 @@
 "Riches",
 "Snowblind",
 "North Star Glades",
-"White Pine"
+"White Pine",
+"Safari (Lessons Only)"
 ]
 },
 "purgatory": {
@@ -1136,7 +1140,14 @@
 "Lonesome Whistle Lower",
 "Lonesome Whistle Upper",
 "Ski Papa",
-"Switchyard"
+"Switchyard",
+"Arrowhead Loop Lower",
+"Corridor Mary Jane to Winter Park",
+"Mary Jane",
+"Mary Jane Upper",
+"Olympia Spur",
+"Rainbow Cut",
+"Shoo Fly"
 ]
 }
 }
