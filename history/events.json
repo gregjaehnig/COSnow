@@ -5966,5 +5966,45 @@
 "kind": "trail",
 "item": "Log Deck",
 "diff": "b"
+},
+{
+"t": "2026-12-19T12:09:38.296179-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Coffee Pot (Upper)",
+"diff": "b"
+},
+{
+"t": "2026-12-19T12:09:38.296179-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Green Cabin (Lower)",
+"diff": "b"
+},
+{
+"t": "2026-12-19T12:09:38.296179-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Lunkerville",
+"diff": "b"
+},
+{
+"t": "2026-12-19T12:09:38.296179-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Tom's Trace",
+"diff": "k"
+},
+{
+"t": "2026-12-19T12:09:38.296179-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Trestle",
+"diff": "b"
 }
 ]
