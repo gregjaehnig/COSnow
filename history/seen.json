@@ -4,7 +4,8 @@
 "Black Mountain Express Lift",
 "Lenawee Express Lift",
 "Molly Hogan Lift",
-"Pika Place Carpet "
+"Pika Place Carpet ",
+"Molly's Magic Carpet "
 ],
 "trails": [
 "High Noon",
@@ -1099,7 +1100,11 @@
 "Minnie's - Upper",
 "Black Forest",
 "Chaos Canyon",
-"Born Free - Upper"
+"Born Free - Upper",
+"Safari - East",
+"Gandy Dancer - Lower",
+"Gandy Dancer - Middle",
+"Gandy Dancer - Upper"
 ]
 },
 "winterpark": {

@@ -5862,5 +5862,45 @@
 "kind": "trail",
 "item": "Turk's Delight",
 "diff": "k"
+},
+{
+"t": "2026-12-19T10:09:53.856910-07:00",
+"resort": "arapahoebasin",
+"rname": "Arapahoe Basin",
+"kind": "lift",
+"item": "Molly's Magic Carpet ",
+"diff": null
+},
+{
+"t": "2026-12-19T10:09:53.856910-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Safari - East",
+"diff": "k"
+},
+{
+"t": "2026-12-19T10:09:53.856910-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Gandy Dancer - Lower",
+"diff": "k"
+},
+{
+"t": "2026-12-19T10:09:53.856910-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Gandy Dancer - Middle",
+"diff": "k"
+},
+{
+"t": "2026-12-19T10:09:53.856910-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Gandy Dancer - Upper",
+"diff": "k"
 }
 ]
