@@ -5718,5 +5718,21 @@
 "kind": "trail",
 "item": "Sluice",
 "diff": "g"
+},
+{
+"t": "2026-12-19T07:09:45.697756-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "lift",
+"item": "Wayback",
+"diff": null
+},
+{
+"t": "2026-12-19T07:09:45.697756-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "lift",
+"item": "Alpine Springs",
+"diff": null
 }
 ]
