@@ -5518,5 +5518,37 @@
 "kind": "trail",
 "item": "Jacque's Pique",
 "diff": "b"
+},
+{
+"t": "2026-12-18T22:55:11.699074-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Jacques St. James",
+"diff": "b"
+},
+{
+"t": "2026-12-18T22:55:11.699074-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Missouri",
+"diff": "b"
+},
+{
+"t": "2026-12-18T22:55:11.699074-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Anticipation",
+"diff": "b"
+},
+{
+"t": "2026-12-18T22:55:11.699074-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Spillway",
+"diff": "b"
 }
 ]

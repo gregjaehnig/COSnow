@@ -1,1 +1,13 @@
-{}
+{
+"OpenTMS-Event36916429640": {
+"road": "I-70",
+"dir": "west",
+"mp": 244.2,
+"type": "Planned road construction",
+"closed": 0,
+"msg": "Between I-70 Business (Idaho Springs) and Exit 248: Beaver Brook/Floyd Hill (Floyd Hill) from Mile Point 242.5 to Mile Point 246. Road construction. Alternating",
+"start": "2612182255",
+"last": "2612182255",
+"miss": 0
+}
+}
