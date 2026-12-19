@@ -6222,5 +6222,21 @@
 "kind": "trail",
 "item": "G-Force Alley",
 "diff": "b"
+},
+{
+"t": "2026-12-19T15:40:04.061585-07:00",
+"resort": "breckenridge",
+"rname": "Breckenridge",
+"kind": "trail",
+"item": "Northstar",
+"diff": "b"
+},
+{
+"t": "2026-12-19T15:40:04.061585-07:00",
+"resort": "breckenridge",
+"rname": "Breckenridge",
+"kind": "trail",
+"item": "Duke's Run",
+"diff": "k"
 }
 ]
