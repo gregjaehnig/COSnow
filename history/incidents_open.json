@@ -7,7 +7,7 @@
 "closed": 0,
 "msg": "Between Exit 190: Vail Pass Summit and Exit 195: Copper Mountain (Copper Mountain) from Mile Point 192 to Mile Point 195. Road maintenance operations.",
 "start": "2612190439",
-"last": "2612191109",
+"last": "2612191139",
 "miss": 0
 },
 "OpenTMS-Incident37039500315": {
@@ -18,7 +18,7 @@
 "closed": 0,
 "msg": "",
 "start": "2612190609",
-"last": "2612191109",
+"last": "2612191139",
 "miss": 0
 },
 "OpenTMS-Incident37039826967": {
@@ -29,7 +29,7 @@
 "closed": 0,
 "msg": "Between Montezuma Road and I-70; Loveland Pass (1 to 10 miles east of the Keystone area) from Mile Point 220 to Mile Point 229. Passenger vehicles that are all-",
 "start": "2612190639",
-"last": "2612191109",
+"last": "2612191139",
 "miss": 0
 },
 "OpenTMS-Incident37040513679": {
@@ -41,7 +41,7 @@
 "msg": "Between Kemry Lane and Howard Colburn (3 to 23 miles east of the Steamboat Springs area) from Mile Point 139 to Mile Point 159. Use slower speeds due to snow re",
 "start": "2612190739",
 "last": "2612191109",
-"miss": 0
+"miss": 1
 },
 "OpenTMS-Incident37042030612": {
 "road": "I-70",
@@ -51,7 +51,7 @@
 "closed": 0,
 "msg": "Between Exit 180: East Vail (near Vail) and Exit 190: Vail Pass Summit (near Copper Mountain) from Mile Point 183 to Mile Point 190. Use slower speeds due to sn",
 "start": "2612190940",
-"last": "2612191109",
+"last": "2612191139",
 "miss": 0
 },
 "OpenTMS-Incident37042697846": {
@@ -62,7 +62,7 @@
 "closed": 0,
 "msg": "",
 "start": "2612191010",
-"last": "2612191109",
+"last": "2612191139",
 "miss": 0
 },
 "OpenTMS-Incident37042837046": {
@@ -74,7 +74,7 @@
 "msg": "Between CO 119 (2 miles east of the Floyd Hill area) and CO 58; CO 93 (5 miles west of the Golden area) from Mile Point 260.3 to Mile Point 265.4. Road closed e",
 "start": "2612191039",
 "last": "2612191109",
-"miss": 0
+"miss": 1
 },
 "OpenTMS-Incident37043321529": {
 "road": "CO 9",
@@ -84,7 +84,7 @@
 "closed": 0,
 "msg": "Between Carroll Lane and County Road 2 (3 miles south of the Blue River area) at Mile Point 77. Stalled vehicle.",
 "start": "2612191109",
-"last": "2612191109",
+"last": "2612191139",
 "miss": 0
 }
 }
