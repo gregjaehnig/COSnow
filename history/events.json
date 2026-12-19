@@ -5766,5 +5766,29 @@
 "kind": "lift",
 "item": "Trail Rider",
 "diff": null
+},
+{
+"t": "2026-12-19T08:09:48.608084-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "lift",
+"item": "Galloping Goose",
+"diff": null
+},
+{
+"t": "2026-12-19T08:09:48.608084-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "lift",
+"item": "Pony Express",
+"diff": null
+},
+{
+"t": "2026-12-19T08:09:48.608084-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "lift",
+"item": "Super Gauge Express",
+"diff": null
 }
 ]
