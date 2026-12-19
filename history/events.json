@@ -6206,5 +6206,13 @@
 "kind": "trail",
 "item": "Starwalk",
 "diff": "k"
+},
+{
+"t": "2026-12-19T14:09:49.928809-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Giggle Gulch",
+"diff": "g"
 }
 ]
