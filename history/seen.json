@@ -549,7 +549,8 @@
 "Upper International",
 "Beginner Area - Pine Conveyor",
 "Beginner Area - Spruce Conveyor",
-"Ruby Road"
+"Ruby Road",
+"Lower International"
 ]
 },
 "eldora": {
@@ -931,7 +932,8 @@
 "Grinder",
 "Reidar's",
 "Showcase",
-"The Edge"
+"The Edge",
+"Hanging Vly Headwall"
 ]
 },
 "steamboat": {
@@ -1235,7 +1237,9 @@
 "Shoo Fly",
 "Engeldive",
 "Outrigger Trail",
-"Over n Underwood"
+"Over n Underwood",
+"Hughes",
+"Norwegian"
 ]
 }
 }

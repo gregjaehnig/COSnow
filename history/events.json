@@ -6406,5 +6406,37 @@
 "kind": "trail",
 "item": "Riva Ridge - Middle",
 "diff": "b"
+},
+{
+"t": "2026-12-20T11:39:48.121236-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Hughes",
+"diff": "b"
+},
+{
+"t": "2026-12-20T11:39:48.121236-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Norwegian",
+"diff": "k"
+},
+{
+"t": "2026-12-20T11:39:48.121236-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Lower International",
+"diff": "k"
+},
+{
+"t": "2026-12-20T11:39:48.121236-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Hanging Vly Headwall",
+"diff": "k"
 }
 ]
