@@ -6238,5 +6238,13 @@
 "kind": "trail",
 "item": "Duke's Run",
 "diff": "k"
+},
+{
+"t": "2026-12-19T17:40:09.158166-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Lud's Lane",
+"diff": "k"
 }
 ]
