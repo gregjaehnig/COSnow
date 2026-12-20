@@ -6310,5 +6310,45 @@
 "kind": "trail",
 "item": "Ruby Road",
 "diff": "k"
+},
+{
+"t": "2026-12-20T10:09:34.967185-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "lift",
+"item": "High Alpine",
+"diff": null
+},
+{
+"t": "2026-12-20T10:09:34.967185-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Grinder",
+"diff": "k"
+},
+{
+"t": "2026-12-20T10:09:34.967185-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Reidar's",
+"diff": "k"
+},
+{
+"t": "2026-12-20T10:09:34.967185-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Showcase",
+"diff": "k"
+},
+{
+"t": "2026-12-20T10:09:34.967185-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "The Edge",
+"diff": "k"
 }
 ]
