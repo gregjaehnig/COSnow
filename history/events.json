@@ -6278,5 +6278,21 @@
 "kind": "trail",
 "item": "Thorne",
 "diff": "b"
+},
+{
+"t": "2026-12-20T07:39:43.448050-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Slider (Lower)",
+"diff": "b"
+},
+{
+"t": "2026-12-20T07:39:43.448050-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Nor Way",
+"diff": "g"
 }
 ]
