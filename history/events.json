@@ -6246,5 +6246,29 @@
 "kind": "trail",
 "item": "Lud's Lane",
 "diff": "k"
+},
+{
+"t": "2026-12-20T05:09:37.594171-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Engeldive",
+"diff": "k"
+},
+{
+"t": "2026-12-20T05:09:37.594171-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Outrigger Trail",
+"diff": "k"
+},
+{
+"t": "2026-12-20T05:09:37.594171-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Over n Underwood",
+"diff": "b"
 }
 ]

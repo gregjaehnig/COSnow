@@ -124,14 +124,14 @@
 "174ca46ffbfa": {
 "s": "88 trails are now open with 31 groomed and 10 lifts turning.",
 "first": "2026-12-19T05:39-07:00",
-"last": "2026-12-20T04:39-07:00",
+"last": "2026-12-20T05:09-07:00",
 "base": false,
 "rev": true
 },
 "e72f71153dd0": {
 "s": "Twilight Double Lift 4 is now open adding new terrain.",
 "first": "2026-12-19T12:09-07:00",
-"last": "2026-12-20T04:39-07:00",
+"last": "2026-12-20T05:09-07:00",
 "base": false,
 "rev": true
 }
@@ -140,7 +140,7 @@
 "d5f451dd399e": {
 "s": "Stay informed on new terrain availability, based on the current",
 "first": "2026-12-09T13:58-07:00",
-"last": "2026-12-20T04:39-07:00",
+"last": "2026-12-20T05:09-07:00",
 "base": true
 }
 },
@@ -164,7 +164,7 @@
 "2e86ebc7f8d9": {
 "s": "West Buttermilk Parking and Uphill Route NOW OPEN.",
 "first": "2026-12-14T07:56-07:00",
-"last": "2026-12-20T04:39-07:00",
+"last": "2026-12-20T05:09-07:00",
 "base": false,
 "rev": false
 }
@@ -218,6 +218,13 @@
 "last": "2026-12-19T05:09-07:00",
 "base": false,
 "rev": true
+},
+"b69415fa139c": {
+"s": "Ski Patrol continues to work hard to open new terrain for everyone to enjoy.",
+"first": "2026-12-20T05:09-07:00",
+"last": "2026-12-20T05:09-07:00",
+"base": false,
+"rev": false
 }
 },
 "aspenmountain": {
