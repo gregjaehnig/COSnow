@@ -6438,5 +6438,21 @@
 "kind": "trail",
 "item": "Hanging Vly Headwall",
 "diff": "k"
+},
+{
+"t": "2026-12-20T13:09:55.547716-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Calendar Chute",
+"diff": "k"
+},
+{
+"t": "2026-12-20T13:09:55.547716-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Union Peak",
+"diff": "k"
 }
 ]
