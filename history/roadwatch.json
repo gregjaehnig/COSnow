@@ -1,1 +1,14 @@
-{}
+{
+"12": {
+"sent": [
+"inc:OpenTMS-Incident37061778808",
+"inc:OpenTMS-Incident37058584287",
+"inc:OpenTMS-Incident37034696539"
+],
+"tier": {
+"Westbound, C-470 to the tunnel": 0,
+"Eastbound, Frisco to C-470": 0,
+"Eastbound, Vail to C-470": 0
+}
+}
+}
