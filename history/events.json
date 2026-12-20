@@ -6454,5 +6454,21 @@
 "kind": "trail",
 "item": "Union Peak",
 "diff": "k"
+},
+{
+"t": "2026-12-20T15:09:47.459721-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "T-Bar Road",
+"diff": "g"
+},
+{
+"t": "2026-12-20T15:09:47.459721-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Buckley",
+"diff": "b"
 }
 ]
