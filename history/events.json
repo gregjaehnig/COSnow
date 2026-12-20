@@ -6302,5 +6302,13 @@
 "kind": "lift",
 "item": "West Wall Lift",
 "diff": null
+},
+{
+"t": "2026-12-20T09:09:53.704419-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Ruby Road",
+"diff": "k"
 }
 ]
