@@ -7,7 +7,7 @@
 "closed": 0,
 "msg": "Between Exit 190: Vail Pass Summit and Exit 195: Copper Mountain (Copper Mountain) from Mile Point 192 to Mile Point 195. Road maintenance operations.",
 "start": "2612190439",
-"last": "2612201509",
+"last": "2612201540",
 "miss": 0
 },
 "OpenTMS-Incident37058584287": {
@@ -18,7 +18,7 @@
 "closed": 0,
 "msg": "",
 "start": "2612200609",
-"last": "2612201509",
+"last": "2612201540",
 "miss": 0
 },
 "OpenTMS-Incident37061778808": {
@@ -29,7 +29,7 @@
 "closed": 0,
 "msg": "",
 "start": "2612201009",
-"last": "2612201509",
+"last": "2612201540",
 "miss": 0
 }
 }
