@@ -6470,5 +6470,29 @@
 "kind": "trail",
 "item": "Buckley",
 "diff": "b"
+},
+{
+"t": "2026-12-20T16:09:36.067945-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "lift",
+"item": "Glide",
+"diff": null
+},
+{
+"t": "2026-12-20T16:09:36.067945-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "lift",
+"item": "Rendezvous",
+"diff": null
+},
+{
+"t": "2026-12-20T16:09:36.067945-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "lift",
+"item": "Slingshot",
+"diff": null
 }
 ]
