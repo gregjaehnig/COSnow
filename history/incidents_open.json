@@ -7,7 +7,7 @@
 "closed": 0,
 "msg": "Between Exit 190: Vail Pass Summit and Exit 195: Copper Mountain (Copper Mountain) from Mile Point 192 to Mile Point 195. Road maintenance operations.",
 "start": "2612190439",
-"last": "2612210809",
+"last": "2612210840",
 "miss": 0
 },
 "OpenTMS-Incident37077857740": {
@@ -18,18 +18,7 @@
 "closed": 0,
 "msg": "",
 "start": "2612210610",
-"last": "2612210809",
+"last": "2612210840",
 "miss": 0
-},
-"OpenTMS-Incident37079072921": {
-"road": "I-70",
-"dir": "east",
-"mp": 244.0,
-"type": "Safety Closure",
-"closed": 1,
-"msg": "Between Exit 243: Hidden Valley and Exit 244: US 6 (near Floyd Hill) at Mile Point 244. Road closed expect delays due to safety concerns. Comment: Due to sun gl",
-"start": "2612210740",
-"last": "2612210740",
-"miss": 1
 }
 }
