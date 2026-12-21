@@ -6550,5 +6550,13 @@
 "kind": "trail",
 "item": "High Alpine Uphill Route",
 "diff": "b"
+},
+{
+"t": "2026-12-21T10:09:45.926912-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Turkey Trot",
+"diff": "b"
 }
 ]
