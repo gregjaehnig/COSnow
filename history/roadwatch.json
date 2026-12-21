@@ -6,7 +6,8 @@
 "tier": {
 "Westbound, C-470 to the tunnel": 0,
 "Eastbound, Frisco to C-470": 0,
-"Eastbound, Vail to C-470": 0
-}
+"Eastbound, Vail to C-470": 1
+},
+"hits": 1
 }
 }
