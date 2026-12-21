@@ -7,7 +7,7 @@
 "closed": 0,
 "msg": "Between Exit 190: Vail Pass Summit and Exit 195: Copper Mountain (Copper Mountain) from Mile Point 192 to Mile Point 195. Road maintenance operations.",
 "start": "2612190439",
-"last": "2612211509",
+"last": "2612211539",
 "miss": 0
 },
 "OpenTMS-Incident37077857740": {
@@ -18,7 +18,7 @@
 "closed": 0,
 "msg": "",
 "start": "2612210610",
-"last": "2612211509",
+"last": "2612211539",
 "miss": 0
 },
 "OpenTMS-Incident37081222906": {
@@ -29,7 +29,7 @@
 "closed": 0,
 "msg": "",
 "start": "2612211039",
-"last": "2612211509",
+"last": "2612211539",
 "miss": 0
 },
 "OpenTMS-Incident37082975722": {
@@ -40,7 +40,7 @@
 "closed": 0,
 "msg": "Between Exit 218: Herman Gulch and Exit 216: US 6; Loveland Pass (7 miles west of the Silver Plume area) at Mile Point 218. The right lane is closed due to emer",
 "start": "2612211240",
-"last": "2612211509",
+"last": "2612211539",
 "miss": 0
 },
 "OpenTMS-Incident37084011825": {
@@ -51,7 +51,7 @@
 "closed": 0,
 "msg": "Between C-470 (near Lakewood) and Exit 203: East Frisco (Silverthorne) from Mile Point 259 to Mile Point 205. Possible travel impacts due to heavy traffic. Comm",
 "start": "2612211409",
-"last": "2612211509",
+"last": "2612211539",
 "miss": 0
 },
 "OpenTMS-Incident37084940960": {
@@ -62,7 +62,29 @@
 "closed": 0,
 "msg": "Between County Road 22 (5 miles south of the Copper Mountain area) and I-70 (Copper Mountain) from Mile Point 12.08 to Mile Point 22. Passenger vehicles that ar",
 "start": "2612211509",
-"last": "2612211509",
+"last": "2612211539",
+"miss": 0
+},
+"OpenTMS-Incident37085521422": {
+"road": "I-70",
+"dir": "west",
+"mp": 183.0,
+"type": "Disabled Vehicle",
+"closed": 0,
+"msg": "Between Exit 190: Vail Pass Summit and Exit 180: East Vail (near Vail) at Mile Point 183. The right lane is closed due to a stalled vehicle. Slower speeds are a",
+"start": "2612211539",
+"last": "2612211539",
+"miss": 0
+},
+"OpenTMS-Incident37085596980": {
+"road": "US 6",
+"dir": "east",
+"mp": 224.5,
+"type": "Traction Law Code 15",
+"closed": 0,
+"msg": "Between Montezuma Road and I-70; Loveland Pass (1 to 10 miles east of the Keystone area) from Mile Point 220 to Mile Point 229. Passenger vehicles that are all-",
+"start": "2612211539",
+"last": "2612211539",
 "miss": 0
 }
 }
