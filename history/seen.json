@@ -239,7 +239,8 @@
 "Ritz Bahn",
 "Jitterbug",
 "Magic Carpet",
-"Trail Rider"
+"Trail Rider",
+"Rose Bowl Express"
 ],
 "trails": [
 "Haymeadow",
@@ -280,7 +281,8 @@
 "Cabin Fever Upper",
 "Gunder's Lower",
 "Gunder's Upper",
-"Grubstake"
+"Grubstake",
+"Overshot"
 ]
 },
 "breckenridge": {
@@ -308,7 +310,9 @@
 "Village Carpet B",
 "E-Chair",
 "Independence SuperChair",
-"Rocky Mountain SuperChair"
+"Rocky Mountain SuperChair",
+"El Dorado Platter",
+"El Dorado Carpet"
 ],
 "trails": [
 "Middle 4 O'Clock",
