@@ -7206,5 +7206,37 @@
 "kind": "trail",
 "item": "Spring Pitch",
 "diff": "k"
+},
+{
+"t": "2026-12-22T14:27:50.869193-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Sheer Bliss",
+"diff": "b"
+},
+{
+"t": "2026-12-22T14:27:50.869193-07:00",
+"resort": "purgatory",
+"rname": "Purgatory",
+"kind": "trail",
+"item": "Nature Trail",
+"diff": "g"
+},
+{
+"t": "2026-12-22T14:27:50.869193-07:00",
+"resort": "purgatory",
+"rname": "Purgatory",
+"kind": "trail",
+"item": "Pinkerton Toll Road",
+"diff": "g"
+},
+{
+"t": "2026-12-22T14:27:50.869193-07:00",
+"resort": "purgatory",
+"rname": "Purgatory",
+"kind": "trail",
+"item": "Li\u2019l Toot",
+"diff": "k"
 }
 ]
