@@ -238,3 +238,4 @@ first_seen,last_seen,road,dir,mile,type,full_closure,message
 2612211910,2612221140,US 40,east,146.5,Traction Law Code 15,0,Between Kemry Lane and County Road 14A (3 to 18 miles east of the Steamboat Springs area) from Mile Point 139 to Mile Point 154. Passenger vehicles that are all
 2612220410,2612221210,I-70,east,184,Chain Law Code 18,0,Between Exit 176: Vail (Vail) and Exit 190: Vail Pass Summit (near Copper Mountain) from Mile Point 178 to Mile Point 190. Commercial Motor Vehicles (CMV) must 
 2612220410,2612221210,I-70,east,184,Traction Law Code 15,0,Between Exit 176: Vail (Vail) and Exit 190: Vail Pass Summit (near Copper Mountain) from Mile Point 178 to Mile Point 190. Passenger vehicles that are all-wheel
+2612220410,2612221309,I-70,west,192.5,Chain Law Code 18,0,Between Exit 195: Copper Mountain and Exit 180: East Vail (near Copper Mountain) from Mile Point 195 to Mile Point 190. Commercial Motor Vehicles (CMV) must hav
