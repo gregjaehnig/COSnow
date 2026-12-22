@@ -128,7 +128,8 @@
 "G-Zero",
 "Lucky Find",
 "Mystery Gully",
-"Thermal"
+"Thermal",
+"G-1"
 ]
 },
 "aspenmountain": {
@@ -221,7 +222,12 @@
 "Lud's Lane",
 "Face of Bell",
 "Ridge of Bell",
-"Shoulder of Bell"
+"Shoulder of Bell",
+"Beattie Way",
+"Roch Run (Lower)",
+"Strawpile",
+"Summer Road",
+"Tower Ten Road"
 ]
 },
 "beavercreek": {
@@ -535,7 +541,10 @@
 "Wheeler Creek",
 "Overlode",
 "Spillway",
-"Endeavor"
+"Endeavor",
+"Drain Pipe",
+"Revenge (L)",
+"Revenge (U)"
 ]
 },
 "crestedbutte": {

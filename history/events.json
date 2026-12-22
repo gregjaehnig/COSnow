@@ -7070,5 +7070,77 @@
 "kind": "trail",
 "item": "Web",
 "diff": "k"
+},
+{
+"t": "2026-12-22T12:40:27.946597-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Drain Pipe",
+"diff": "k"
+},
+{
+"t": "2026-12-22T12:40:27.946597-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Revenge (L)",
+"diff": "k"
+},
+{
+"t": "2026-12-22T12:40:27.946597-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Revenge (U)",
+"diff": "k"
+},
+{
+"t": "2026-12-22T12:40:27.946597-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Beattie Way",
+"diff": "b"
+},
+{
+"t": "2026-12-22T12:40:27.946597-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Roch Run (Lower)",
+"diff": "b"
+},
+{
+"t": "2026-12-22T12:40:27.946597-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Strawpile",
+"diff": "b"
+},
+{
+"t": "2026-12-22T12:40:27.946597-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Summer Road",
+"diff": "b"
+},
+{
+"t": "2026-12-22T12:40:27.946597-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Tower Ten Road",
+"diff": "b"
+},
+{
+"t": "2026-12-22T12:40:27.946597-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "G-1",
+"diff": "k"
 }
 ]

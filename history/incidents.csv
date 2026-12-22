@@ -234,3 +234,5 @@ first_seen,last_seen,road,dir,mile,type,full_closure,message
 2612220710,2612220745,I-70,east,259,Disabled Vehicle,0,Between Exit 259: Morrison Road and C-470 (near Lakewood) at Mile Point 259. The left lane is closed due to a stalled vehicle.
 2612220410,2612221039,I-70,west,218,Chain Law Code 18,0,Between Exit 221: Bakerville (4 miles west of the Silver Plume area) and CO 9 (8 miles east of the Dillon area) from Mile Point 221 to Mile Point 215. Commercia
 2612221012,2612221039,I-70,west,256,Disabled Vehicle,0,At Exit 256: Lookout Mountain (Genesee) at Mile Point 256. The right lane is closed due to a stalled vehicle. Comment: The right lane is blocked
+2612211910,2612221140,US 40,east,146.5,Chain Law Code 18,0,Between Kemry Lane and County Road 14A (3 to 18 miles east of the Steamboat Springs area) from Mile Point 139 to Mile Point 154. Commercial Motor Vehicles (CMV)
+2612211910,2612221140,US 40,east,146.5,Traction Law Code 15,0,Between Kemry Lane and County Road 14A (3 to 18 miles east of the Steamboat Springs area) from Mile Point 139 to Mile Point 154. Passenger vehicles that are all
