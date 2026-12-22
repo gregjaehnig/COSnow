@@ -1,0 +1,196 @@
+{
+ "arapahoebasin": [
+  "05:00",
+  [
+   "https://watch.hdrelay.io/api/public/poster/cam_arapahoe_basin_snow_stake_camera_1790623452872",
+   "https://webcams.opensnow.com/current/2017.jpg"
+  ],
+  "camera label: Snow Stake (cleared at 500am)",
+  false
+ ],
+ "aspenhighlands": [
+  "16:00",
+  [
+   "https://webcams.opensnow.com/current/2736.jpg",
+   "https://i.ytimg.com/vi/2pOYcfnVywE/maxresdefault_live.jpg",
+   "https://i.ytimg.com/vi/2pOYcfnVywE/hqdefault_live.jpg"
+  ],
+  "camera label: Snow Stake (cleared 400pm)",
+  false
+ ],
+ "aspenmountain": [
+  "16:00",
+  [
+   "https://webcams.opensnow.com/current/2698.jpg",
+   "https://i.ytimg.com/vi/vcc6yoSu3-U/maxresdefault_live.jpg",
+   "https://i.ytimg.com/vi/vcc6yoSu3-U/hqdefault_live.jpg"
+  ],
+  "camera label: Snow Stake (cleared 400pm)",
+  false
+ ],
+ "beavercreek": [
+  "05:00",
+  [
+   "https://player.brownrice.com/snapshot/bcsnowstake2",
+   "https://webcams.opensnow.com/current/609.jpg"
+  ],
+  "camera label: Snow Stake (cleared 500am)",
+  false
+ ],
+ "breckenridge": [
+  "05:00",
+  [
+   "https://cache.snow.com/Mtncams/BreckSnowStake.jpg",
+   "https://webcams.opensnow.com/current/607.jpg"
+  ],
+  "camera label: Snow Stake (cleared 500am)",
+  false
+ ],
+ "buttermilk": [
+  "16:00",
+  [
+   "https://webcams.opensnow.com/current/3029.jpg",
+   "https://i.ytimg.com/vi/Qqoo-WvGRoM/maxresdefault_live.jpg",
+   "https://i.ytimg.com/vi/Qqoo-WvGRoM/hqdefault_live.jpg"
+  ],
+  "camera label: Snow Stake (cleared 400pm)",
+  false
+ ],
+ "copper": [
+  "04:00",
+  [
+   "https://img.hdrelay.com/frames/fb469125-f1f3-459f-aeb4-98cb674e395f/default/last.jpg",
+   "https://webcams.opensnow.com/current/1960.jpg"
+  ],
+  "camera label: Snow Stake (cleared 400am)",
+  false
+ ],
+ "crestedbutte": [
+  "05:45",
+  [
+   "https://webcams.opensnow.com/current/2536.jpg",
+   "https://player.brownrice.com/snapshot/crestedbuttesnowstake"
+  ],
+  "camera label: Snow Stake (cleared 545am)",
+  false
+ ],
+ "eldora": [
+  "16:30",
+  [
+   "https://watch.hdrelay.io/api/public/poster/cam_eldora___snow_stake_1792456287972",
+   "https://webcams.opensnow.com/current/2391.jpg"
+  ],
+  "camera label: Snow Stake (cleared 430pm)",
+  false
+ ],
+ "keystone": [
+  "06:00",
+  [
+   "https://cache.snow.com/Mtncams/KeySnowStake.jpg",
+   "https://webcams.opensnow.com/current/606.jpg"
+  ],
+  "camera label: Snow Stake (cleared 600am)",
+  false
+ ],
+ "loveland": [
+  "16:00",
+  [
+   "https://cams.skiloveland.com/snowcam/snowcam.jpg",
+   "https://webcams.opensnow.com/current/558.jpg"
+  ],
+  "OpenSnow listing; not confirmed by Loveland",
+  true
+ ],
+ "monarch": [
+  "05:00",
+  [
+   "https://player.brownrice.com/snapshot/skimonarchgarfield",
+   "https://webcams.opensnow.com/current/2593.jpg"
+  ],
+  "camera label: Snow Stake (cleared 500am)",
+  false
+ ],
+ "powderhorn": [
+  "16:00",
+  [
+   "https://b16.hdrelay.com/camera/6376ac116db11e6bbdca2564/snapshot",
+   "https://webcams.opensnow.com/current/1986.jpg"
+  ],
+  "camera label: Snow Stake (cleared 400pm)",
+  false
+ ],
+ "purgatory": [
+  "16:00",
+  [
+   "https://player.brownrice.com/snapshot/purgatorysnowstake1",
+   "https://webcams.opensnow.com/current/493.jpg"
+  ],
+  "camera label: Snow Stake (cleared 400pm)",
+  false
+ ],
+ "skicooper": [
+  "05:00",
+  [
+   "https://webcams.opensnow.com/current/1771.jpg"
+  ],
+  "skicooper.com: 'cleared by snow reporters each morning around 5am'",
+  false
+ ],
+ "snowmass": [
+  "16:00",
+  [
+   "https://webcams.opensnow.com/current/2697.jpg",
+   "https://i.ytimg.com/vi/AMDEZi3knhg/maxresdefault_live.jpg",
+   "https://i.ytimg.com/vi/AMDEZi3knhg/hqdefault_live.jpg"
+  ],
+  "camera label: Snow Stake (cleared 400pm)",
+  false
+ ],
+ "steamboat": [
+  "05:00",
+  [
+   "https://webcams.opensnow.com/current/2780.jpg",
+   "https://i.ytimg.com/vi/lKc9xwndUK4/maxresdefault_live.jpg",
+   "https://i.ytimg.com/vi/lKc9xwndUK4/hqdefault_live.jpg"
+  ],
+  "camera label: Snow Stake Mid-Mtn (cleared 500am)",
+  false
+ ],
+ "sunlight": [
+  "16:00",
+  [
+   "https://g1.ipcamlive.com/player/snapshot.php?alias=sunlightsnowstake",
+   "https://webcams.opensnow.com/current/3337.jpg"
+  ],
+  "sunlightmtn.com: 'the snow stake is cleared daily at 4pm'",
+  false
+ ],
+ "telluride": [
+  "16:00",
+  [
+   "https://g1.ipcamlive.com/player/snapshot.php?alias=powcam",
+   "https://webcams.opensnow.com/current/1247.jpg"
+  ],
+  "camera label: Snow Stake (cleared 400pm)",
+  false
+ ],
+ "vail": [
+  "05:00",
+  [
+   "https://webcams.opensnow.com/current/2452.jpg",
+   "https://player.brownrice.com/snapshot/vailsnowsummit"
+  ],
+  "camera label: Snow Stake Mid-Mtn (cleared 500am)",
+  false
+ ],
+ "winterpark": [
+  "12:00",
+  [
+   "https://webcams.opensnow.com/current/2506.jpg",
+   "https://i.ytimg.com/vi/yj-5Q1vBMaA/maxresdefault_live.jpg",
+   "https://i.ytimg.com/vi/yj-5Q1vBMaA/hqdefault_live.jpg"
+  ],
+  "camera label: Snow Stake (cleared 12pm)",
+  false
+ ]
+}

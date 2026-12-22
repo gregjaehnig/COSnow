@@ -37,6 +37,7 @@ rows=list(_one.values())
 # the stake just before its last clearing (scripts/stakeclear.py), for the "Before clearing" view
 try:
     import stakeclear as _sc; PRE=json.load(open('stakecache/state.json')) if os.path.exists('stakecache/state.json') else {}; PLAN=_sc.plan()
+    json.dump({k:list(v) for k,v in sorted(PLAN.items())},open(_sc.PLANF,'w'),indent=1)
 except Exception as e: print('WARN stakes',e); PRE,PLAN={},{}
 def _hm(t):
     h,m=map(int,t.split(':')); return f'{h%12 or 12}{":%02d"%m if m else ""} {"am" if h<12 else "pm"}'

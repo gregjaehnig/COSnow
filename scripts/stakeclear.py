@@ -7,7 +7,7 @@ run nearest the clearing overwrites earlier ones, so stakecache/<resort>.jpg end
 Clearing times come from the stake camera labels ("cleared 500am"), else content/stake_clear.json. The stills live in
 stakecache/ (kept between runs by the workflow's cache, not committed) and are copied to dist/stakes/ when the page
 is published. Run early in the refresh, so it lands before the clearing."""
-import os,re,json,io,time,datetime,zoneinfo,urllib.request,email.utils
+import os,sys,re,json,io,time,datetime,zoneinfo,urllib.request,email.utils
 TZ=zoneinfo.ZoneInfo('America/Denver'); NOW=datetime.datetime.now(TZ)
 DIR='stakecache'; os.makedirs(DIR,exist_ok=True)
 UA={'User-Agent':'COSnow-page/1.0 (+https://github.com/gregjaehnig/COSnow)'}
@@ -15,6 +15,7 @@ def load(p,d):
     try: return json.load(open(p))
     except Exception: return d
 C=load('data/cams.json',{}); RC=load('history/resort_cams.json',{}); OV=load('content/stake_clear.json',{})
+PLANF='history/stake_plan.json'   # written after the camera list is read, so the next run's early step has it
 ST=load(f'{DIR}/state.json',{})
 def parse(name):
     m=re.search(r'cleared\s+(?:at\s+)?(\d{1,4})\s*(am|pm)',name or '',re.I)
@@ -66,7 +67,10 @@ def small(b):
         im=Image.open(io.BytesIO(b)).convert('RGB'); im.thumbnail((960,720)); o=io.BytesIO(); im.save(o,'JPEG',quality=80,optimize=True); return o.getvalue()
     except Exception: return b
 if __name__=='__main__':
-    changed=False; P=plan(); due=[]
+    if len(sys.argv)>1 and sys.argv[1]=='--save-plan':   # called by extras.py once the camera list is fresh
+        json.dump({k:list(v) for k,v in sorted(plan().items())},open(PLANF,'w'),indent=1); raise SystemExit
+    P={k:tuple(v) for k,v in load(PLANF,{}).items()} if not C else plan()   # early in a run data/cams.json is not there yet
+    changed=False; due=[]
     for k,(clear,urls,frm,unsure) in sorted(P.items()):
         h,m=map(int,clear.split(':')); c=NOW.replace(hour=h,minute=m,second=0,microsecond=0)
         mins=(c-NOW).total_seconds()/60
