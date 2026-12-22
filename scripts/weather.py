@@ -110,7 +110,7 @@ MD=max([MD]+[v for e in EST.values() for v in e[0]])   # one inch scale for past
 rows=[]
 for k,w in sorted(W.items(),key=lambda kv:-((kv[1]['fs'][0]['s'] if kv[1]['fs'] else 0) or 0)):
     ps=P.get(k,'other'); rr=w.get('rr') or {}; now=w['now']; hd=w['hd'][-15:]; fd=w['fd'][:15]
-    s=[f'<svg viewBox="0 0 {WIDTH} 162" width="{WIDTH}" data-full="0 0 {WIDTH} 162" data-short="{XH+10*CW-4} 0 {XF+5*CW-(XH+10*CW)+8} 162" class="tl" role="img" aria-label="{esc(w["name"])}: daily snowfall for the past 15 days and the daily outlook for the next 15">']
+    s=[f'<svg viewBox="0 0 {WIDTH} 162" width="{WIDTH}" data-win="{XF+5*CW-(XH+10*CW)+8}" class="tl" role="img" aria-label="{esc(w["name"])}: daily snowfall for the past 15 days and the daily outlook for the next 15">']
     s.append(f'<path class="ax" d="M{XH},{BASE} H{XC-6} M{XF},{BASE} H{WIDTH-6}"/>')
     ht=['Prev 11–15 days','Prev 6–10 days','Prev 1–5 days']; ft=['Next 1–5 days','Next 6–10 days','Next 11–15 days']
     for i,e in enumerate(w['hs'][:3]): s.append(bracket(XH+i*5*CW,XH+(i+1)*5*CW,ht[i],f'{n(e["s"])}″'))
@@ -125,12 +125,14 @@ for k,w in sorted(W.items(),key=lambda kv:-((kv[1]['fs'][0]['s'] if kv[1]['fs'] 
         ptip=''
         if pr:
             ptip=f'; the morning before, this page expected about {n(pr[0])}″'+(f' ({n(pr[1])} to {n(pr[2])}″)' if pr[2]>pr[1] else '')
+            s.append(f'<text class="pf{"" if pr[0]>0 else " pf0"}" x="{cx}" y="134">{n(pr[0])}″</text>')   # what this page forecast, under the bar
             if pr[0]>0: s.append(f'<rect class="pred" x="{cx-BW/2-1.5}" y="{BASE-ph:.1f}" width="{BW+3}" height="{ph:.1f}" rx="3"/>')
         s.append(f'<rect class="hit" x="{cx-CW/2}" y="{TOP-8}" width="{CW}" height="92" data-tip="{esc(w["name"])} · {esc(e["l"])}: {n(e["s"])}″ new snow reported, {n(round(e["d"]) if e.get("d") is not None else None)}″ base{ptip}"/>')
     last=hd[-1] if hd else {}
     s.append(f'<rect class="cbox" x="{XC}" y="2" width="{CEN}" height="158" rx="6"/><text class="ct" x="{XC+CEN/2}" y="20">Last 24 hours</text><rect class="cin" x="{XC+12}" y="30" width="{CEN-24}" height="58" rx="5"/><text class="cv" x="{XC+CEN/2}" y="71">{n(last.get("s"))}″</text>')
     s.append(f'<text class="cs" x="{XC+CEN/2}" y="106">Base {n(round(last["d"]) if last.get("d") is not None else None)}″</text>')
     for yy,t in ((134,'High'),(145,'Low'),(156,'Precip chance')): s.append(f'<text class="rl" x="{XC+CEN-8}" y="{yy}">{t} ›</text>')
+    s.append(f'<text class="rl lft" x="{XC+8}" y="134">‹ Forecast</text>')
     est,elo,ehi=EST[k]
     for i,e in enumerate(fd):
         cx=XF+i*CW+CW/2; lv=e.get('lv') or 0; v=est[i] if i<len(est) else 0
