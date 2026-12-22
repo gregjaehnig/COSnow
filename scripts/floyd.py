@@ -147,6 +147,12 @@ if __name__=='__main__':
             r=sat(mth); print('floyd: satellite',mth or TODAY[:7],r['date'] if r else 'nothing new')
             if r and sample(r['date']): print('floyd: satellite reading added for',r['date'])
     except Exception as e: print('WARN floyd satellite',type(e).__name__,str(e)[:160])
+    try:   # the evened-out view: one base picture, and only what changed along the road
+        import floydsat
+        for s_ in st['sat']:
+            if floydsat.add(s_['date'],get): print('floyd: change layer added for',s_['date'])
+        A=floydsat.render(); json.dump(A,open('history/floyd_satchg.json','w')); print('floyd: change layers',len(A),'latest',A[-1] if A else None)
+    except Exception as e: print('WARN floyd change layers',type(e).__name__,str(e)[:160])
 
     # ---------- CDOT cameras in the work zone (COtrip, needs COTRIP_API_KEY)
     KEY=os.environ.get('COTRIP_API_KEY','').strip()

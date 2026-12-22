@@ -103,16 +103,32 @@ if ups or ch:
     a=''.join(f'<li><a href="{esc(u["url"])}">{esc(u["title"].replace("I-70 Floyd Hill Project Update ",""))}</a></li>' for u in ups[:5])
     b=''.join(f'<li><time>{esc(c["date"])}</time> {esc(c["text"])}'+(f' <a href="{esc(c["url"])}">source</a>' if c.get('url') else '')+'</li>' for c in ch[:8])
     out.append('<section class="panel fhn">'+(f'<div><h3>CDOT weekly updates</h3><ul>{a}</ul></div>' if a else '')+(f'<div><h3>Changes noticed</h3><ul>{b}</ul></div>' if b else '<div><h3>Changes noticed</h3><p class="note">Nothing yet. A new dashboard, a new weekly update, or a change to CDOT\'s schedule or cost wording will be listed here.</p></div>')+'</section>')
-# ---------- satellite
+# ---------- satellite: one evened-out base picture with only the changes along the road on top; the raw pictures stay a tap away
 sat=[s for s in (S.get('sat') or []) if os.path.exists(s['file'])]
 if sat:
+    import glob as _g
+    CH={os.path.basename(f)[4:14]:f for f in _g.glob('photos/floyd/chg_*.png')}
+    try: AC=dict(json.load(open('history/floyd_satchg.json')))
+    except Exception: AC={}
+    def chg(d):   # the newest change layer from a snow-free picture on or before this date
+        k=[x for x in sorted(CH) if x<=d]; return (CH[k[-1]],AC.get(k[-1])) if k else (None,None)
+    ev=os.path.exists('photos/floyd/base.jpg') and bool(CH)
     lab=lambda s:D(s['date']).strftime('%b %Y'); cur=sat[-1]
-    btn=''.join(f'<button type="button" data-sat="{esc(s["file"])}" data-cap="{day(D(s["date"]))}" aria-pressed="{"true" if s is cur else "false"}">{lab(s)}</button>' for s in sat)
-    out.append(f'<section class="panel"><h3>From orbit</h3><div class="picker fhsat"><button type="button" id="fhplay" class="play" aria-pressed="false">▶ Play</button>{btn}</div><figure class="fhimg"><img id="fhsat" src="{esc(cur["file"])}" loading="lazy" alt="Satellite picture of I-70 from eastern Idaho Springs to the top of Floyd Hill" width="1800" height="1120"><figcaption><span id="fhcap">{day(D(cur["date"]))}</span>. Idaho Springs is at the left, the top of Floyd Hill at the lower right. Sentinel-2, European Space Agency.</figcaption></figure></section>')
+    def b(s):
+        f,a=chg(s['date']); cap=day(D(s['date']))+(f'. About {a} acres changed along the road since 2024' if a else '')
+        return f'<button type="button" data-sat="{esc(s["file"])}" data-chg="{esc(f or "")}" data-cap="{esc(cap)}" aria-pressed="{"true" if s is cur else "false"}">{lab(s)}</button>'
+    btn=''.join(b(s) for s in sat); f0,a0=chg(cur['date']); cap0=day(D(cur['date']))+(f'. About {a0} acres changed along the road since 2024' if a0 else '')
+    tog=('<div class="picker fhmode" role="group" aria-label="Picture"><button type="button" data-mode="ev" aria-pressed="true">Changes only</button><button type="button" data-mode="raw" aria-pressed="false">Raw pictures</button></div>') if ev else ''
+    under='photos/floyd/base.jpg' if ev else cur['file']
+    leg=('<p class="fhleg"><span><i style="background:#f47b20"></i>changed since 2024</span><span><i style="background:#ffd60a"></i>new this picture</span></p>') if ev else ''
+    out.append(f'<section class="panel"><h3>From orbit</h3>{tog}<div class="picker fhsat"><button type="button" id="fhplay" class="play" aria-pressed="false">▶ Play</button>{btn}</div><figure class="fhimg{" ev" if ev else ""}"><div class="fhstack"><img id="fhsat" src="{esc(under)}" data-base="{esc(under)}" data-raw="{esc(cur["file"])}" loading="lazy" alt="Satellite picture of I-70 from eastern Idaho Springs to the top of Floyd Hill" width="1800" height="1120">'
+               +(f'<img id="fhchg" src="{esc(f0)}" alt="" width="1800" height="1120">' if ev else '')+f'</div>{leg}<figcaption><span id="fhcap">{esc(cap0)}</span>. Idaho Springs is at the left, the top of Floyd Hill at the lower right. Sentinel-2, European Space Agency.'
+               +'</figcaption></figure></section>')
 # ---------- cameras
 cams=[c for c in (S.get('cams') or []) if c.get('img')]
 if cams:
     out.append('<section class="panel"><h3>CDOT cameras in the work zone</h3><div class="camgrid">'+''.join(f'<figure class="cam"><img class="rimg" data-src="{esc(c["img"])}" alt="{esc(c["name"])}" width="640" height="360"><figcaption><p class="meta"><span>{esc(c["name"])}</span></p></figcaption></figure>' for c in cams[:9])+'</div></section>')
+out.append('<p class="lede">From orbit, "Changes only": every Sentinel-2 picture is colour-matched to one base picture, a cloud-free blend of the summers of 2023 and 2024, so season, haze and sun angle mostly cancel out. Only 10 m squares within about 120 m of the road that lost their plants or turned much brighter than the base, on two pictures running, are drawn on top, and once counted they stay. Winter pictures keep the last snow-free layer, since snow hides the ground. "Raw pictures" shows each satellite picture as taken.</p>')
 out.append('<p class="lede">Schedule used is the share of time passed between the start of construction and the end of 2029; CDOT gives only the year. Paid for is the share of the four construction contracts CDOT reports as paid, which trails the work. Each finish estimate carries the last six months of payments forward, which is crude. On the map, the central section is read from satellite pictures every 10 metres: started means the plant cover has gone, surfaced means the ground has turned much brighter than asphalt. It cannot see individual piers, and asphalt will not register as surfaced.</p>')
 out.append('</div>')
 os.makedirs('data',exist_ok=True); open('data/floyd.html','w').write(''.join(out))
