@@ -288,7 +288,10 @@
 "Second Chance",
 "Elkhorn Skiway",
 "Holden SKiway",
-"McCoy Skiway"
+"McCoy Skiway",
+"Barrel Stave",
+"Lower Latigo",
+"Upper Latigo"
 ]
 },
 "breckenridge": {
@@ -508,7 +511,14 @@
 "Spaulding Ridge",
 "Calendar Chute",
 "Union Peak",
-"Ute Overlook"
+"Ute Overlook",
+"Leap Frog (U)",
+"Lower Enchanted Forest",
+"Ore Deal",
+"Slot Car Track",
+"Tempo",
+"Union Gap",
+"Wheeler Creek"
 ]
 },
 "crestedbutte": {
@@ -976,7 +986,10 @@
 "Hanging Vly Headwall",
 "High Alpine Uphill Route",
 "Turkey Trot",
-"Hanging Vly Glades"
+"Hanging Vly Glades",
+"Naked Lady",
+"Slider (Upper)",
+"Scooper (Lower)"
 ]
 },
 "steamboat": {
