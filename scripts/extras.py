@@ -23,13 +23,16 @@ def poster(src):
 rows=[]
 for k,r in C.items():
     rc=(RC.get(k) or {}).get('cams') or []
-    if rc and not any(c.get('yt') for c in r['cams']):
+    if rc:
         # the resort's own stake camera, read from its webcam page
         first=r['cams'][0] if r['cams'] else {}
         rows+= [(k,r,dict(name=x['title'] if 'stake' in (x.get('title') or '').lower() else 'Snow stake' if x.get('stake',True) else (x.get('title') or 'Mountain cam').title() if len(rc)>1 and len({y.get('title') for y in rc})>1 else 'Mountain cam',share=first.get('share'),by=first.get('by'),by_url=RC[k]['page'],media=x)) for x in rc]
-    else: rows+=[(k,r,c) for c in r['cams']]
+    rows+=[(k,r,c) for c in r['cams']]   # OpenSnow's cameras too; the best one is chosen below
+# one tile per resort: a camera the page can show beats a link-only one, and the resort's own stake camera beats OpenSnow's
+def _rank(c): return (0 if c.get('media') else 1 if c.get('yt') else 2, 0 if 'stake' in (c.get('name') or '').lower() else 1)
 _one={}
-for _r in rows: _one.setdefault(_r[0],_r)   # one tile per resort: its first camera
+for _r in rows:
+    if _r[0] not in _one or _rank(_r[2])<_rank(_one[_r[0]][2]): _one[_r[0]]=_r
 rows=list(_one.values())
 for k,r,c in sorted(rows,key=lambda x:x[1]['name']):
     ps=of(k); by=c.get('by_url') or ''
