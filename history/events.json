@@ -7038,5 +7038,37 @@
 "kind": "trail",
 "item": "Endeavor",
 "diff": "k"
+},
+{
+"t": "2026-12-22T12:10:06.342642-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Bridle",
+"diff": "g"
+},
+{
+"t": "2026-12-22T12:10:06.342642-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Cataract",
+"diff": "k"
+},
+{
+"t": "2026-12-22T12:10:06.342642-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Spider",
+"diff": "k"
+},
+{
+"t": "2026-12-22T12:10:06.342642-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Web",
+"diff": "k"
 }
 ]
