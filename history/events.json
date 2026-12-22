@@ -7166,5 +7166,21 @@
 "kind": "trail",
 "item": "Assay Hill",
 "diff": "g"
+},
+{
+"t": "2026-12-22T13:40:00.596326-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Mad Tea Party",
+"diff": "g"
+},
+{
+"t": "2026-12-22T13:40:00.596326-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Big Al's",
+"diff": "g"
 }
 ]
