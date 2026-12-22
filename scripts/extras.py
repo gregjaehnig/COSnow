@@ -34,6 +34,20 @@ _one={}
 for _r in rows:
     if _r[0] not in _one or _rank(_r[2])<_rank(_one[_r[0]][2]): _one[_r[0]]=_r
 rows=list(_one.values())
+# the stake just before its last clearing (scripts/stakeclear.py), for the "Before clearing" view
+try:
+    import stakeclear as _sc; PRE=json.load(open('stakecache/state.json')) if os.path.exists('stakecache/state.json') else {}; PLAN=_sc.plan()
+except Exception as e: print('WARN stakes',e); PRE,PLAN={},{}
+def _hm(t):
+    h,m=map(int,t.split(':')); return f'{h%12 or 12}{":%02d"%m if m else ""} {"am" if h<12 else "pm"}'
+def pre(k):
+    p=PRE.get(k)
+    if p and os.path.exists(f'stakecache/{k}.jpg'):
+        at=datetime.datetime.fromisoformat(p['at']); v=at.strftime('%m%d%H%M')
+        cap=f'{at.strftime("%b %-d")} {_hm(at.strftime("%H:%M"))}'; full=f'Taken {cap}, before the {_hm(p["clear"])} clearing'+(' (clearing time unconfirmed)' if p.get('unsure') else '')
+        return f' data-pre="stakes/{k}.jpg?v={v}" data-precap="{esc(cap)}" data-prefull="{esc(full)}"'
+    if k in PLAN: return f' data-precap="{esc("Cleared at "+_hm(PLAN[k][0])+" · no picture yet")}"'
+    return ' data-precap="No clearing time posted"'
 for k,r,c in sorted(rows,key=lambda x:x[1]['name']):
     ps=of(k); by=c.get('by_url') or ''
     if by and not by.startswith('http'): by='https://'+by
@@ -42,7 +56,7 @@ for k,r,c in sorted(rows,key=lambda x:x[1]['name']):
     elif c.get('media') and c['media']['kind']=='img': media=f'<img class="rimg" data-src="{esc(c["media"]["src"])}" alt="{esc(r["name"])} camera" width="640" height="360">'
     elif c.get('media'): media=f'<button type="button" class="yt" data-frame="{esc(c["media"]["src"])}" aria-label="Play the {esc(r["name"])} camera">{poster(c["media"]["src"])}<span>Play resort cam</span></button>'
     else: media=''
-    out.append(f'<figure class="cam{"" if (c.get("yt") or c.get("media")) else " link"}" data-pass="{ps}">{media}<figcaption><h2>{esc(r["name"])}</h2><p class="meta"><span class="tag">{PL[ps]}</span><span>{esc(c["name"])}</span></p><p class="cambtns"><a class="btn" href="{esc(c["share"] or "")}">{"Open on OpenSnow" if (c.get("yt") or c.get("media")) else "See the stake on OpenSnow"}</a>{src}</p></figcaption></figure>')
+    out.append(f'<figure class="cam{"" if (c.get("yt") or c.get("media")) else " link"}" data-pass="{ps}"{pre(k)}>{media}<figcaption><h2>{esc(r["name"])}</h2><p class="meta"><span class="tag">{PL[ps]}</span><span>{esc(c["name"])}</span></p><p class="cambtns"><a class="btn" href="{esc(c["share"] or "")}">{"Open on OpenSnow" if (c.get("yt") or c.get("media")) else "See the stake on OpenSnow"}</a>{src}</p></figcaption></figure>')
 cams=''.join(out)
 # --- traffic
 # Free-flow minutes from the resort lot to the point where eastbound backups usually start:

@@ -15,6 +15,13 @@ function center(){[].forEach.call(document.querySelectorAll('.tlwrap'),function(
 btns.forEach(function(b){b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');if(!document.getElementById('view-history').hidden)hf=1;draw();fit()})});draw();
 /* snow stakes wall: pick the number of columns that lets every visible camera fit on the screen */
 var grid=document.querySelector('#view-cams .camgrid'),camx=null,pa=false;
+/* Live / Before clearing: swap every tile to the still saved just before its last clearing */
+(function(){var vc=document.getElementById('view-cams'),bs=document.querySelectorAll('.stakemode button');if(!vc||!bs.length)return;
+function set(m){vc.classList.toggle('precl',m==='pre');[].forEach.call(bs,function(b){b.setAttribute('aria-pressed',b.dataset.sm===m?'true':'false')});try{localStorage.setItem('stakemode',m)}catch(e){}
+if(m!=='pre')return;[].forEach.call(vc.querySelectorAll('.cam'),function(f){if(f.querySelector('.preimg,.prenone'))return;var x;
+if(f.dataset.pre){x=document.createElement('img');x.className='preimg';x.alt=f.querySelector('h2').textContent+' snow stake. '+f.dataset.prefull;x.title=f.dataset.prefull;x.src=f.dataset.pre}else{x=document.createElement('div');x.className='prenone';x.textContent=f.dataset.precap||''}
+f.insertBefore(x,f.firstChild);if(f.dataset.pre){var bd=document.createElement('span');bd.className='prebadge';bd.textContent=f.dataset.precap;f.insertBefore(bd,x.nextSibling)}})}
+[].forEach.call(bs,function(b){b.addEventListener('click',function(e){e.stopPropagation();set(b.dataset.sm)})});var sv=null;try{sv=localStorage.getItem('stakemode')}catch(e){}if(sv==='pre')set('pre')})();
 function fit(){if(!grid||!grid.offsetParent)return;var n=[].filter.call(grid.children,function(f){return !f.hidden}).length;if(!n)return;var bn=document.querySelector('.bnav'),top=grid.getBoundingClientRect().top+window.scrollY,H=window.innerHeight-top-(bn&&getComputedStyle(bn).display!=='none'?bn.offsetHeight+8:16),W=grid.clientWidth,g=4,c=1;
 for(;c<n;c++){var w=(W-g*(c-1))/c,r=Math.ceil(n/c);if(r*(w*9/16)+g*(r-1)<=H)break}w=(W-g*(c-1))/c;r=Math.ceil(n/c);
 /* then make the rows taller to use the rest of the screen (snow stakes are tall), up to a little taller than square */

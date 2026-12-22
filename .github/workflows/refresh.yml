@@ -41,6 +41,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Restore the before-clearing snow stake stills
+        uses: actions/cache/restore@v4
+        with:
+          path: stakecache
+          key: stakes-${{ github.run_id }}
+          restore-keys: stakes-
+      - name: Save each snow stake just before it is cleared
+        id: stakes
+        run: |
+          pip install --quiet pillow
+          python3 scripts/stakeclear.py || echo "WARN stakes"
       - name: Install browser
         run: |
           pip install --quiet pypdf rasterio numpy pillow scipy   # scripts/floyd.py: CDOT dashboard PDFs and satellite pictures; scipy for the change layers
@@ -79,6 +90,19 @@ jobs:
               gh api "repos/$GITHUB_REPOSITORY/issues" -f title="I-70 CLOSED ${dir}" -f body="@$GITHUB_REPOSITORY_OWNER $where https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/#traffic" >/dev/null
             done
           fi
+      - name: Add the before-clearing stills to the page (kept in the cache, not committed)
+        run: mkdir -p dist/stakes && cp stakecache/*.jpg dist/stakes/ 2>/dev/null || true
+      - name: Keep the before-clearing stills for the next run
+        if: steps.stakes.outputs.changed == 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: stakecache
+          key: stakes-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Drop older copies of the stills
+        if: steps.stakes.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh cache list --key stakes- --sort created_at --order desc --limit 50 --json id -q '.[2:][].id' | xargs -r -n1 gh cache delete || true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
@@ -93,7 +117,7 @@ jobs:
         uses: actions/deploy-pages@v4
   next:
     # Keeps the page updating on time without GitHub's scheduler: wait for the next slot
-    # (:07 and :37 past the hour, 4:07 am to 7:37 pm MST), then start the next run.
+    # (:07 and :37 past the hour, 3:37 am to 7:37 pm MST), then start the next run.
     # While the owner has a "Watch I-70" issue open the slots run on to 11:37 pm, for the drive home.
     # A newer run cancels an older waiting one, so there is only ever one chain.
     needs: refresh
@@ -115,7 +139,7 @@ jobs:
           import datetime as d, os
           last=6 if os.environ.get('LATE','0') not in ('','0') else 2   # last slot hour in UTC: 06:37 is 11:37 pm MST, 02:37 is 7:37 pm
           now=d.datetime.now(d.timezone.utc); t=(now+d.timedelta(minutes=15)).replace(second=0,microsecond=0)
-          while not (t.minute in (7,37) and (11<=t.hour<=23 or t.hour<=last)): t+=d.timedelta(minutes=1)
+          while not (t.minute in (7,37) and (11<=t.hour<=23 or t.hour<=last or (t.hour==10 and t.minute==37))): t+=d.timedelta(minutes=1)   # 3:37 am too, for Copper's stake (cleared at 4)
           wait=int((t-now).total_seconds()); cap=5*3600
           print(min(wait,cap), 'refresh' if wait<=cap else 'relay')
           PY

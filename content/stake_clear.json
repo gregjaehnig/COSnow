@@ -1,0 +1,6 @@
+{
+  "_note": "Clearing times not in the camera labels. HH:MM, Mountain time. Each entry says where the time came from.",
+  "skicooper": {"clear": "05:00", "from": "skicooper.com: 'cleared by snow reporters each morning around 5am'"},
+  "sunlight": {"clear": "16:00", "from": "sunlightmtn.com: 'the snow stake is cleared daily at 4pm'"},
+  "loveland": {"clear": "16:00", "from": "OpenSnow listing; not confirmed by Loveland", "unsure": true}
+}
