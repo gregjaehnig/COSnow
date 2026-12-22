@@ -7142,5 +7142,29 @@
 "kind": "trail",
 "item": "G-1",
 "diff": "k"
+},
+{
+"t": "2026-12-22T13:09:47.252966-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Little Burn",
+"diff": "b"
+},
+{
+"t": "2026-12-22T13:09:47.252966-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "lift",
+"item": "Assay Hill",
+"diff": null
+},
+{
+"t": "2026-12-22T13:09:47.252966-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Assay Hill",
+"diff": "g"
 }
 ]
