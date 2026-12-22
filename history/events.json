@@ -6798,5 +6798,21 @@
 "kind": "trail",
 "item": "Easy Street",
 "diff": "p"
+},
+{
+"t": "2026-12-22T07:39:37.706364-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Pup",
+"diff": "b"
+},
+{
+"t": "2026-12-22T07:39:37.706364-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Gitalong Road - Lower",
+"diff": "g"
 }
 ]
