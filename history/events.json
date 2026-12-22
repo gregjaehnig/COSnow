@@ -6670,5 +6670,133 @@
 "kind": "trail",
 "item": "Windisch Way",
 "diff": "g"
+},
+{
+"t": "2026-12-22T07:10:19.907264-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "lift",
+"item": "Outback Express",
+"diff": null
+},
+{
+"t": "2026-12-22T07:10:19.907264-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Big Horn",
+"diff": "b"
+},
+{
+"t": "2026-12-22T07:10:19.907264-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Elk Run",
+"diff": "b"
+},
+{
+"t": "2026-12-22T07:10:19.907264-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Lodgepole",
+"diff": "b"
+},
+{
+"t": "2026-12-22T07:10:19.907264-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Porcupine",
+"diff": "b"
+},
+{
+"t": "2026-12-22T07:10:19.907264-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "The Willows",
+"diff": "b"
+},
+{
+"t": "2026-12-22T07:10:19.907264-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Badger",
+"diff": "k"
+},
+{
+"t": "2026-12-22T07:10:19.907264-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Black Forest",
+"diff": "k"
+},
+{
+"t": "2026-12-22T07:10:19.907264-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Bushwhacker",
+"diff": "k"
+},
+{
+"t": "2026-12-22T07:10:19.907264-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Coyote Caper",
+"diff": "k"
+},
+{
+"t": "2026-12-22T07:10:19.907264-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Pika Glades",
+"diff": "k"
+},
+{
+"t": "2026-12-22T07:10:19.907264-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "The Grizz",
+"diff": "k"
+},
+{
+"t": "2026-12-22T07:10:19.907264-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Timberwolf",
+"diff": "k"
+},
+{
+"t": "2026-12-22T07:10:19.907264-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Wildfire",
+"diff": "k"
+},
+{
+"t": "2026-12-22T07:10:19.907264-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Wolverine",
+"diff": "k"
+},
+{
+"t": "2026-12-22T07:10:19.907264-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Easy Street",
+"diff": "p"
 }
 ]
