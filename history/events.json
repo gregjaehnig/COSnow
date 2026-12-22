@@ -6918,5 +6918,61 @@
 "kind": "trail",
 "item": "Scooper (Lower)",
 "diff": "g"
+},
+{
+"t": "2026-12-22T10:12:22.939779-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Mil Creek Road",
+"diff": "g"
+},
+{
+"t": "2026-12-22T10:12:22.939779-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Oh Bob",
+"diff": "b"
+},
+{
+"t": "2026-12-22T10:12:22.939779-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Harrier - Upper",
+"diff": "b"
+},
+{
+"t": "2026-12-22T10:12:22.939779-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Addy's",
+"diff": "k"
+},
+{
+"t": "2026-12-22T10:12:22.939779-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Centennial - Willy's Face",
+"diff": "k"
+},
+{
+"t": "2026-12-22T10:12:22.939779-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Gary\u2019s",
+"diff": "k"
+},
+{
+"t": "2026-12-22T10:12:22.939779-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Harrier - Lower",
+"diff": "k"
 }
 ]
