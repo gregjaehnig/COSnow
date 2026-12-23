@@ -7374,5 +7374,85 @@
 "kind": "trail",
 "item": "Avanti - Lower",
 "diff": "b"
+},
+{
+"t": "2026-12-23T07:09:49.050491-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "lift",
+"item": "Bar-UE",
+"diff": null
+},
+{
+"t": "2026-12-23T07:09:49.050491-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "lift",
+"item": "Bashor",
+"diff": null
+},
+{
+"t": "2026-12-23T07:09:49.050491-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "lift",
+"item": "Burgess Creek",
+"diff": null
+},
+{
+"t": "2026-12-23T07:09:49.050491-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "lift",
+"item": "Four Points",
+"diff": null
+},
+{
+"t": "2026-12-23T07:09:49.050491-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "lift",
+"item": "Mahogany Ridge Express",
+"diff": null
+},
+{
+"t": "2026-12-23T07:09:49.050491-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "lift",
+"item": "Morningside",
+"diff": null
+},
+{
+"t": "2026-12-23T07:09:49.050491-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "lift",
+"item": "Pony Express",
+"diff": null
+},
+{
+"t": "2026-12-23T07:09:49.050491-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "lift",
+"item": "Storm Peak Express",
+"diff": null
+},
+{
+"t": "2026-12-23T07:09:49.050491-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Cub",
+"diff": "b"
+},
+{
+"t": "2026-12-23T07:09:49.050491-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Wild Blue Way",
+"diff": "g"
 }
 ]
