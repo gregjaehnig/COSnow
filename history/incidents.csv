@@ -256,3 +256,4 @@ first_seen,last_seen,road,dir,mile,type,full_closure,message
 2612230741,2612230840,I-70,east,244,Safety Closure,1,Between Exit 243: Hidden Valley and Exit 244: US 6 (near Floyd Hill) at Mile Point 244. Road closed expect delays due to safety concerns. Comment: Due to sun gl
 2612231010,2612231010,I-70,east,242.4,Disabled Vehicle,0,Between I-70 Business and Exit 243: Hidden Valley (Idaho Springs) at Mile Point 242.4. The right lane is closed due to a stalled vehicle.
 2612221509,2612231210,I-70,east,209,Chain Law Code 18,0,Between Exit 203: East Frisco (Silverthorne) and Exit 216: US 6; Loveland Pass (6 miles east of the Dillon area) from Mile Point 205 to Mile Point 213. Commerci
+2612231210,2612231240,US 6,east,224,Disabled Vehicle,1,Between Mile Point 222 and I-70; Loveland Pass (5 miles east of the Keystone area) at Mile Point 224. Road closed expect delays due to a stalled vehicle.
