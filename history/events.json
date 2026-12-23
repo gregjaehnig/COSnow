@@ -7366,5 +7366,13 @@
 "kind": "trail",
 "item": "West Wall",
 "diff": "b"
+},
+{
+"t": "2026-12-23T06:39:42.473740-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Avanti - Lower",
+"diff": "b"
 }
 ]
