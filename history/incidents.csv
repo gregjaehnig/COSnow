@@ -262,3 +262,6 @@ first_seen,last_seen,road,dir,mile,type,full_closure,message
 2612230340,2612231340,US 285,north,239.5,Chain Law Code 18,0,Between Pine Valley Road (7 miles south of the Aspen Park area) and C-470 (Dakota Ridge) from Mile Point 229 to Mile Point 250. Commercial Motor Vehicles (CMV) 
 2612231410,2612231440,I-70,east,180,Safety Closure,1,Between Exit 180: East Vail and Exit 190: Vail Pass Summit (Vail) at Mile Point 180. Road closed expect delays due to safety concerns.
 2612231340,2612231509,I-70,east,213.5,Continuous Flow Metering,0,Between CO 9 and Exit 216: US 6; Loveland Pass (6 miles east of the Dillon area) at Mile Point 213.5. Traffic metering is in effect.
+2612220410,2612231540,US 24,east,151,Chain Law Code 18,0,Between Cross Creek Road (Minturn) and Water Street (near Red Cliff) from Mile Point 148 to Mile Point 154. Commercial Motor Vehicles (CMV) must have chains or 
+2612231144,2612231540,I-70,west,237.1,MEXL Open,0,
+2612231540,2612231540,I-70,east,245.5,Disabled Vehicle,0,Between Exit 244: US 6 and Exit 248: Beaver Brook/Floyd Hill (near Floyd Hill) at Mile Point 245.5. The right lane is closed due to a stalled vehicle.
