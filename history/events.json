@@ -7262,5 +7262,93 @@
 "kind": "trail",
 "item": "See and Ski",
 "diff": "g"
+},
+{
+"t": "2026-12-23T05:09:54.046662-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "lift",
+"item": "Lumberjack",
+"diff": null
+},
+{
+"t": "2026-12-23T05:09:54.046662-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Clear Cut",
+"diff": "b"
+},
+{
+"t": "2026-12-23T05:09:54.046662-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Fairway",
+"diff": "g"
+},
+{
+"t": "2026-12-23T05:09:54.046662-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "I-Way",
+"diff": "g"
+},
+{
+"t": "2026-12-23T05:09:54.046662-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Jackstraw Trees",
+"diff": "b"
+},
+{
+"t": "2026-12-23T05:09:54.046662-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Kokomo Glade",
+"diff": "g"
+},
+{
+"t": "2026-12-23T05:09:54.046662-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Loverly Lane",
+"diff": "g"
+},
+{
+"t": "2026-12-23T05:09:54.046662-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Prospector",
+"diff": "g"
+},
+{
+"t": "2026-12-23T05:09:54.046662-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Roundabout (U)",
+"diff": "g"
+},
+{
+"t": "2026-12-23T05:09:54.046662-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "West Ten Mile",
+"diff": "g"
+},
+{
+"t": "2026-12-23T05:09:54.046662-07:00",
+"resort": "loveland",
+"rname": "Loveland",
+"kind": "trail",
+"item": "Tempest",
+"diff": "b"
 }
 ]

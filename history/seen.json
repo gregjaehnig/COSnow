@@ -465,7 +465,8 @@
 "Storm King",
 "Glide",
 "Rendezvous",
-"Slingshot"
+"Slingshot",
+"Lumberjack"
 ],
 "trails": [
 "Bouncer (L)",
@@ -551,7 +552,16 @@
 "Little Burn",
 "Slip Not",
 "Family Cross",
-"See and Ski"
+"See and Ski",
+"Clear Cut",
+"Fairway",
+"I-Way",
+"Jackstraw Trees",
+"Kokomo Glade",
+"Loverly Lane",
+"Prospector",
+"Roundabout (U)",
+"West Ten Mile"
 ]
 },
 "crestedbutte": {
@@ -763,7 +773,8 @@
 "Upper Richards Run",
 "Waterfall",
 "Nix Nox",
-"All Smiles"
+"All Smiles",
+"Tempest"
 ]
 },
 "monarch": {
