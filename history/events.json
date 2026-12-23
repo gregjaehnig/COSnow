@@ -7630,5 +7630,29 @@
 "kind": "trail",
 "item": "Headwall",
 "diff": "b"
+},
+{
+"t": "2026-12-23T14:09:54.902792-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Quick Getaway",
+"diff": "b"
+},
+{
+"t": "2026-12-23T14:09:54.902792-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Rettas Run",
+"diff": "k"
+},
+{
+"t": "2026-12-23T14:09:54.902792-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Ashcat",
+"diff": "k"
 }
 ]
