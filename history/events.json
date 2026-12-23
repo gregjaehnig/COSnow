@@ -7462,5 +7462,29 @@
 "kind": "lift",
 "item": "Pallavicini Lift",
 "diff": null
+},
+{
+"t": "2026-12-23T09:40:20.651131-07:00",
+"resort": "arapahoebasin",
+"rname": "Arapahoe Basin",
+"kind": "trail",
+"item": "West Wall Road",
+"diff": "b"
+},
+{
+"t": "2026-12-23T09:40:20.651131-07:00",
+"resort": "arapahoebasin",
+"rname": "Arapahoe Basin",
+"kind": "trail",
+"item": "Grizzly Road",
+"diff": "b"
+},
+{
+"t": "2026-12-23T09:40:20.651131-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Dally - Lower",
+"diff": "g"
 }
 ]
