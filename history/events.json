@@ -7454,5 +7454,13 @@
 "kind": "trail",
 "item": "Wild Blue Way",
 "diff": "g"
+},
+{
+"t": "2026-12-23T09:10:30.262366-07:00",
+"resort": "arapahoebasin",
+"rname": "Arapahoe Basin",
+"kind": "lift",
+"item": "Pallavicini Lift",
+"diff": null
 }
 ]
