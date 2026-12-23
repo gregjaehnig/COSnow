@@ -7702,5 +7702,21 @@
 "kind": "trail",
 "item": "Sizzler",
 "diff": "k"
+},
+{
+"t": "2026-12-23T16:10:22.354877-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "lift",
+"item": "High Noon Express #5",
+"diff": null
+},
+{
+"t": "2026-12-23T16:10:22.354877-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "lift",
+"item": "Sun Up Express #9",
+"diff": null
 }
 ]
