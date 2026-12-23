@@ -7654,5 +7654,53 @@
 "kind": "trail",
 "item": "Ashcat",
 "diff": "k"
+},
+{
+"t": "2026-12-23T15:40:22.681140-07:00",
+"resort": "breckenridge",
+"rname": "Breckenridge",
+"kind": "trail",
+"item": "Park Lane",
+"diff": "g"
+},
+{
+"t": "2026-12-23T15:40:22.681140-07:00",
+"resort": "breckenridge",
+"rname": "Breckenridge",
+"kind": "trail",
+"item": "Powerline",
+"diff": "g"
+},
+{
+"t": "2026-12-23T15:40:22.681140-07:00",
+"resort": "breckenridge",
+"rname": "Breckenridge",
+"kind": "trail",
+"item": "A Lift Line",
+"diff": "g"
+},
+{
+"t": "2026-12-23T15:40:22.681140-07:00",
+"resort": "breckenridge",
+"rname": "Breckenridge",
+"kind": "trail",
+"item": "Eldorado",
+"diff": "g"
+},
+{
+"t": "2026-12-23T15:40:22.681140-07:00",
+"resort": "breckenridge",
+"rname": "Breckenridge",
+"kind": "trail",
+"item": "Upper Lehman",
+"diff": "b"
+},
+{
+"t": "2026-12-23T15:40:22.681140-07:00",
+"resort": "breckenridge",
+"rname": "Breckenridge",
+"kind": "trail",
+"item": "Sizzler",
+"diff": "k"
 }
 ]
