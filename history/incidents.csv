@@ -265,3 +265,5 @@ first_seen,last_seen,road,dir,mile,type,full_closure,message
 2612220410,2612231540,US 24,east,151,Chain Law Code 18,0,Between Cross Creek Road (Minturn) and Water Street (near Red Cliff) from Mile Point 148 to Mile Point 154. Commercial Motor Vehicles (CMV) must have chains or 
 2612231144,2612231540,I-70,west,237.1,MEXL Open,0,
 2612231540,2612231540,I-70,east,245.5,Disabled Vehicle,0,Between Exit 244: US 6 and Exit 248: Beaver Brook/Floyd Hill (near Floyd Hill) at Mile Point 245.5. The right lane is closed due to a stalled vehicle.
+2612220410,2612231610,US 24,east,165,Chain Law Code 18,0,Between Camp Hale Pond (7 miles east of the Red Cliff area) and County Road 21 (3 miles west of the Leadville North area) from Mile Point 161 to Mile Point 169.
+2612231610,2612231610,US 285,north,197,Disabled Vehicle,0,At County Road 35 (13 miles north of the Fairplay area) at Mile Point 197. The right shoulder is closed due to a stalled vehicle. Slower speeds are advised.
