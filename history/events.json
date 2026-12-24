@@ -7910,5 +7910,37 @@
 "kind": "trail",
 "item": "Bingo",
 "diff": "k"
+},
+{
+"t": "2026-12-24T07:39:52.714248-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "The Slot",
+"diff": "b"
+},
+{
+"t": "2026-12-24T07:39:52.714248-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Over Yonder",
+"diff": "k"
+},
+{
+"t": "2026-12-24T07:39:52.714248-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Yonder",
+"diff": "k"
+},
+{
+"t": "2026-12-24T07:39:52.714248-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "lift",
+"item": "East River Express",
+"diff": null
 }
 ]
