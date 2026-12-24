@@ -7974,5 +7974,61 @@
 "kind": "trail",
 "item": "Upper Treasury",
 "diff": "b"
+},
+{
+"t": "2026-12-24T09:10:24.025815-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "lift",
+"item": "Wild Spur Express",
+"diff": null
+},
+{
+"t": "2026-12-24T09:10:24.025815-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "lift",
+"item": "Wild Spur Express Mid-Way Station",
+"diff": null
+},
+{
+"t": "2026-12-24T09:10:24.025815-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "lift",
+"item": "Larkspur Express",
+"diff": null
+},
+{
+"t": "2026-12-24T09:10:24.025815-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Bear Paw",
+"diff": "k"
+},
+{
+"t": "2026-12-24T09:10:24.025815-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Short Snort",
+"diff": "k"
+},
+{
+"t": "2026-12-24T09:10:24.025815-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Hyrup's",
+"diff": "k"
+},
+{
+"t": "2026-12-24T09:10:24.025815-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Lazy 8 Gully",
+"diff": "b"
 }
 ]

@@ -237,7 +237,11 @@
 "Spring Pitch",
 "Tower 7 Road",
 "FIS Slalom Hill",
-"Bell Meadow"
+"Bell Meadow",
+"Bear Paw",
+"Short Snort",
+"Hyrup's",
+"Lazy 8 Gully"
 ]
 },
 "beavercreek": {
@@ -259,7 +263,8 @@
 "Jitterbug",
 "Magic Carpet",
 "Trail Rider",
-"Rose Bowl Express"
+"Rose Bowl Express",
+"Larkspur Express"
 ],
 "trails": [
 "Haymeadow",
@@ -1355,7 +1360,9 @@
 "Galloping Goose",
 "Pony Express",
 "Super Gauge Express",
-"Sunnyside Express"
+"Sunnyside Express",
+"Wild Spur Express",
+"Wild Spur Express Mid-Way Station"
 ],
 "trails": [
 "Re-railer",
