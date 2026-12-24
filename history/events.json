@@ -7822,5 +7822,61 @@
 "kind": "trail",
 "item": "Wild Spur Trail Lower",
 "diff": "b"
+},
+{
+"t": "2026-12-24T05:39:54.594409-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "lift",
+"item": "Alpine",
+"diff": null
+},
+{
+"t": "2026-12-24T05:39:54.594409-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Bee Traverse",
+"diff": "k"
+},
+{
+"t": "2026-12-24T05:39:54.594409-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Formidable",
+"diff": "k"
+},
+{
+"t": "2026-12-24T05:39:54.594409-07:00",
+"resort": "loveland",
+"rname": "Loveland",
+"kind": "lift",
+"item": "Lift 6",
+"diff": null
+},
+{
+"t": "2026-12-24T05:39:54.594409-07:00",
+"resort": "loveland",
+"rname": "Loveland",
+"kind": "trail",
+"item": "Roulette",
+"diff": "b"
+},
+{
+"t": "2026-12-24T05:39:54.594409-07:00",
+"resort": "loveland",
+"rname": "Loveland",
+"kind": "trail",
+"item": "Keno",
+"diff": "b"
+},
+{
+"t": "2026-12-24T05:39:54.594409-07:00",
+"resort": "loveland",
+"rname": "Loveland",
+"kind": "trail",
+"item": "So. Blackjack",
+"diff": "b"
 }
 ]

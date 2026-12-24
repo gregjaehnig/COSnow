@@ -484,7 +484,8 @@
 "Glide",
 "Rendezvous",
 "Slingshot",
-"Lumberjack"
+"Lumberjack",
+"Alpine"
 ],
 "trails": [
 "Bouncer (L)",
@@ -585,7 +586,9 @@
 "Frank's Fave",
 "Double Zero",
 "Triple Zero",
-"17 Glade"
+"17 Glade",
+"Bee Traverse",
+"Formidable"
 ]
 },
 "crestedbutte": {
@@ -780,7 +783,8 @@
 "Chet's Dream",
 "Lift 2",
 "Lift 7",
-"Lift 3"
+"Lift 3",
+"Lift 6"
 ],
 "trails": [
 "Take Off",
@@ -798,7 +802,10 @@
 "Waterfall",
 "Nix Nox",
 "All Smiles",
-"Tempest"
+"Tempest",
+"Roulette",
+"Keno",
+"So. Blackjack"
 ]
 },
 "monarch": {
