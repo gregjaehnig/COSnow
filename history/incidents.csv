@@ -287,3 +287,5 @@ first_seen,last_seen,road,dir,mile,type,full_closure,message
 2612211710,2612241309,I-70,east,213,Traction Law Code 15,0,Between Exit 203: East Frisco (Silverthorne) and Exit 221: Bakerville (4 miles west of the Silver Plume area) from Mile Point 205 to Mile Point 221. Passenger v
 2612231310,2612241309,I-70,west,194,Traction Law Code 15,0,Between Exit 201: Frisco and Exit 180: East Vail (2 miles east of the Copper Mountain area) from Mile Point 198 to Mile Point 190. Passenger vehicles that are a
 2612231310,2612241309,I-70,east,184,Traction Law Code 15,0,Between Exit 176: Vail (Vail) and Exit 190: Vail Pass Summit (near Copper Mountain) from Mile Point 178 to Mile Point 190. Passenger vehicles that are all-wheel
+2612220410,2612241340,US 40,east,245,Traction Law Code 15,0,Between Cooper Creek Way (Winter Park) and Guanella Street (Empire) from Mile Point 234 to Mile Point 256. Passenger vehicles that are all-wheel drive (AWD) or 
+2612220410,2612241340,US 40,east,245,Chain Law Code 18,0,Between Cooper Creek Way (Winter Park) and Guanella Street (Empire) from Mile Point 234 to Mile Point 256. Commercial Motor Vehicles (CMV) must have chains or a
