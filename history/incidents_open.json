@@ -7,7 +7,7 @@
 "closed": 0,
 "msg": "Between County Road 22 (5 miles south of the Copper Mountain area) and I-70 (Copper Mountain) from Mile Point 12.08 to Mile Point 22. Passenger vehicles that ar",
 "start": "2612211509",
-"last": "2612241510",
+"last": "2612241540",
 "miss": 0
 },
 "OpenTMS-Incident37085596980": {
@@ -18,7 +18,7 @@
 "closed": 0,
 "msg": "Between Montezuma Road and I-70; Loveland Pass (1 to 10 miles east of the Keystone area) from Mile Point 220 to Mile Point 229. Passenger vehicles that are all-",
 "start": "2612211539",
-"last": "2612241510",
+"last": "2612241540",
 "miss": 0
 },
 "OpenTMS-Incident37092020537": {
@@ -29,7 +29,7 @@
 "closed": 0,
 "msg": "Between Montezuma Road and I-70; Loveland Pass (1 to 10 miles east of the Keystone area) from Mile Point 220 to Mile Point 229. Commercial Motor Vehicles (CMV) ",
 "start": "2612220410",
-"last": "2612241510",
+"last": "2612241540",
 "miss": 0
 },
 "OpenTMS-Incident37089579035": {
@@ -40,7 +40,7 @@
 "closed": 0,
 "msg": "Between Alma Placer Sand and Gravel (near Alma) and Quandary Drive (near Blue River) from Mile Point 72 to Mile Point 80. Passenger vehicles that are all-wheel ",
 "start": "2612220410",
-"last": "2612241510",
+"last": "2612241540",
 "miss": 0
 },
 "OpenTMS-Incident37089579053": {
@@ -51,7 +51,7 @@
 "closed": 0,
 "msg": "Between Alma Placer Sand and Gravel (near Alma) and Quandary Drive (near Blue River) from Mile Point 72 to Mile Point 80. Commercial Motor Vehicles (CMV) must h",
 "start": "2612220410",
-"last": "2612241510",
+"last": "2612241540",
 "miss": 0
 },
 "OpenTMS-Incident37090493958": {
@@ -62,7 +62,7 @@
 "closed": 0,
 "msg": "Between US 24 (near Leadville) and I-70 (Copper Mountain) from Mile Point 0 to Mile Point 22. Passenger vehicles that are all-wheel drive (AWD) or four-wheel dr",
 "start": "2612220410",
-"last": "2612241510",
+"last": "2612241540",
 "miss": 0
 },
 "OpenTMS-Incident37090500751": {
@@ -74,7 +74,7 @@
 "msg": "Between US 24 (near Leadville) and I-70 (Copper Mountain) from Mile Point 0 to Mile Point 22. Commercial Motor Vehicles (CMV) must have chains or approved alter",
 "start": "2612220410",
 "last": "2612241510",
-"miss": 0
+"miss": 1
 },
 "OpenTMS-Incident37096638238": {
 "road": "US 285",
@@ -84,7 +84,7 @@
 "closed": 0,
 "msg": "Between CO 9 (Fairplay) and Wandcrest Avenue (8 miles south of the Aspen Park area) from Mile Point 183 to Mile Point 228. Passenger vehicles that are all-wheel",
 "start": "2612220510",
-"last": "2612241510",
+"last": "2612241540",
 "miss": 0
 },
 "OpenTMS-Incident37136627342": {
@@ -95,7 +95,7 @@
 "closed": 0,
 "msg": "",
 "start": "2612240610",
-"last": "2612241510",
+"last": "2612241540",
 "miss": 0
 },
 "OpenTMS-Incident37139914534": {
@@ -106,7 +106,7 @@
 "closed": 0,
 "msg": "",
 "start": "2612241009",
-"last": "2612241510",
+"last": "2612241540",
 "miss": 0
 }
 }
