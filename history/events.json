@@ -8262,5 +8262,21 @@
 "kind": "trail",
 "item": "Cow's Face",
 "diff": "k"
+},
+{
+"t": "2026-12-24T16:39:50.169036-07:00",
+"resort": "breckenridge",
+"rname": "Breckenridge",
+"kind": "trail",
+"item": "Gondola Ski Back",
+"diff": "g"
+},
+{
+"t": "2026-12-24T16:39:50.169036-07:00",
+"resort": "breckenridge",
+"rname": "Breckenridge",
+"kind": "trail",
+"item": "Lower 4 O'Clock",
+"diff": "g"
 }
 ]
