@@ -7718,5 +7718,37 @@
 "kind": "lift",
 "item": "Sun Up Express #9",
 "diff": null
+},
+{
+"t": "2026-12-24T03:39:57.287793-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "BC Expressway - Upper",
+"diff": "g"
+},
+{
+"t": "2026-12-24T03:39:57.287793-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Larkspur - Lower",
+"diff": "b"
+},
+{
+"t": "2026-12-24T03:39:57.287793-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Larkspur - Upper",
+"diff": "b"
+},
+{
+"t": "2026-12-24T03:39:57.287793-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Primrose-Larkspur to Straw",
+"diff": "g"
 }
 ]
