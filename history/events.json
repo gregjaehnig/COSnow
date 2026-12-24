@@ -7942,5 +7942,37 @@
 "kind": "lift",
 "item": "East River Express",
 "diff": null
+},
+{
+"t": "2026-12-24T08:39:54.859510-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Bear",
+"diff": "b"
+},
+{
+"t": "2026-12-24T08:39:54.859510-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Lower Canaan",
+"diff": "b"
+},
+{
+"t": "2026-12-24T08:39:54.859510-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Upper Gallowich",
+"diff": "b"
+},
+{
+"t": "2026-12-24T08:39:54.859510-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Upper Treasury",
+"diff": "b"
 }
 ]
