@@ -8094,5 +8094,37 @@
 "kind": "trail",
 "item": "Funnel",
 "diff": "b"
+},
+{
+"t": "2026-12-24T12:09:57.661486-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "lift",
+"item": "Sun Down Express #17",
+"diff": null
+},
+{
+"t": "2026-12-24T12:09:57.661486-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "The Trap",
+"diff": "k"
+},
+{
+"t": "2026-12-24T12:09:57.661486-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "The Wolf Den",
+"diff": "k"
+},
+{
+"t": "2026-12-24T12:09:57.661486-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Funnel (Lower)",
+"diff": "b"
 }
 ]
