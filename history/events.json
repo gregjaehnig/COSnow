@@ -8214,5 +8214,45 @@
 "kind": "trail",
 "item": "No Name",
 "diff": "b"
+},
+{
+"t": "2026-12-24T14:10:00.745009-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Bwana Loop",
+"diff": "g"
+},
+{
+"t": "2026-12-24T14:10:00.745009-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Bwana - Lower",
+"diff": "b"
+},
+{
+"t": "2026-12-24T14:10:00.745009-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Bwana - Middle",
+"diff": "b"
+},
+{
+"t": "2026-12-24T14:10:00.745009-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "The Preserve",
+"diff": "b"
+},
+{
+"t": "2026-12-24T14:10:00.745009-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Forever",
+"diff": "k"
 }
 ]
