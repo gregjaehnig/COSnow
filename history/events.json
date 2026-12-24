@@ -8190,5 +8190,29 @@
 "kind": "trail",
 "item": "Zaugg Dump",
 "diff": "k"
+},
+{
+"t": "2026-12-24T13:09:37.832520-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Bottoms Up",
+"diff": "b"
+},
+{
+"t": "2026-12-24T13:09:37.832520-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Funnel Bypass",
+"diff": "g"
+},
+{
+"t": "2026-12-24T13:09:37.832520-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "No Name",
+"diff": "b"
 }
 ]
