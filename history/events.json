@@ -8086,5 +8086,13 @@
 "kind": "trail",
 "item": "Log Chute",
 "diff": "g"
+},
+{
+"t": "2026-12-24T11:39:52.163568-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Funnel",
+"diff": "b"
 }
 ]
