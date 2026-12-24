@@ -7750,5 +7750,77 @@
 "kind": "trail",
 "item": "Primrose-Larkspur to Straw",
 "diff": "g"
+},
+{
+"t": "2026-12-24T05:09:53.683371-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Big Valley",
+"diff": "g"
+},
+{
+"t": "2026-12-24T05:09:53.683371-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Buckaroo",
+"diff": "b"
+},
+{
+"t": "2026-12-24T05:09:53.683371-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Chuck Wagon",
+"diff": "b"
+},
+{
+"t": "2026-12-24T05:09:53.683371-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Shootout",
+"diff": "b"
+},
+{
+"t": "2026-12-24T05:09:53.683371-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Stagecoach",
+"diff": "b"
+},
+{
+"t": "2026-12-24T05:09:53.683371-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Sundance",
+"diff": "b"
+},
+{
+"t": "2026-12-24T05:09:53.683371-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Tinhorn",
+"diff": "g"
+},
+{
+"t": "2026-12-24T05:09:53.683371-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Wagon Train",
+"diff": "g"
+},
+{
+"t": "2026-12-24T05:09:53.683371-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Wild Spur Trail Lower",
+"diff": "b"
 }
 ]
