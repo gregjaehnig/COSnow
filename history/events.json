@@ -8710,5 +8710,13 @@
 "kind": "trail",
 "item": "Boomerang Woods",
 "diff": "k"
+},
+{
+"t": "2026-12-25T10:09:56.000723-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Little Trees",
+"diff": "k"
 }
 ]
