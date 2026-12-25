@@ -65,12 +65,6 @@
 }
 },
 "purgatory": {
-"34bb61228119": {
-"s": "Legends Express/Lift 8 and Grizzly Double/Lift 5 are now open along with 81 trails, 22 of those groomed.",
-"first": "2026-12-11T06:09-07:00",
-"last": "2026-12-11T06:09-07:00",
-"base": false
-},
 "aa08cbef3c2d": {
 "s": "Legends Express/Lift 8 and Grizzly Double/Lift 5 are now open along with 81 trails, 23 of those groomed.",
 "first": "2026-12-11T06:39-07:00",
@@ -158,7 +152,7 @@
 "d5f451dd399e": {
 "s": "Stay informed on new terrain availability, based on the current",
 "first": "2026-12-09T13:58-07:00",
-"last": "2026-12-25T05:40-07:00",
+"last": "2026-12-25T06:10-07:00",
 "base": true
 }
 },
@@ -261,7 +255,7 @@
 "5b9608e808ea": {
 "s": "Resolution lift and associated trails are opening today!",
 "first": "2026-12-25T05:09-07:00",
-"last": "2026-12-25T05:40-07:00",
+"last": "2026-12-25T06:10-07:00",
 "base": false,
 "rev": false
 }

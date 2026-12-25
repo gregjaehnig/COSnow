@@ -8342,5 +8342,13 @@
 "kind": "trail",
 "item": "Columbine Lower",
 "diff": "k"
+},
+{
+"t": "2026-12-25T06:10:18.946461-07:00",
+"resort": "breckenridge",
+"rname": "Breckenridge",
+"kind": "lift",
+"item": "A-Chair",
+"diff": null
 }
 ]
