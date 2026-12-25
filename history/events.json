@@ -8350,5 +8350,197 @@
 "kind": "lift",
 "item": "A-Chair",
 "diff": null
+},
+{
+"t": "2026-12-25T06:39:37.341552-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "BC Lift Line",
+"diff": "k"
+},
+{
+"t": "2026-12-25T06:39:37.341552-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Blizzard",
+"diff": "b"
+},
+{
+"t": "2026-12-25T06:39:37.341552-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Closets",
+"diff": "k"
+},
+{
+"t": "2026-12-25T06:39:37.341552-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Ego",
+"diff": "b"
+},
+{
+"t": "2026-12-25T06:39:37.341552-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Highline",
+"diff": "b"
+},
+{
+"t": "2026-12-25T06:39:37.341552-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Hurricane",
+"diff": "k"
+},
+{
+"t": "2026-12-25T06:39:37.341552-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Lightning",
+"diff": "b"
+},
+{
+"t": "2026-12-25T06:39:37.341552-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Norther",
+"diff": "b"
+},
+{
+"t": "2026-12-25T06:39:37.341552-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Park Lane",
+"diff": "g"
+},
+{
+"t": "2026-12-25T06:39:37.341552-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Pressure Drop",
+"diff": "k"
+},
+{
+"t": "2026-12-25T06:39:37.341552-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Rainbow Lower",
+"diff": "b"
+},
+{
+"t": "2026-12-25T06:39:37.341552-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Rainbow Upper",
+"diff": "b"
+},
+{
+"t": "2026-12-25T06:39:37.341552-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Rudi's Run",
+"diff": "b"
+},
+{
+"t": "2026-12-25T06:39:37.341552-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Shadows",
+"diff": "k"
+},
+{
+"t": "2026-12-25T06:39:37.341552-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "So What",
+"diff": "g"
+},
+{
+"t": "2026-12-25T06:39:37.341552-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Sunset",
+"diff": "b"
+},
+{
+"t": "2026-12-25T06:39:37.341552-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Surprise",
+"diff": "b"
+},
+{
+"t": "2026-12-25T06:39:37.341552-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Traverse",
+"diff": "b"
+},
+{
+"t": "2026-12-25T06:39:37.341552-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Twister",
+"diff": "k"
+},
+{
+"t": "2026-12-25T06:39:37.341552-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "White Out",
+"diff": "k"
+},
+{
+"t": "2026-12-25T06:39:37.341552-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Why Not Upper",
+"diff": "g"
+},
+{
+"t": "2026-12-25T06:39:37.341552-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Chisholm Trail",
+"diff": "u"
+},
+{
+"t": "2026-12-25T06:39:37.341552-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Duster",
+"diff": "u"
+},
+{
+"t": "2026-12-25T06:39:37.341552-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Golden Peak Terrain Park - Small Features",
+"diff": "p"
 }
 ]
