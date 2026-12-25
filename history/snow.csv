@@ -471,11 +471,11 @@ date,resort,new_in,base_in,season_in,lifts_open,lifts_total,runs_open,runs_total
 261225,aspenhighlands,0,39,80,5,5,88,117,81
 261225,aspenmountain,0,27,69,6,6,82,104,91
 261225,beavercreek,0,25,70,0,25,64,182,35
-261225,breckenridge,0,21,56,0,35,52,226,23
+261225,breckenridge,0,21,56,1,35,52,226,23
 261225,buttermilk,0,23,42,5,5,37,44,89
 261225,copper,0,26,57,19,24,109,162,67
 261225,crestedbutte,0,29,62,0,15,56,168,33
-261225,echomountain,0,3,36,,3,,7,
+261225,echomountain,0,0,36,,3,,7,
 261225,eldora,0,21,28,4,10,16,63,25
 261225,hesperus,0,1,16,,,,,
 261225,howelsenhill,0,20,5,3,3,3,19,16
@@ -484,7 +484,7 @@ date,resort,new_in,base_in,season_in,lifts_open,lifts_total,runs_open,runs_total
 261225,monarch,0,25,61,9,9,65,80,81
 261225,powderhorn,0,20,56,0,5,16,57,28
 261225,purgatory,0,24,54,9,12,91,114,80
-261225,silverton,0,25,127,,,,,
+261225,silverton,0,0,127,,1,,69,
 261225,skicooper,0,9,64,4,5,43,64,67
 261225,snowmass,0,32,81,14,19,63,99,64
 261225,steamboat,0,21,63,17,23,78,184,42
