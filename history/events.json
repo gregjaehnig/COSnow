@@ -8814,5 +8814,13 @@
 "kind": "lift",
 "item": "Stinger/Tubing Hill",
 "diff": null
+},
+{
+"t": "2026-12-25T13:09:54.985707-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Nastar",
+"diff": "b"
 }
 ]
