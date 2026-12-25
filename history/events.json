@@ -8838,5 +8838,13 @@
 "kind": "trail",
 "item": "Two Creeks Uphill Route",
 "diff": "b"
+},
+{
+"t": "2026-12-25T16:09:50.318541-07:00",
+"resort": "breckenridge",
+"rname": "Breckenridge",
+"kind": "lift",
+"item": "Freedom SuperChair",
+"diff": null
 }
 ]
