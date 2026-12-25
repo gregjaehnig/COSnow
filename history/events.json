@@ -8718,5 +8718,61 @@
 "kind": "trail",
 "item": "Little Trees",
 "diff": "k"
+},
+{
+"t": "2026-12-25T10:40:25.581458-07:00",
+"resort": "eldora",
+"rname": "Eldora",
+"kind": "trail",
+"item": "Jolly Jug",
+"diff": "b"
+},
+{
+"t": "2026-12-25T10:40:25.581458-07:00",
+"resort": "eldora",
+"rname": "Eldora",
+"kind": "trail",
+"item": "Sunset",
+"diff": "b"
+},
+{
+"t": "2026-12-25T10:40:25.581458-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Silver Queen",
+"diff": "k"
+},
+{
+"t": "2026-12-25T10:40:25.581458-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Cascade (Lower)",
+"diff": "b"
+},
+{
+"t": "2026-12-25T10:40:25.581458-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Cascade (Upper)",
+"diff": "b"
+},
+{
+"t": "2026-12-25T10:40:25.581458-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Creekside (Lower)",
+"diff": "b"
+},
+{
+"t": "2026-12-25T10:40:25.581458-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Creekside (Upper)",
+"diff": "b"
 }
 ]

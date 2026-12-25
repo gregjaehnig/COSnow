@@ -247,7 +247,8 @@
 "Last Dollar",
 "Perry's Prowl",
 "Schiller Road",
-"Zaugg Dump"
+"Zaugg Dump",
+"Silver Queen"
 ]
 },
 "beavercreek": {
@@ -717,7 +718,9 @@
 "Lower Around the Horn",
 "Upper Around the Horn",
 "Wayback",
-"Corona"
+"Corona",
+"Jolly Jug",
+"Sunset"
 ]
 },
 "keystone": {
@@ -1120,7 +1123,11 @@
 "Funnel Bypass",
 "No Name",
 "Cookies",
-"Green Cabin (Upper)"
+"Green Cabin (Upper)",
+"Cascade (Lower)",
+"Cascade (Upper)",
+"Creekside (Lower)",
+"Creekside (Upper)"
 ]
 },
 "steamboat": {
