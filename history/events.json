@@ -8278,5 +8278,13 @@
 "kind": "trail",
 "item": "Lower 4 O'Clock",
 "diff": "g"
+},
+{
+"t": "2026-12-24T17:09:43.438021-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "lift",
+"item": "Rip's Ride Carpet #29",
+"diff": null
 }
 ]
