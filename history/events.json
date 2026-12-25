@@ -8678,5 +8678,13 @@
 "kind": "trail",
 "item": "Buckhorn",
 "diff": "k"
+},
+{
+"t": "2026-12-25T09:09:54.382207-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "lift",
+"item": "Two Creeks",
+"diff": null
 }
 ]
