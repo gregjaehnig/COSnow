@@ -8326,5 +8326,21 @@
 "kind": "trail",
 "item": "Sawtooth",
 "diff": "k"
+},
+{
+"t": "2026-12-25T05:40:19.216856-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "March Hare",
+"diff": "b"
+},
+{
+"t": "2026-12-25T05:40:19.216856-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Columbine Lower",
+"diff": "k"
 }
 ]
