@@ -8286,5 +8286,13 @@
 "kind": "lift",
 "item": "Rip's Ride Carpet #29",
 "diff": null
+},
+{
+"t": "2026-12-25T03:39:38.898824-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Beginner Area Ch. #2",
+"diff": "g"
 }
 ]
