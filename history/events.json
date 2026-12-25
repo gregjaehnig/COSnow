@@ -8774,5 +8774,29 @@
 "kind": "trail",
 "item": "Creekside (Upper)",
 "diff": "b"
+},
+{
+"t": "2026-12-25T11:39:40.290739-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Franklin Dump",
+"diff": "k"
+},
+{
+"t": "2026-12-25T11:39:40.290739-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "5th Avenue (West)",
+"diff": "b"
+},
+{
+"t": "2026-12-25T11:39:40.290739-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Lower Ladder",
+"diff": "k"
 }
 ]
