@@ -8542,5 +8542,125 @@
 "kind": "trail",
 "item": "Golden Peak Terrain Park - Small Features",
 "diff": "p"
+},
+{
+"t": "2026-12-25T07:09:57.098958-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Dawn",
+"diff": "k"
+},
+{
+"t": "2026-12-25T07:09:57.098958-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Dusk",
+"diff": "b"
+},
+{
+"t": "2026-12-25T07:09:57.098958-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Eclipse",
+"diff": "b"
+},
+{
+"t": "2026-12-25T07:09:57.098958-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Flatout",
+"diff": "g"
+},
+{
+"t": "2026-12-25T07:09:57.098958-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Kuus' Cruise",
+"diff": "k"
+},
+{
+"t": "2026-12-25T07:09:57.098958-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Sideburn",
+"diff": "k"
+},
+{
+"t": "2026-12-25T07:09:57.098958-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Sundown Liftline",
+"diff": "k"
+},
+{
+"t": "2026-12-25T07:09:57.098958-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Morningside Ridge",
+"diff": "k"
+},
+{
+"t": "2026-12-25T07:09:57.098958-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Ricky's Ridge",
+"diff": "k"
+},
+{
+"t": "2026-12-25T07:09:57.098958-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Ricky's Tube",
+"diff": "k"
+},
+{
+"t": "2026-12-25T07:09:57.098958-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Seldom",
+"diff": "k"
+},
+{
+"t": "2026-12-25T07:09:57.098958-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Sun Down Catwalk",
+"diff": "k"
+},
+{
+"t": "2026-12-25T07:09:57.098958-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Widge's",
+"diff": "k"
+},
+{
+"t": "2026-12-25T07:09:57.098958-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Yonder Road",
+"diff": "b"
+},
+{
+"t": "2026-12-25T07:09:57.098958-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Sun Up Catwalk",
+"diff": "k"
 }
 ]
