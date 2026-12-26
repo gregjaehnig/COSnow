@@ -19,6 +19,7 @@ def base(s,drop=POS):
 def squash(s):
     """Spelling-proof key: no spaces ("Poppy Fields" = "Poppyfields", "Cutoff" = "Cut Off"), and a trailing "Bowl" dropped."""
     t=toks(s)
+    while len(t)>1 and (t[-1].isdigit() or t[-1]=='gate'): t=t[:-1]   # "Ore Bucket Gate 1" opens Ore Bucket
     if len(t)>1 and t[-1]=='bowl': t=t[:-1]
     return ''.join(t)
 def areas_of(f): return [a['properties'].get('name') for a in f['properties'].get('skiAreas') or []]
@@ -57,7 +58,7 @@ for key,st in S.items():
                 if kn and on and (kn<=on or on<=kn): m=vv; break
         L.append(dict(name=nm,open=(any(x['open'] for x in m) if m else None),g=l['geometry']))
     opn=[t for t in st['trails'] if t['open']]
-    unm=sorted({t['name'] for t in opn if id(t) not in used})
+    unm=sorted({t['name'] for t in opn if id(t) not in used and not re.search(r'\bgate\b',t['name'],re.I)})   # an access gate is not a trail to draw
     out[key]=dict(allopen=bool(st.get('allopen')),runs=R,lifts=L,unmatched=unm,n_open=len(opn),n_total=len(st['trails']),lo=sum(l['open'] for l in st['lifts']),lt=len(st['lifts']))
     print(f"{key:18} osm runs {len(rr):4} lifts {len(ll):3} | open status {len(opn):3} unmatched {len(unm):2} {unm[:12]} | osm open {sum(1 for r in R if r['open'])} | lifts matched open {sum(1 for l in L if l['open'])}")
 import pickle; pickle.dump(out,open(D+'matched.pkl','wb'))
