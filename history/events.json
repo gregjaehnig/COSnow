@@ -9390,5 +9390,13 @@
 "kind": "trail",
 "item": "Highline Runout",
 "diff": "b"
+},
+{
+"t": "2026-12-26T13:09:39.967663-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Hot Spot",
+"diff": "k"
 }
 ]
