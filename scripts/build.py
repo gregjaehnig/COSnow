@@ -21,12 +21,17 @@ def base(s,drop=POS):
     t=[x for x in toks(s) if x not in drop]; return ' '.join(t) or full(s)
 def squash(s):
     """Spelling-proof key: no spaces ("Poppy Fields" = "Poppyfields", "Cutoff" = "Cut Off"), and a trailing "Bowl" dropped."""
+    if ' - ' in s:   # "Lionsway - Upper" is the same run as "Upper Lion's Way"
+        a_,b_=s.rsplit(' - ',1)
+        if b_.strip().lower() in POS: s=b_+' '+a_
     t=toks(s)
+    if len(t)>1 and t[0]=='the': t=t[1:]   # "Pumphouse" = "The Pump House"
     while len(t)>1 and (t[-1].isdigit() or t[-1]=='gate'): t=t[:-1]   # "Ore Bucket Gate 1" opens Ore Bucket
     if len(t)>1 and t[-1]=='bowl': t=t[:-1]
     return ''.join(t)
 def areas_of(f): return [a['properties'].get('name') for a in f['properties'].get('skiAreas') or []]
 DIFF={'novice':'g','easy':'g','intermediate':'b','advanced':'k','expert':'k','freeride':'k','extreme':'k'}
+ALIAS={k:{a:(v if isinstance(v,list) else [v]) for a,v in m.items()} for k,m in json.load(open('content/trail_aliases.json')).items() if not k.startswith('_')}
 out={}
 for key,st in S.items():
     rr=[r for r in runs if set(areas_of(r))&set(AREA[key])]
@@ -36,6 +41,7 @@ for key,st in S.items():
     for t in st['trails']:
         tf[full(t['name'])].append(t); tb[base(t['name'])].append(t)
         tq[squash(t['name'])].append(t)
+        for _al in (ALIAS.get(key) or {}).get(t['name'],[]): tf[full(_al)].append(t)   # resort's spelling -> map's name
         if ' - ' in t['name']: tb[base(t['name'].split(' - ')[0])].append(t)
     used=set(); R=[]
     for r in rr:
