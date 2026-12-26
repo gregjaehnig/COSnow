@@ -8918,5 +8918,93 @@
 "kind": "lift",
 "item": "Mountain Chief",
 "diff": null
+},
+{
+"t": "2026-12-26T05:40:20.425875-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Alicante",
+"diff": "k"
+},
+{
+"t": "2026-12-26T05:40:20.425875-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Buffalo Stampede",
+"diff": "k"
+},
+{
+"t": "2026-12-26T05:40:20.425875-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Carefree (L)",
+"diff": "b"
+},
+{
+"t": "2026-12-26T05:40:20.425875-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Denverite",
+"diff": "k"
+},
+{
+"t": "2026-12-26T05:40:20.425875-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Otto Bahn",
+"diff": "b"
+},
+{
+"t": "2026-12-26T05:40:20.425875-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Ram's Run",
+"diff": "k"
+},
+{
+"t": "2026-12-26T05:40:20.425875-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Rattler",
+"diff": "k"
+},
+{
+"t": "2026-12-26T05:40:20.425875-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Scooter",
+"diff": "g"
+},
+{
+"t": "2026-12-26T05:40:20.425875-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Summit Stash",
+"diff": "k"
+},
+{
+"t": "2026-12-26T05:40:20.425875-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "The Springs",
+"diff": "k"
+},
+{
+"t": "2026-12-26T05:40:20.425875-07:00",
+"resort": "purgatory",
+"rname": "Purgatory",
+"kind": "trail",
+"item": "Dirty\u2019s Secret",
+"diff": "k"
 }
 ]
