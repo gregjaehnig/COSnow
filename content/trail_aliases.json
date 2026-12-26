@@ -43,5 +43,40 @@
   "Midway Avenue": "Midway Ave",
   "Alex's Alley (formerly Jacob's ladder)": "Jacob's Ladder",
   "Timberdoodle Glad": "Timber Doodle Glade"
+ },
+ "arapahoebasin": {
+  "Cabins Glades": "Cabin Glades",
+  "Lower Chisholm Trail": "Chisolm Trail",
+  "Upper Chisholm Trail": "Chisolm Trail",
+  "North Fork": "Noth Fork",
+  "TB Glades": "TB Glade",
+  "1st Alley - David's Run": "David's Run",
+  "Scudder": "Skudder",
+  "Bailey Bros.": "Bailey Brothers",
+  "Gentlings-Fingers": "Gentling",
+  "Gentlings-Gully": "Gentling",
+  "Gentlings -Meadow": "Gentling",
+  "SG 1": "Steep Gully 1",
+  "SG 2": "Steep Gully 2",
+  "SG 3": "Steep Gully 3",
+  "SG 4": "Steep Gully 4",
+  "SG 5": "Steep Gully 5",
+  "Tree Chutes 1-8": [
+   "1st Tree Chute",
+   "2nd Tree Chute",
+   "3rd Tree Chute",
+   "4th Tree Chute",
+   "5th Tree Chute",
+   "6th Tree Chute",
+   "7th Tree Chute",
+   "8th Tree Chute"
+  ]
+ },
+ "purgatory": {
+  "Tinker’s Dam Detour": "Tinker's Detour",
+  "McCormack’s Maze": "McCormarck's Maze",
+  "Upper BD&M": "BD&M Expressway",
+  "Lower BD&M": "BD&M Expressway",
+  "Lower Deadspike": "Dead Spike"
  }
 }
