@@ -4,6 +4,9 @@ S=json.load(open(D+'status.json')); S={k:v for k,v in S.items() if not k.startsw
 OS=json.load(open(D+'os/locs.json'))
 runs=[r for r in json.load(open('geo/runs.json')) if 'downhill' in (r['properties'].get('uses') or [])]
 lifts=json.load(open('geo/lifts.json'))
+# runs the map data lacks, traced by hand from a resort's own trail map: approximate positions (content/extra_runs/)
+import glob as _glob
+for _f in sorted(_glob.glob('content/extra_runs/*.json')): runs+=json.load(open(_f))
 AREA={'winterpark':['Winter Park Resort'],'steamboat':['Steamboat Ski Resort'],'arapahoebasin':['Arapahoe Basin'],'vail':['Vail'],'breckenridge':['Breckenridge Ski Resort'],'keystone':['Keystone'],'beavercreek':['Beaver Creek Resort (Arrowhead Mountain)'],'crestedbutte':['Crested Butte Mountain Resort'],'copper':['Copper Mountain'],'eldora':['Eldora'],'aspenmountain':['Aspen Mountain'],'snowmass':['Aspen Snowmass'],'loveland':['Loveland Basin Ski Area','Loveland Valley Ski Area'],'monarch':['Monarch Mountain'],'purgatory':['Purgatory Resort'],'wolfcreekcolorado':['Wolf Creek Ski Area'],'aspenhighlands':['Aspen Highlands'],'buttermilk':['Buttermilk']}
 WC=(OS.get('wolfcreekcolorado') or {}).get('resort_report') or {}
 if (WC.get('percent_open') or 0)>=0.99: S['wolfcreekcolorado']=dict(name='Wolf Creek',updated=OS['wolfcreekcolorado']['resort_report']['display_at_local_label'],source=OS['wolfcreekcolorado']['terrain_status_url'],lifts=[],trails=[],allopen=True)
@@ -44,7 +47,7 @@ for key,st in S.items():
             o=any(t['open'] for t in m) if m else None
             if m: used.update(id(t) for t in m)
         else: o=None
-        R.append(dict(name=nm,open=o,d=DIFF.get(r['properties'].get('difficulty'),'u'),raw=r['properties'].get('difficulty'),g=r['geometry'],area=next((t.get('area') for t in (m or []) if t.get('area')),None)))
+        R.append(dict(apx=bool(r['properties'].get('approx')),name=nm,open=o,d=DIFF.get(r['properties'].get('difficulty'),'u'),raw=r['properties'].get('difficulty'),g=r['geometry'],area=next((t.get('area') for t in (m or []) if t.get('area')),None)))
     lf=collections.defaultdict(list)
     for l in st['lifts']: lf[base(l['name'],POS|LW)].append(l)
     L=[]

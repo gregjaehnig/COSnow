@@ -101,7 +101,9 @@ for key in ORDER:
     else: upd='updated '+upd
     src=o['terrain_status_url']
     un=m['unmatched']
+    apx=sum(1 for r in m['runs'] if r.get('apx') and r['open'])
     note=f'<p class="note">Open per the resort but not found by name in the map data, so not drawn: {esc(", ".join(un))}.</p>' if un else ''
+    if apx: note+=f'<p class="note">{apx} open run{"s" if apx>1 else ""} missing from OpenStreetMap {"are" if apx>1 else "is"} drawn from the resort\'s own trail map, traced by hand: positions are approximate, typically within 50 to 100 m.</p>'
     cn=sorted({c[2] for c in m.get('conn',[]) if c[2] and c[3] is None}); cc=sorted({c[2] for c in m.get('conn',[]) if c[2] and c[3] is False})
     if m.get('conn'):
         note+='<p class="note">Dotted orange links are inferred, not resort status: they follow mapped trails to join open terrain to a lift or to other open terrain.'+(f' Trails not on the resort list by that name: {esc(", ".join(cn))}.' if cn else '')+(f' Trails the resort lists as closed: {esc(", ".join(cc))}.' if cc else '')+'</p>'
