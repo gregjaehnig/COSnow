@@ -108,5 +108,18 @@
  "winterpark": {
   "Johnstones Junction": "Johnstone Junction",
   "Willets Way": "Willett's Way"
+ },
+ "aspenmountain": {
+  "E=MSKI2 Glade": "E=m(SKI)2 Glade",
+  "Here's to...": "Here's Too...",
+  "Legal Tender": "Legel Tender",
+  "Powerline": [
+   "Powerline I",
+   "Powerline II"
+  ],
+  "Kleenex Corner": "Kleenex Cornner",
+  "Gentleman's Ridge": "Gent's Ridge",
+  "Pussyfoot Flats": "Pussyfoot",
+  "Pussyfoot Steeps": "Pussyfoot"
  }
 }
