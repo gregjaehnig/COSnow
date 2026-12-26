@@ -9606,5 +9606,13 @@
 "kind": "trail",
 "item": "Blackjack",
 "diff": "b"
+},
+{
+"t": "2026-12-26T16:10:18.146336-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "lift",
+"item": "Arrow Bahn Express",
+"diff": null
 }
 ]

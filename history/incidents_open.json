@@ -7,7 +7,7 @@
 "closed": 0,
 "msg": "Between Montezuma Road and I-70; Loveland Pass (1 to 10 miles east of the Keystone area) from Mile Point 220 to Mile Point 229. Passenger vehicles that are all-",
 "start": "2612211539",
-"last": "2612261529",
+"last": "2612261610",
 "miss": 0
 },
 "OpenTMS-Incident37175621965": {
@@ -18,7 +18,7 @@
 "closed": 0,
 "msg": "",
 "start": "2612260609",
-"last": "2612261529",
+"last": "2612261610",
 "miss": 0
 },
 "OpenTMS-Incident37180724918": {
@@ -29,7 +29,7 @@
 "closed": 0,
 "msg": "Between C-470 (near Lakewood) and Exit 203: East Frisco (Silverthorne) from Mile Point 259 to Mile Point 205. Possible travel impacts due to heavy traffic.",
 "start": "2612261223",
-"last": "2612261529",
+"last": "2612261610",
 "miss": 0
 },
 "OpenTMS-Incident37181445842": {
@@ -40,18 +40,18 @@
 "closed": 0,
 "msg": "",
 "start": "2612261339",
-"last": "2612261529",
+"last": "2612261610",
 "miss": 0
 },
-"OpenTMS-Incident37183013155": {
-"road": "US 6",
-"dir": "west",
-"mp": 229.0,
-"type": "Safety Closure",
-"closed": 1,
-"msg": "Between I-70; Loveland Pass and Mile Point 222 (10 miles east of the Keystone area) at Mile Point 229. Road closed expect delays due to safety concerns.",
-"start": "2612261523",
-"last": "2612261523",
-"miss": 1
+"OpenTMS-Incident37183833166": {
+"road": "I-70",
+"dir": "east",
+"mp": 244.0,
+"type": "Disabled Vehicle",
+"closed": 0,
+"msg": "Between Exit 243: Hidden Valley and Exit 244: US 6 (near Floyd Hill) at Mile Point 244. Stalled vehicle.",
+"start": "2612261610",
+"last": "2612261610",
+"miss": 0
 }
 }
