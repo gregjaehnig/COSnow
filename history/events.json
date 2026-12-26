@@ -9206,5 +9206,125 @@
 "kind": "lift",
 "item": "Three Bears",
 "diff": null
+},
+{
+"t": "2026-12-26T10:59:27.629037-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Duey's",
+"diff": "k"
+},
+{
+"t": "2026-12-26T10:59:27.629037-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Grounds",
+"diff": "k"
+},
+{
+"t": "2026-12-26T10:59:27.629037-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Headwall Glades",
+"diff": "k"
+},
+{
+"t": "2026-12-26T10:59:27.629037-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Jack In The Box Glades",
+"diff": "k"
+},
+{
+"t": "2026-12-26T10:59:27.629037-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Liar's Bench",
+"diff": "k"
+},
+{
+"t": "2026-12-26T10:59:27.629037-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Main Street",
+"diff": "k"
+},
+{
+"t": "2026-12-26T10:59:27.629037-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Morning Glory",
+"diff": "k"
+},
+{
+"t": "2026-12-26T10:59:27.629037-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Morning Woods",
+"diff": "k"
+},
+{
+"t": "2026-12-26T10:59:27.629037-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Peach Pit",
+"diff": "k"
+},
+{
+"t": "2026-12-26T10:59:27.629037-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Solar Glaze",
+"diff": "k"
+},
+{
+"t": "2026-12-26T10:59:27.629037-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Teo Tongue",
+"diff": "k"
+},
+{
+"t": "2026-12-26T10:59:27.629037-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Town Park",
+"diff": "k"
+},
+{
+"t": "2026-12-26T10:59:27.629037-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Uecker Glades",
+"diff": "k"
+},
+{
+"t": "2026-12-26T10:59:27.629037-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Wolf's Lair",
+"diff": "k"
+},
+{
+"t": "2026-12-26T10:59:27.629037-07:00",
+"resort": "buttermilk",
+"rname": "Buttermilk",
+"kind": "trail",
+"item": "Family Cross",
+"diff": "p"
 }
 ]
