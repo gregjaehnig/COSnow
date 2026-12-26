@@ -1,0 +1,1 @@
+[{"type": "Feature", "geometry": {"type": "LineString", "coordinates": [[-106.871511, 39.184739], [-106.869117, 39.184659], [-106.866905, 39.184682], [-106.864872, 39.184898]]}, "properties": {"name": "Klaus' Way", "difficulty": "easy", "uses": ["downhill"], "approx": true, "skiAreas": [{"properties": {"name": "Buttermilk"}}]}}]
