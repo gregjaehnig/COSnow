@@ -9614,5 +9614,61 @@
 "kind": "lift",
 "item": "Arrow Bahn Express",
 "diff": null
+},
+{
+"t": "2026-12-26T16:39:52.176956-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "lift",
+"item": "A-51",
+"diff": null
+},
+{
+"t": "2026-12-26T16:39:52.176956-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "D'Kine Bowl",
+"diff": "k"
+},
+{
+"t": "2026-12-26T16:39:52.176956-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Elli's",
+"diff": "k"
+},
+{
+"t": "2026-12-26T16:39:52.176956-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "First Tracks",
+"diff": "k"
+},
+{
+"t": "2026-12-26T16:39:52.176956-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Hero's Chutes #2",
+"diff": "k"
+},
+{
+"t": "2026-12-26T16:39:52.176956-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Lens Cap",
+"diff": "k"
+},
+{
+"t": "2026-12-26T16:39:52.176956-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Ollie's Yot",
+"diff": "k"
 }
 ]
