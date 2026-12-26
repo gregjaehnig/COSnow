@@ -16,16 +16,22 @@ def toks(s):
 def full(s): return ' '.join(toks(s))
 def base(s,drop=POS):
     t=[x for x in toks(s) if x not in drop]; return ' '.join(t) or full(s)
+def squash(s):
+    """Spelling-proof key: no spaces ("Poppy Fields" = "Poppyfields", "Cutoff" = "Cut Off"), and a trailing "Bowl" dropped."""
+    t=toks(s)
+    if len(t)>1 and t[-1]=='bowl': t=t[:-1]
+    return ''.join(t)
 def areas_of(f): return [a['properties'].get('name') for a in f['properties'].get('skiAreas') or []]
 DIFF={'novice':'g','easy':'g','intermediate':'b','advanced':'k','expert':'k','freeride':'k','extreme':'k'}
 out={}
 for key,st in S.items():
     rr=[r for r in runs if set(areas_of(r))&set(AREA[key])]
     ll=[l for l in lifts if set(areas_of(l))&set(AREA[key]) and l['properties'].get('status','operating')=='operating']
-    tf=collections.defaultdict(list); tb=collections.defaultdict(list)
+    tf=collections.defaultdict(list); tb=collections.defaultdict(list); tq=collections.defaultdict(list)
     st['trails']=[t for t in st['trails'] if 'uphill' not in t['name'].lower()]
     for t in st['trails']:
         tf[full(t['name'])].append(t); tb[base(t['name'])].append(t)
+        tq[squash(t['name'])].append(t)
         if ' - ' in t['name']: tb[base(t['name'].split(' - ')[0])].append(t)
     used=set(); R=[]
     for r in rr:
@@ -33,7 +39,7 @@ for key,st in S.items():
         m=None
         if st.get('allopen'): o=True
         elif nm:
-            m=tf.get(full(nm)) or tb.get(base(nm))
+            m=tf.get(full(nm)) or tb.get(base(nm)) or tq.get(squash(nm))
             o=any(t['open'] for t in m) if m else None
             if m: used.update(id(t) for t in m)
         else: o=None
