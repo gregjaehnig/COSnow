@@ -9022,5 +9022,69 @@
 "kind": "trail",
 "item": "The Preserve - Lower",
 "diff": "k"
+},
+{
+"t": "2026-12-26T07:09:55.685493-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Cyclone",
+"diff": "k"
+},
+{
+"t": "2026-12-26T07:09:55.685493-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Four Points Lift Line",
+"diff": "k"
+},
+{
+"t": "2026-12-26T07:09:55.685493-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Nelson's Run",
+"diff": "k"
+},
+{
+"t": "2026-12-26T07:09:55.685493-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Tornado",
+"diff": "k"
+},
+{
+"t": "2026-12-26T07:09:55.685493-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Tornado Lane",
+"diff": "b"
+},
+{
+"t": "2026-12-26T07:09:55.685493-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Typhoon",
+"diff": "k"
+},
+{
+"t": "2026-12-26T07:09:55.685493-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Why Not Lower",
+"diff": "g"
+},
+{
+"t": "2026-12-26T07:09:55.685493-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Yonder Gully",
+"diff": "k"
 }
 ]
