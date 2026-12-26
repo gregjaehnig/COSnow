@@ -89,5 +89,13 @@
   "Banana High Entrance": "Upper Banana Entrance",
   "Lower Twister Terrain Park": "Lower Twister",
   "Painter Boy Park": "Painter Boy"
+ },
+ "snowmass": {
+  "Hanging Vly Glades": "Hanging Valley Glades",
+  "West 1 & 2": [
+   "West I",
+   "West II"
+  ],
+  "Powerline": "Powerline Glades"
  }
 }
