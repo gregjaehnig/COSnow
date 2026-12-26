@@ -9110,5 +9110,53 @@
 "kind": "lift",
 "item": "Sheer Bliss",
 "diff": null
+},
+{
+"t": "2026-12-26T09:10:22.088760-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Big Chute",
+"diff": "k"
+},
+{
+"t": "2026-12-26T09:10:22.088760-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Halfpipe",
+"diff": "k"
+},
+{
+"t": "2026-12-26T09:10:22.088760-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Headwall",
+"diff": "k"
+},
+{
+"t": "2026-12-26T09:10:22.088760-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Paradise Cliffs",
+"diff": "k"
+},
+{
+"t": "2026-12-26T09:10:22.088760-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Powder 8 Gully",
+"diff": "k"
+},
+{
+"t": "2026-12-26T09:10:22.088760-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Teocalli Bowl",
+"diff": "k"
 }
 ]

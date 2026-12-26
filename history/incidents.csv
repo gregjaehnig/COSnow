@@ -304,3 +304,5 @@ first_seen,last_seen,road,dir,mile,type,full_closure,message
 2612250810,2612251731,I-70,west,237.1,MEXL Open,0,
 2612260609,2612260609,US 285,north,245.2,1 Vehicle Crash,0,Between Ross Road and Brookmont Road (near Indian Hills) at Mile Point 245.2. Two right lanes are closed due to a crash. Slower speeds are advised.
 2612260340,2612260740,I-70,west,218,Chain Law Code 18,0,Between Exit 221: Bakerville (4 miles west of the Silver Plume area) and CO 9 (8 miles east of the Dillon area) from Mile Point 221 to Mile Point 215. Commercia
+2612260340,2612260810,I-70,east,213,Traction Law Code 15,0,Between Exit 203: East Frisco (Silverthorne) and Exit 221: Bakerville (4 miles west of the Silver Plume area) from Mile Point 205 to Mile Point 221. Passenger v
+2612260340,2612260810,I-70,east,209,Chain Law Code 18,0,Between Exit 203: East Frisco (Silverthorne) and Exit 216: US 6; Loveland Pass (6 miles east of the Dillon area) from Mile Point 205 to Mile Point 213. Commerci
