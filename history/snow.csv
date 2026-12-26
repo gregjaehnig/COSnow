@@ -501,7 +501,7 @@ date,resort,new_in,base_in,season_in,lifts_open,lifts_total,runs_open,runs_total
 261226,buttermilk,2,24,44,5,5,38,44,90
 261226,copper,2,28,59,23,24,122,162,75
 261226,crestedbutte,1,29,63,12,15,76,168,45
-261226,echomountain,0,3,36,,3,,7,
+261226,echomountain,0,10,36,2,3,3,7,43
 261226,eldora,1,20,29,8,10,19,63,30
 261226,hesperus,0,1,16,,,,,
 261226,howelsenhill,0,20,5,3,3,10,19,53
@@ -510,7 +510,7 @@ date,resort,new_in,base_in,season_in,lifts_open,lifts_total,runs_open,runs_total
 261226,monarch,3,27,64,9,9,66,80,83
 261226,powderhorn,1,19,57,4,5,17,57,30
 261226,purgatory,0,24,54,9,12,92,114,81
-261226,silverton,1,24,128,,1,,69,
+261226,silverton,0,0,128,,1,,69,
 261226,skicooper,1,9,65,4,5,43,64,67
 261226,snowmass,3,34,84,16,19,66,99,67
 261226,steamboat,3,24,66,17,23,84,184,46
