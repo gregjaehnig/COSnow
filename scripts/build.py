@@ -27,7 +27,7 @@ def squash(s):
     t=toks(s)
     if len(t)>1 and t[0]=='the': t=t[1:]   # "Pumphouse" = "The Pump House"
     while len(t)>1 and (t[-1].isdigit() or t[-1]=='gate'): t=t[:-1]   # "Ore Bucket Gate 1" opens Ore Bucket
-    if len(t)>1 and t[-1]=='bowl': t=t[:-1]
+    if len(t)>1 and t[-1] in ('bowl','skiway'): t=t[:-1]   # "Borders" = "Borders Skiway"
     return ''.join(t)
 def areas_of(f): return [a['properties'].get('name') for a in f['properties'].get('skiAreas') or []]
 DIFF={'novice':'g','easy':'g','intermediate':'b','advanced':'k','expert':'k','freeride':'k','extreme':'k'}
