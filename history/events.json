@@ -9086,5 +9086,13 @@
 "kind": "trail",
 "item": "Yonder Gully",
 "diff": "k"
+},
+{
+"t": "2026-12-26T07:39:54.521910-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Conquest",
+"diff": "k"
 }
 ]
