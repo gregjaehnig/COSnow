@@ -18,6 +18,7 @@ def render(key):
     m['conn']=conn
     pts=[p for r in m['runs'] if r['open'] for ln in lines(r['g'])[0] for p in ln]+[p for c in conn for p in c[1]]
     if not pts: return None
+    pts+=[(z['lon'],z['lat']) for z in m.get('zones') or []]   # keep the areas of open, unmapped trails in view
     lon0=min(p[0] for p in pts);lon1=max(p[0] for p in pts);lat0=min(p[1] for p in pts);lat1=max(p[1] for p in pts)
     k=math.cos(math.radians((lat0+lat1)/2)); mx=111320*k; my=110540
     w=(lon1-lon0)*mx; h=(lat1-lat0)*my
@@ -65,6 +66,20 @@ def render(key):
         if ok: layers['inf'].append(f'<path class="inf" d="{path(xs)}"/>')
     # label placement
     placed=[];lab=[];seen=set()
+    # open trails the map data does not have: one box per resort area, at the middle of that area's mapped trails
+    zb=[]
+    for z in m.get('zones') or []:
+        x,y=P((z['lon'],z['lat'])); fz=11.5; groups=[[]]
+        for nm_ in z['names']:
+            if groups[-1] and len(', '.join(groups[-1]+[nm_]))>30: groups.append([])
+            groups[-1].append(nm_)
+        if len(groups)>4: more=sum(len(g) for g in groups[3:]); groups=groups[:3]; lines_=[', '.join(g)+',' for g in groups]+[f'and {more} more']
+        else: lines_=[', '.join(g)+(',' if k<len(groups)-1 else '') for k,g in enumerate(groups)]
+        head=f'{z["area"]}: also open'
+        tw=max(len(l) for l in [head]+lines_)*fz*0.55+14; th=(len(lines_)+1)*fz*1.25+8
+        bx=min(max(x-tw/2,4),W-tw-4); by=min(max(y-th/2,4),H-th-4)
+        placed.append((bx,by,bx+tw,by+th))
+        zb.append(f'<g class="zn"><rect x="{bx:.1f}" y="{by:.1f}" width="{tw:.1f}" height="{th:.1f}" rx="5"/><text x="{bx+7:.1f}" y="{by+fz+3:.1f}" font-size="{fz}" class="zh">{esc(head)}</text>'+''.join(f'<text x="{bx+7:.1f}" y="{by+fz+3+(i+1)*fz*1.25:.1f}" font-size="{fz}">{esc(l)}</text>' for i,l in enumerate(lines_))+'</g>')
     fs=13 if len(labels)<45 else 11
     for L,name,(x,y),cls in sorted(labels,key=lambda a:-a[0]):
         if (name,cls) in seen: continue
@@ -80,7 +95,7 @@ def render(key):
     step=next((s for s in (2000,1000,500,250,100) if s<=target),100)
     bl=step*sc; lbl=f'{step/1000:g} km' if step>=1000 else f'{step} m'
     sb=f'<g class="sb"><path d="M24,{H-22} v6 h{bl:.1f} v-6"/><text x="{24+bl/2:.1f}" y="{H-26}" text-anchor="middle" font-size="12">{lbl} · {step*3.28084:,.0f} ft</text><text x="{W-30}" y="34" text-anchor="middle" font-size="13">N</text><path class="na" d="M{W-30},{38} v18 M{W-35},{45} l5,-7 l5,7"/></g>'
-    svg=f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="Map of open terrain at {esc(S.get(key,{}).get("name",key))}"><rect class="bg" width="{W}" height="{H}"/>'+''.join(''.join(layers[k]) for k in ('closedpoly','closed','liftoff','openpoly','inf','open','lifton'))+''.join(lab)+sb+'</svg>'
+    svg=f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="Map of open terrain at {esc(S.get(key,{}).get("name",key))}"><rect class="bg" width="{W}" height="{H}"/>'+''.join(''.join(layers[k]) for k in ('closedpoly','closed','liftoff','openpoly','inf','open','lifton'))+''.join(lab)+''.join(zb)+sb+'</svg>'
     return svg,len(lab)
 cards=[];rows=[]
 for key in ORDER:
@@ -101,7 +116,8 @@ for key in ORDER:
     else: upd='updated '+upd
     src=o['terrain_status_url']
     un=m['unmatched']
-    note=f'<p class="note">Open per the resort but not found by name in the map data, so not drawn: {esc(", ".join(un))}.</p>' if un else ''
+    zn={n for z in m.get('zones') or [] for n in z['names']}; un2=[u for u in un if u not in zn]
+    note=(f'<p class="note">Dashed boxes: open per the resort, but the map data has no line by that name, so the trail is listed in its part of the mountain instead of drawn.</p>' if zn else '')+(f'<p class="note">Open per the resort but not found in the map data, so not drawn: {esc(", ".join(un2))}.</p>' if un2 else '')
     cn=sorted({c[2] for c in m.get('conn',[]) if c[2] and c[3] is None}); cc=sorted({c[2] for c in m.get('conn',[]) if c[2] and c[3] is False})
     if m.get('conn'):
         note+='<p class="note">Dotted orange links are inferred, not resort status: they follow mapped trails to join open terrain to a lift or to other open terrain.'+(f' Trails not on the resort list by that name: {esc(", ".join(cn))}.' if cn else '')+(f' Trails the resort lists as closed: {esc(", ".join(cc))}.' if cc else '')+'</p>'

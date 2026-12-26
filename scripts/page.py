@@ -114,6 +114,7 @@ details.fold>summary{cursor:pointer;list-style:none;display:flex;align-items:cen
 @media(max-width:700px){.nkwrap,.mmwrap,.rsfig{grid-template-columns:1fr}.gx{display:none}.nkcard svg{max-width:170px}.nkcard{padding:10px}.qz{grid-template-columns:1fr;justify-items:center;text-align:center}.qz .rsbtns{justify-content:center}.grains{grid-template-columns:1fr 1fr 1fr;gap:6px}.grains figcaption{font-size:11px}.gb,.sb{width:30%}.rst td,.rst th{font-size:13px;padding-right:6px}}
 @media(max-width:700px){.picker[aria-label="Filter by ski pass"]{flex-wrap:nowrap;gap:6px}.picker[aria-label="Filter by ski pass"] span{font-size:11px;margin-right:0;white-space:nowrap}.picker[aria-label="Filter by ski pass"] button{font-size:14px;padding:6px 0;flex:1 1 0;min-width:0;text-align:center}}
 .cam .livei{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.zn rect{fill:rgba(255,255,255,.92);stroke:var(--ink);stroke-width:1.2;stroke-dasharray:4 3}.zn text{fill:var(--ink)}.zn .zh{font-weight:700}
 main.loading>.view{display:none}.vload{color:var(--muted);font-size:14px;padding:30px 0}body:not(.ready) [data-pass="indy"],body:not(.ready) [data-pass="other"]{display:none}
 .strip a{display:flex;flex-direction:column;height:auto;position:static;color:var(--caption-ink)}
 .strip .cap{display:flex;justify-content:space-between;align-items:center;gap:8px;background:var(--caption);border-bottom:3px solid var(--ink);padding:5px 9px 4px}

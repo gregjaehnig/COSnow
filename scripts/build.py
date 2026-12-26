@@ -44,7 +44,7 @@ for key,st in S.items():
             o=any(t['open'] for t in m) if m else None
             if m: used.update(id(t) for t in m)
         else: o=None
-        R.append(dict(name=nm,open=o,d=DIFF.get(r['properties'].get('difficulty'),'u'),raw=r['properties'].get('difficulty'),g=r['geometry']))
+        R.append(dict(name=nm,open=o,d=DIFF.get(r['properties'].get('difficulty'),'u'),raw=r['properties'].get('difficulty'),g=r['geometry'],area=next((t.get('area') for t in (m or []) if t.get('area')),None)))
     lf=collections.defaultdict(list)
     for l in st['lifts']: lf[base(l['name'],POS|LW)].append(l)
     L=[]
@@ -59,6 +59,18 @@ for key,st in S.items():
         L.append(dict(name=nm,open=(any(x['open'] for x in m) if m else None),g=l['geometry']))
     opn=[t for t in st['trails'] if t['open']]
     unm=sorted({t['name'] for t in opn if id(t) not in used and not re.search(r'\bgate\b',t['name'],re.I)})   # an access gate is not a trail to draw
-    out[key]=dict(allopen=bool(st.get('allopen')),runs=R,lifts=L,unmatched=unm,n_open=len(opn),n_total=len(st['trails']),lo=sum(l['open'] for l in st['lifts']),lt=len(st['lifts']))
+    # where each part of the mountain is (the resort's own area names, e.g. "Peak 6"), from its trails that are on the map;
+    # open trails that are not on the map are labelled there instead of being left out
+    def _mid(g):
+        c=g['coordinates']; ln=c if g['type']=='LineString' else c[0] if g['type'] in ('Polygon','MultiLineString') else []
+        return ln[len(ln)//2] if ln else None
+    pos=collections.defaultdict(list)
+    for r in R:
+        if r['area'] and _mid(r['g']): pos[r['area']].append(_mid(r['g']))
+    zg=collections.defaultdict(list)
+    for t in opn:
+        if t['name'] in unm and t.get('area') in pos: zg[t['area']].append(t['name'])
+    zones=[dict(area=a,lon=sum(p[0] for p in pos[a])/len(pos[a]),lat=sum(p[1] for p in pos[a])/len(pos[a]),names=sorted(set(v))) for a,v in sorted(zg.items())]
+    out[key]=dict(allopen=bool(st.get('allopen')),runs=R,lifts=L,unmatched=unm,zones=zones,n_open=len(opn),n_total=len(st['trails']),lo=sum(l['open'] for l in st['lifts']),lt=len(st['lifts']))
     print(f"{key:18} osm runs {len(rr):4} lifts {len(ll):3} | open status {len(opn):3} unmatched {len(unm):2} {unm[:12]} | osm open {sum(1 for r in R if r['open'])} | lifts matched open {sum(1 for l in L if l['open'])}")
 import pickle; pickle.dump(out,open(D+'matched.pkl','wb'))
