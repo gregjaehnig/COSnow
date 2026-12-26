@@ -9358,5 +9358,37 @@
 "kind": "trail",
 "item": "Sail Away Glades",
 "diff": "k"
+},
+{
+"t": "2026-12-26T12:02:59.229922-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Flap Jack - Upper",
+"diff": "g"
+},
+{
+"t": "2026-12-26T12:02:59.229922-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Tin Pants Connector",
+"diff": "g"
+},
+{
+"t": "2026-12-26T12:02:59.229922-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Choker Cutoff",
+"diff": "b"
+},
+{
+"t": "2026-12-26T12:02:59.229922-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Highline Runout",
+"diff": "b"
 }
 ]

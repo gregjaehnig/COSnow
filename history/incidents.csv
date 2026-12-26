@@ -312,3 +312,5 @@ first_seen,last_seen,road,dir,mile,type,full_closure,message
 2612260340,2612261002,I-70,east,184,Chain Law Code 18,0,Between Exit 176: Vail (Vail) and Exit 190: Vail Pass Summit (near Copper Mountain) from Mile Point 178 to Mile Point 190. Commercial Motor Vehicles (CMV) must 
 2612260340,2612261002,US 24,east,165,Chain Law Code 18,0,Between Camp Hale Pond (7 miles east of the Red Cliff area) and County Road 21 (3 miles west of the Leadville North area) from Mile Point 161 to Mile Point 169.
 2612260340,2612261002,US 24,east,151,Chain Law Code 18,0,Between Cross Creek Road (Minturn) and Water Street (near Red Cliff) from Mile Point 148 to Mile Point 154. Commercial Motor Vehicles (CMV) must have chains or 
+2612260340,2612261059,US 24,east,165,Traction Law Code 15,0,Between Camp Hale Pond (7 miles east of the Red Cliff area) and County Road 21 (3 miles west of the Leadville North area) from Mile Point 161 to Mile Point 169.
+2612260340,2612261059,US 24,east,151,Traction Law Code 15,0,Between Cross Creek Road (Minturn) and Water Street (near Red Cliff) from Mile Point 148 to Mile Point 154. Passenger vehicles that are all-wheel drive (AWD) or
