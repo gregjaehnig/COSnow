@@ -128,5 +128,16 @@
   "Riperoo's Glade": "ripperoo's glade",
   "Two Sled Road": "Two Sled",
   "Jackwacker": "Jackwhacker"
+ },
+ "loveland": {
+  "So. Turtle Creek": "South Turtle Creek",
+  "No. Turtle Creek": "North Turtle Creek",
+  "So. Blackjack": "South Blackjack",
+  "No. Blackjack": "North Blackjack",
+  "# 4 Headwall": "No. 4 Headwall",
+  "South Chute # 1": "South Chutes",
+  "South Chute # 2": "South Chutes",
+  "North Chute": "North Chutes",
+  "Wild Child Chutes": "Wild Child"
  }
 }
