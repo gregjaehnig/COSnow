@@ -8846,5 +8846,29 @@
 "kind": "lift",
 "item": "Freedom SuperChair",
 "diff": null
+},
+{
+"t": "2026-12-26T03:39:55.012537-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Golden Eagle Connector",
+"diff": "k"
+},
+{
+"t": "2026-12-26T03:39:55.012537-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Golden Eagle - Lower",
+"diff": "k"
+},
+{
+"t": "2026-12-26T03:39:55.012537-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Middle Golden Eagle",
+"diff": "k"
 }
 ]
