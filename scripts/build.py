@@ -52,6 +52,7 @@ for key,st in S.items():
             m=tf.get(full(nm)) or tb.get(base(nm)) or tq.get(squash(nm))
             o=any(t['open'] for t in m) if m else None
             if m: used.update(id(t) for t in m)
+            used.update(id(t) for t in (tb.get(base(nm)) or []))   # "Brisk Walk - Lower" is drawn by the map's Brisk Walk line
         else: o=None
         R.append(dict(apx=bool(r['properties'].get('approx')),name=nm,open=o,d=DIFF.get(r['properties'].get('difficulty'),'u'),raw=r['properties'].get('difficulty'),g=r['geometry'],area=next((t.get('area') for t in (m or []) if t.get('area')),None)))
     lf=collections.defaultdict(list)
