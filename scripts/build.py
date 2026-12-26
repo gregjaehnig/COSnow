@@ -37,7 +37,7 @@ for key,st in S.items():
     rr=[r for r in runs if set(areas_of(r))&set(AREA[key])]
     ll=[l for l in lifts if set(areas_of(l))&set(AREA[key]) and l['properties'].get('status','operating')=='operating']
     tf=collections.defaultdict(list); tb=collections.defaultdict(list); tq=collections.defaultdict(list)
-    st['trails']=[t for t in st['trails'] if 'uphill' not in t['name'].lower()]
+    st['trails']=[t for t in st['trails'] if 'uphill' not in t['name'].lower() and (t.get('area') or '').lower() not in ('nordic','uphill','cross country','snowshoe')]   # downhill runs only
     for t in st['trails']:
         tf[full(t['name'])].append(t); tb[base(t['name'])].append(t)
         tq[squash(t['name'])].append(t)

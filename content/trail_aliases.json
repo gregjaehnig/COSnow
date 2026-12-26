@@ -1,4 +1,10 @@
 {
-  "_note": "Where a resort's trail report spells a run differently from the map data. resort -> {report name: map name}.",
-  "vail": {"Mil Creek Road": "Mill Creek Road", "Grand Junction CW": "Golden Peak Road, Grand Junction Catwalk"}
+ "_note": "Where a resort's trail report spells a run differently from the map data. resort -> {report name: map name}.",
+ "vail": {
+  "Mil Creek Road": "Mill Creek Road",
+  "Grand Junction CW": "Golden Peak Road, Grand Junction Catwalk"
+ },
+ "eldora": {
+  "4 O'Clock": "Four O'Clock Trail"
+ }
 }
