@@ -523,7 +523,7 @@ date,resort,new_in,base_in,season_in,lifts_open,lifts_total,runs_open,runs_total
 261227,aspenhighlands,0,40,82,5,5,100,117,92
 261227,aspenmountain,0,28,72,6,6,91,104,93
 261227,beavercreek,0,25,72,21,25,92,182,51
-261227,breckenridge,0,21,58,13,35,60,226,27
+261227,breckenridge,0,21,58,28,35,60,226,27
 261227,buttermilk,0,23,44,5,5,39,44,92
 261227,copper,0,28,59,23,24,117,162,72
 261227,crestedbutte,0,29,63,12,15,76,168,45
@@ -534,14 +534,14 @@ date,resort,new_in,base_in,season_in,lifts_open,lifts_total,runs_open,runs_total
 261227,keystone,0,20,73,19,21,65,144,45
 261227,loveland,0,21,43,6,10,19,94,20
 261227,monarch,0,27,64,9,9,66,80,83
-261227,powderhorn,0,18,57,0,5,17,57,30
+261227,powderhorn,0,18,57,4,5,17,57,30
 261227,purgatory,0,24,54,9,12,92,114,81
 261227,silverton,0,0,128,,1,,69,
 261227,skicooper,0,9,65,4,5,43,64,67
 261227,snowmass,0,34,84,16,19,67,99,68
 261227,steamboat,1,22,66,19,23,104,184,57
 261227,sunlight,0,15,40,3,3,25,77,32
-261227,telluride,0,32,95,2,17,67,149,45
-261227,vail,0,29,83,16,34,178,277,64
+261227,telluride,0,32,95,11,17,67,149,45
+261227,vail,0,29,83,22,34,178,277,64
 261227,winterpark,1,25,79,20,24,78,171,46
 261227,wolfcreekcolorado,0,45,99,10,11,,,100
