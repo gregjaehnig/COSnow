@@ -9894,5 +9894,13 @@
 "kind": "trail",
 "item": "Bridgeway",
 "diff": "g"
+},
+{
+"t": "2026-12-27T07:10:02.868673-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Murphy's Mine",
+"diff": "g"
 }
 ]
