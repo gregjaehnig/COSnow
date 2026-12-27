@@ -9934,5 +9934,21 @@
 "kind": "lift",
 "item": "C-Chair",
 "diff": null
+},
+{
+"t": "2026-12-27T10:09:46.382441-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Wildcat",
+"diff": "k"
+},
+{
+"t": "2026-12-27T10:09:46.382441-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Cascade",
+"diff": "b"
 }
 ]
