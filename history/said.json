@@ -66,7 +66,7 @@
 "a4aea0a4913a": {
 "s": "In case you missed yesterday's terrain update, fan favorites Jolly Jug and Sunset are now open.",
 "first": "2026-12-26T06:40-07:00",
-"last": "2026-12-27T05:10-07:00",
+"last": "2026-12-27T05:40-07:00",
 "base": false,
 "rev": false
 }
@@ -147,7 +147,7 @@
 "d5f451dd399e": {
 "s": "Stay informed on new terrain availability, based on the current",
 "first": "2026-12-09T13:58-07:00",
-"last": "2026-12-27T05:10-07:00",
+"last": "2026-12-27T05:40-07:00",
 "base": true
 }
 },
@@ -257,14 +257,14 @@
 "fa221960e2fa": {
 "s": "There's no shortage of new terrain to explore, Athletes!",
 "first": "2026-12-27T05:10-07:00",
-"last": "2026-12-27T05:10-07:00",
+"last": "2026-12-27T05:40-07:00",
 "base": false,
 "rev": false
 },
 "6dea9885d4b3": {
 "s": "The Resolution lift is now open with access to all of its trails, along with Copper's classic Alpine double chair and its surrounding terrain.",
 "first": "2026-12-27T05:10-07:00",
-"last": "2026-12-27T05:10-07:00",
+"last": "2026-12-27T05:40-07:00",
 "base": false,
 "rev": false
 }
