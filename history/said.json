@@ -1,12 +1,5 @@
 {
 "eldora": {
-"d91ef091e608": {
-"s": "Secondly, we expect to open Corona lift, plus Around The Horn and Wayback trails today.",
-"first": "2026-12-12T06:09-07:00",
-"last": "2026-12-13T05:10-07:00",
-"base": false,
-"rev": false
-},
 "10c60b619513": {
 "s": "While the winter weather has certainly arrived, we still had an awesome last few days on the hill, packed with rail jams, music, new terrain openings, and good vibes.",
 "first": "2026-12-14T05:39-07:00",
@@ -73,7 +66,7 @@
 "a4aea0a4913a": {
 "s": "In case you missed yesterday's terrain update, fan favorites Jolly Jug and Sunset are now open.",
 "first": "2026-12-26T06:40-07:00",
-"last": "2026-12-27T04:40-07:00",
+"last": "2026-12-27T05:10-07:00",
 "base": false,
 "rev": false
 }
@@ -154,7 +147,7 @@
 "d5f451dd399e": {
 "s": "Stay informed on new terrain availability, based on the current",
 "first": "2026-12-09T13:58-07:00",
-"last": "2026-12-27T04:40-07:00",
+"last": "2026-12-27T05:10-07:00",
 "base": true
 }
 },
@@ -184,13 +177,6 @@
 }
 },
 "copper": {
-"e21a1ba829ec": {
-"s": "Timberline Express, T-Rex Grill, Andy's Encore are all expected to open today.",
-"first": "2026-12-12T05:39-07:00",
-"last": "2026-12-13T05:10-07:00",
-"base": true,
-"rev": false
-},
 "83ee1e2b4997": {
 "s": "We're continuing to open new terrain as conditions allow, so be sure to check our trail report or Terrain Updates Instagram channel for the latest updates.",
 "first": "2026-12-15T05:39-07:00",
@@ -265,6 +251,20 @@
 "s": "All three chairs and a variety of trails will be open, as always check Terrain Updates on our Instagram channel or Trail and Lift Report for any rope drops.",
 "first": "2026-12-26T05:40-07:00",
 "last": "2026-12-27T04:40-07:00",
+"base": false,
+"rev": false
+},
+"fa221960e2fa": {
+"s": "There's no shortage of new terrain to explore, Athletes!",
+"first": "2026-12-27T05:10-07:00",
+"last": "2026-12-27T05:10-07:00",
+"base": false,
+"rev": false
+},
+"6dea9885d4b3": {
+"s": "The Resolution lift is now open with access to all of its trails, along with Copper's classic Alpine double chair and its surrounding terrain.",
+"first": "2026-12-27T05:10-07:00",
+"last": "2026-12-27T05:10-07:00",
 "base": false,
 "rev": false
 }

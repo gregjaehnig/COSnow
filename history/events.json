@@ -9686,5 +9686,45 @@
 "kind": "trail",
 "item": "Little Brave Upper",
 "diff": "g"
+},
+{
+"t": "2026-12-27T05:10:23.333994-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Gunbarrel",
+"diff": "g"
+},
+{
+"t": "2026-12-27T05:10:23.333994-07:00",
+"resort": "breckenridge",
+"rname": "Breckenridge",
+"kind": "trail",
+"item": "Lincoln Meadows",
+"diff": "b"
+},
+{
+"t": "2026-12-27T05:10:23.333994-07:00",
+"resort": "breckenridge",
+"rname": "Breckenridge",
+"kind": "trail",
+"item": "Peak 6 Parkway",
+"diff": "b"
+},
+{
+"t": "2026-12-27T05:10:23.333994-07:00",
+"resort": "breckenridge",
+"rname": "Breckenridge",
+"kind": "trail",
+"item": "Wirepatch",
+"diff": "b"
+},
+{
+"t": "2026-12-27T05:10:23.333994-07:00",
+"resort": "breckenridge",
+"rname": "Breckenridge",
+"kind": "trail",
+"item": "Twister",
+"diff": "g"
 }
 ]
