@@ -9918,5 +9918,13 @@
 "kind": "trail",
 "item": "Funnel (Headwall)",
 "diff": "b"
+},
+{
+"t": "2026-12-27T08:09:46.219526-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "lift",
+"item": "Gold Link Lift",
+"diff": null
 }
 ]
