@@ -9926,5 +9926,13 @@
 "kind": "lift",
 "item": "Gold Link Lift",
 "diff": null
+},
+{
+"t": "2026-12-27T09:09:55.538997-07:00",
+"resort": "breckenridge",
+"rname": "Breckenridge",
+"kind": "lift",
+"item": "C-Chair",
+"diff": null
 }
 ]
