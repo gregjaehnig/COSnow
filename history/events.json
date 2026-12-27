@@ -9982,5 +9982,29 @@
 "kind": "trail",
 "item": "Roundhouse Face",
 "diff": "b"
+},
+{
+"t": "2026-12-27T15:40:26.648361-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Goshawk Lower",
+"diff": "k"
+},
+{
+"t": "2026-12-27T15:40:26.648361-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Monument",
+"diff": "k"
+},
+{
+"t": "2026-12-27T15:40:26.648361-07:00",
+"resort": "aspenmountain",
+"rname": "Aspen Mountain",
+"kind": "trail",
+"item": "Mike Drop",
+"diff": "k"
 }
 ]
