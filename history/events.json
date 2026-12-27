@@ -9950,5 +9950,13 @@
 "kind": "trail",
 "item": "Cascade",
 "diff": "b"
+},
+{
+"t": "2026-12-27T11:10:09.369280-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Long Shot",
+"diff": "b"
 }
 ]
