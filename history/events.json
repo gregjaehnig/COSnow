@@ -9958,5 +9958,13 @@
 "kind": "trail",
 "item": "Long Shot",
 "diff": "b"
+},
+{
+"t": "2026-12-27T11:39:42.567672-07:00",
+"resort": "breckenridge",
+"rname": "Breckenridge",
+"kind": "trail",
+"item": "Lower Peerless",
+"diff": "b"
 }
 ]
