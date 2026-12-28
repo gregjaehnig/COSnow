@@ -10230,5 +10230,13 @@
 "kind": "lift",
 "item": "Iron Horse",
 "diff": null
+},
+{
+"t": "2026-12-28T10:09:58.113596-07:00",
+"resort": "eldora",
+"rname": "Eldora",
+"kind": "trail",
+"item": "Easyway",
+"diff": "g"
 }
 ]
