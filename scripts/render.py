@@ -108,7 +108,7 @@ for key in ORDER:
     if m.get('conn'):
         note+='<p class="note">Dotted orange links are inferred, not resort status: they follow mapped trails to join open terrain to a lift or to other open terrain.'+(f' Trails not on the resort list by that name: {esc(", ".join(cn))}.' if cn else '')+(f' Trails the resort lists as closed: {esc(", ".join(cc))}.' if cc else '')+'</p>'
     if allopen: note='<p class="note">Wolf Creek publishes a grooming report, not a per-trail list. OpenSnow reports it 100% open, so every mapped run is drawn as open.</p>'
-    cards.append(f'<section class="card" id="{key}"><header><h2>{esc(name)}</h2><p class="meta"><span class="pill">{esc(cnt)}</span><span>{esc(lcnt)}</span><span>{esc(upd)}</span><a href="{esc(src)}">Resort terrain status</a></p></header><div class="map">{svg}</div>{note}</section>')
+    cards.append(f'<section class="card" id="{key}"><header><a class="backall" href="#terrain">← All resorts</a><h2>{esc(name)}</h2><p class="meta"><span class="pill">{esc(cnt)}</span><span>{esc(lcnt)}</span><span>{esc(upd)}</span><a href="{esc(src)}">Resort terrain status</a></p></header><div class="map">{svg}</div>'+(f'<details class="cdet"><summary>Details</summary>{note}</details>' if note else '')+'</section>')
     rows.append(f'<tr><td><a href="#{key}">{esc(name)}</a></td><td class="num">{esc(rr.get("status_display_detail") or "")}</td><td class="num">{"all" if allopen else m["n_open"]}</td><td class="num">{"all" if allopen else m["n_total"]}</td></tr>')
 closed=[]
 for k,o in OS.items():
