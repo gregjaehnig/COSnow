@@ -334,3 +334,5 @@ first_seen,last_seen,road,dir,mile,type,full_closure,message
 2612270809,2612270840,I-70,west,255,Disabled Vehicle,0,Between Exit 256: Lookout Mountain and Exit 254: US 40; Genesee (Genesee) at Mile Point 255. The left lane is closed due to a stalled vehicle. Comment: The left
 2612271310,2612271410,I-70,west,232,Heavy Traffic,0,Between C-470 (near Lakewood) and Exit 203: East Frisco (Silverthorne) from Mile Point 259 to Mile Point 205. Possible travel impacts due to heavy traffic. Comm
 2612270610,2612271540,I-70,west,237.1,MEXL Open,0,
+2612271710,2612271740,I-70,east,236.5,2 Vehicle Crash,0,Between Exit 235: Dumont and Exit 238: Fall River Road (1 mile east of the Downieville-Lawson-Dumont area) at Mile Point 236.5. The right lane is closed due to 
+2612271740,2612271740,I-70,east,260.4,3+ Vehicle Crash,0,Between C-470 and US 6; US 6 / 6th Avenue (Golden) at Mile Point 260.45. Two right lanes are closed due to a crash.
