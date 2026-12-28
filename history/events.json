@@ -10262,5 +10262,69 @@
 "kind": "trail",
 "item": "Roughlock",
 "diff": "b"
+},
+{
+"t": "2026-12-28T16:09:55.435389-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Bellmar Bowl",
+"diff": "b"
+},
+{
+"t": "2026-12-28T16:09:55.435389-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Little Ten",
+"diff": "k"
+},
+{
+"t": "2026-12-28T16:09:55.435389-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Rollins Ridge",
+"diff": "b"
+},
+{
+"t": "2026-12-28T16:09:55.435389-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Roundhouse Upper",
+"diff": "b"
+},
+{
+"t": "2026-12-28T16:09:55.435389-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Sidetrack",
+"diff": "b"
+},
+{
+"t": "2026-12-28T16:09:55.435389-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Sleeper",
+"diff": "b"
+},
+{
+"t": "2026-12-28T16:09:55.435389-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "trail",
+"item": "Sluice Box",
+"diff": "k"
+},
+{
+"t": "2026-12-28T16:09:55.435389-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "lift",
+"item": "Bergman Express",
+"diff": null
 }
 ]
