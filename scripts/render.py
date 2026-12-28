@@ -30,7 +30,12 @@ def render(key):
     def P(p): return ((p[0]-cx)*mx*sc+W/2, H/2-(p[1]-cy)*my*sc)
     def inview(ln): 
         xs=[P(p) for p in ln]; return any(-50<x<W+50 and -50<y<H+50 for x,y in xs), xs
-    def path(xs,close=False): return 'M'+' '.join(f'{x:.1f},{y:.1f}' for x,y in xs)+('Z' if close else '')
+    def path(xs,close=False):   # whole units: the map is 1000 wide, so a tenth is far below a pixel
+        pts=[];last=None
+        for x,y in xs:
+            q=(round(x),round(y))
+            if q!=last: pts.append(q);last=q
+        return 'M'+' '.join(f'{x},{y}' for x,y in pts)+('Z' if close else '')
     layers=collections.defaultdict(list); labels=[]
     for r in m['runs']:
         lns,poly=lines(r['g'])

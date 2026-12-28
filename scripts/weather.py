@@ -7,7 +7,7 @@ def n(v): return '–' if v is None else (f'{v:g}' if isinstance(v,(int,float)) 
 def deg(v): return '–' if v is None else f'{round(v)}°'
 def bar(x,y,w,h,cls):
     r=min(3,h/2)
-    return f'<path class="{cls}" d="M{x},{y+h} v{-(h-r):.1f} q0,{-r} {r},{-r} h{w-2*r} q{r},0 {r},{r} v{h-r:.1f}z"/>'
+    return f'<path class="{cls}" d="M{x},{y+h} v{-(h-r):.0f} q0,{-r} {r},{-r} h{w-2*r} q{r},0 {r},{r} v{h-r:.0f}z"/>'
 CW=26;BW=20;X0=6;CEN=124;TOP=40;BASE=96;H=BASE-TOP
 XH=X0; XC=XH+15*CW+6; XF=XC+CEN+6; WIDTH=XF+15*CW+6
 def daylab(x,l,bold=False):
@@ -119,15 +119,15 @@ for k,w in sorted(W.items(),key=lambda kv:-((kv[1]['fs'][0]['s'] if kv[1]['fs'] 
         cx=XH+i*CW+CW/2; v=e['s'] or 0; h=H*min(v,MD)/MD
         dd=_date(e['l']); pr=PRED.get((k,dd-datetime.timedelta(days=1))) if dd else None   # a report covers the snow of the day before
         ph=max(H*min(pr[0],MD)/MD,3) if pr and pr[0]>0 else 0
-        if v>0: s.append(bar(cx-BW/2,BASE-h,BW,max(h,3),'big' if e.get('lv')==102 else 'sn')); s.append(f'<text class="v" x="{cx}" y="{BASE-max(h,3,ph)-3:.1f}">{n(v)}″</text>')
+        if v>0: s.append(bar(cx-BW/2,BASE-h,BW,max(h,3),'big' if e.get('lv')==102 else 'sn')); s.append(f'<text class="v" x="{cx}" y="{BASE-max(h,3,ph)-3:.0f}">{n(v)}″</text>')
         else: s.append(f'<path class="zero" d="M{cx-BW/2},{BASE-1.5} h{BW}"/>')
         s.append(daylab(cx,e['l']))
         ptip=''
         if pr:
             ptip=f'; the morning before, this page expected about {n(pr[0])}″'+(f' ({n(pr[1])} to {n(pr[2])}″)' if pr[2]>pr[1] else '')
             s.append(f'<text class="pf{"" if pr[0]>0 else " pf0"}" x="{cx}" y="134">{n(pr[0])}″</text>')   # what this page forecast, under the bar
-            if pr[0]>0: s.append(f'<rect class="pred" x="{cx-BW/2-1.5}" y="{BASE-ph:.1f}" width="{BW+3}" height="{ph:.1f}" rx="3"/>')
-        s.append(f'<rect class="hit" x="{cx-CW/2}" y="{TOP-8}" width="{CW}" height="92" data-tip="{esc(w["name"])} · {esc(e["l"])}: {n(e["s"])}″ new snow reported, {n(round(e["d"]) if e.get("d") is not None else None)}″ base{ptip}"/>')
+            if pr[0]>0: s.append(f'<rect class="pred" x="{cx-BW/2-1.5}" y="{BASE-ph:.0f}" width="{BW+3}" height="{ph:.0f}" rx="3"/>')
+        s.append(f'<rect class="hit" x="{cx-CW/2}" y="{TOP-8}" width="{CW}" height="92" data-tip="{esc(e["l"])}: {n(e["s"])}″ reported, {n(round(e["d"]) if e.get("d") is not None else None)}″ base{ptip}"/>')
     last=hd[-1] if hd else {}
     s.append(f'<rect class="cbox" x="{XC}" y="2" width="{CEN}" height="158" rx="6"/><text class="ct" x="{XC+CEN/2}" y="20">Last 24 hours</text><rect class="cin" x="{XC+12}" y="30" width="{CEN-24}" height="58" rx="5"/><text class="cv" x="{XC+CEN/2}" y="71">{n(last.get("s"))}″</text>')
     s.append(f'<text class="cs" x="{XC+CEN/2}" y="106">Base {n(round(last["d"]) if last.get("d") is not None else None)}″</text>')
@@ -142,15 +142,15 @@ for k,w in sorted(W.items(),key=lambda kv:-((kv[1]['fs'][0]['s'] if kv[1]['fs'] 
             top=BASE-h
             if v>0 and ehi[i]>elo[i]:   # error bar: low to high
                 y0=BASE-H*min(elo[i],MD)/MD; y1=BASE-H*min(ehi[i],MD)/MD; top=min(top,y1)
-                s.append(f'<path class="eb" d="M{cx},{y0:.1f} V{y1:.1f} M{cx-4},{y0:.1f} h8'+(f' M{cx-4},{y1:.1f} h8' if ehi[i]<=MD else '')+'"/>')   # no cap where the range runs off the top
-            if v>0: s.append(f'<text class="v" x="{cx}" y="{top-3:.1f}">~{n(v)}″</text>')
+                s.append(f'<path class="eb" d="M{cx},{y0:.0f} V{y1:.0f} M{cx-4},{y0:.0f} h8'+(f' M{cx-4},{y1:.0f} h8' if ehi[i]<=MD else '')+'"/>')   # no cap where the range runs off the top
+            if v>0: s.append(f'<text class="v" x="{cx}" y="{top-3:.0f}">~{n(v)}″</text>')
         else: s.append(f'<path class="zero" d="M{cx-BW/2},{BASE-1.5} h{BW}"/>')
         s.append(daylab(cx,e['l']))
         pop=e.get('pop')
         s.append(f'<text class="tx" x="{cx}" y="134">{deg(e.get("tmax"))}</text><text class="tn" x="{cx}" y="145">{deg(e.get("tmin"))}</text><text class="tn" x="{cx}" y="156">{("%d%%"%round(pop*100)) if pop is not None else "–"}</text>')
         flag={0:'no snow flagged',101:'snow',102:'bigger snow day'}.get(lv,'snow')
-        if lv>=101 and v>0: flag+=f', about {n(v)}″'+(f', likely {n(elo[i])} to {n(ehi[i])}″' if ehi[i]>elo[i] else '')+' (this page\'s estimate from the 5-day total)'
-        tip=f'{w["name"]} · {e["l"]}: {flag}; {e.get("cond") or "–"}, high {deg(e.get("tmax"))}, low {deg(e.get("tmin"))}, precip chance {("%d%%"%round(pop*100)) if pop is not None else "–"}, wind to {n(round(e["wind"]) if e.get("wind") is not None else None)} mph'
+        if lv>=101 and v>0: flag+=f', about {n(v)}″'+(f', likely {n(elo[i])} to {n(ehi[i])}″' if ehi[i]>elo[i] else '')
+        tip=f'{e["l"]}: {flag}; {e.get("cond") or "–"}, high {deg(e.get("tmax"))}, low {deg(e.get("tmin"))}; precip {("%d%%"%round(pop*100)) if pop is not None else "–"}, wind to {n(round(e["wind"]) if e.get("wind") is not None else None)} mph'
         s.append(f'<rect class="hit" x="{cx-CW/2}" y="{TOP-8}" width="{CW}" height="126" data-tip="{esc(tip)}"/>')
     s.append('</svg>')
     bva=w.get('bva'); depth=last.get('d')
