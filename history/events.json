@@ -10016,7 +10016,15 @@
 "diff": "b"
 },
 {
-"t": "2026-12-28T07:10:10.736028-07:00",
+"t": "2026-12-28T07:13:17.384773-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Storm Peak Catwalk",
+"diff": "k"
+},
+{
+"t": "2026-12-28T07:13:17.384773-07:00",
 "resort": "keystone",
 "rname": "Keystone",
 "kind": "trail",
