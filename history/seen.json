@@ -819,7 +819,10 @@
 "Jolly Jug",
 "Sunset",
 "EZ Liftline",
-"Bonanza"
+"Bonanza",
+"Daytime Frontside Route",
+"Early Frontside Route",
+"Pipeline Route"
 ]
 },
 "keystone": {
@@ -1408,7 +1411,9 @@
 "High Noon Express #5",
 "Sun Up Express #9",
 "Sun Down Express #17",
-"Rip's Ride Carpet #29"
+"Rip's Ride Carpet #29",
+"Orient Express #21",
+"Tea Cup Express #36"
 ],
 "trails": [
 "Chair 15",

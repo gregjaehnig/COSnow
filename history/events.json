@@ -10182,5 +10182,45 @@
 "kind": "trail",
 "item": "Funnel ",
 "diff": "b"
+},
+{
+"t": "2026-12-28T08:10:04.091138-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "lift",
+"item": "Orient Express #21",
+"diff": null
+},
+{
+"t": "2026-12-28T08:10:04.091138-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "lift",
+"item": "Tea Cup Express #36",
+"diff": null
+},
+{
+"t": "2026-12-28T08:10:04.091138-07:00",
+"resort": "eldora",
+"rname": "Eldora",
+"kind": "trail",
+"item": "Daytime Frontside Route",
+"diff": "b"
+},
+{
+"t": "2026-12-28T08:10:04.091138-07:00",
+"resort": "eldora",
+"rname": "Eldora",
+"kind": "trail",
+"item": "Early Frontside Route",
+"diff": "b"
+},
+{
+"t": "2026-12-28T08:10:04.091138-07:00",
+"resort": "eldora",
+"rname": "Eldora",
+"kind": "trail",
+"item": "Pipeline Route",
+"diff": "b"
 }
 ]
