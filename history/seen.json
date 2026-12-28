@@ -1241,7 +1241,8 @@
 "Elk Camp Uphill Route",
 "Two Creeks Uphill Route",
 "Funnel (Headwall)",
-"Long Shot"
+"Long Shot",
+"Funnel "
 ]
 },
 "steamboat": {
@@ -1378,7 +1379,10 @@
 "Rooster",
 "Snooze Bar",
 "Wake Up Call",
-"Storm Peak Catwalk"
+"Storm Peak Catwalk",
+"Storm Peak North",
+"Storm Peak South",
+"Triangle 3"
 ]
 },
 "vail": {
@@ -1585,7 +1589,22 @@
 "Flap Jack - Upper",
 "Tin Pants Connector",
 "Choker Cutoff",
-"Highline Runout"
+"Highline Runout",
+"China Bowl to Two Elk",
+"Gillett's Dream",
+"Poppy Fields East",
+"Poppy Fields West",
+"Genghis Kahn",
+"Jade Glade",
+"Orient Express",
+"Shangri-La",
+"Sweet N Sour",
+"Red Zinger",
+"Sleepytime Road",
+"Two Elk Ridge",
+"Emperor's Choice - Lower",
+"Emperor's Choice - Upper",
+"Morning Thunder"
 ]
 },
 "winterpark": {

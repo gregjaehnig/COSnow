@@ -545,7 +545,7 @@ date,resort,new_in,base_in,season_in,lifts_open,lifts_total,runs_open,runs_total
 261227,vail,0,29,83,22,34,178,277,64
 261227,winterpark,1,25,79,20,24,78,171,46
 261227,wolfcreekcolorado,0,45,99,10,11,,,100
-261228,arapahoebasin,0,25,60,6,9,18,147,12
+261228,arapahoebasin,0,25,60,6,9,15,145,10
 261228,aspenhighlands,0,38,82,5,5,100,117,92
 261228,aspenmountain,0,27,72,6,6,92,104,93
 261228,beavercreek,0,25,72,0,25,93,182,51
@@ -553,7 +553,7 @@ date,resort,new_in,base_in,season_in,lifts_open,lifts_total,runs_open,runs_total
 261228,buttermilk,0,23,44,5,5,39,44,92
 261228,copper,0,28,59,23,24,119,162,73
 261228,crestedbutte,0,29,63,0,15,78,168,46
-261228,echomountain,0,10,36,2,3,3,7,43
+261228,echomountain,0,10,36,3,3,4,7,57
 261228,eldora,0,20,29,8,10,20,63,32
 261228,hesperus,0,1,16,,,,,
 261228,howelsenhill,0,20,5,3,3,10,19,53
@@ -565,7 +565,7 @@ date,resort,new_in,base_in,season_in,lifts_open,lifts_total,runs_open,runs_total
 261228,silverton,0,24,128,,1,,69,
 261228,skicooper,0,10,65,4,5,43,64,67
 261228,snowmass,0,32,84,16,19,68,99,69
-261228,steamboat,0,21,66,19,23,104,184,57
+261228,steamboat,0,21,66,19,23,108,184,59
 261228,sunlight,0,15,40,3,3,25,77,32
 261228,telluride,0,32,95,2,17,67,149,45
 261228,vail,0,29,83,0,34,178,277,64

@@ -7,7 +7,18 @@
 "closed": 0,
 "msg": "",
 "start": "2612280610",
-"last": "2612280713",
+"last": "2612280740",
+"miss": 0
+},
+"OpenTMS-Incident37215552265": {
+"road": "I-70",
+"dir": "east",
+"mp": 244.0,
+"type": "Safety Closure",
+"closed": 1,
+"msg": "Between Exit 243: Hidden Valley and Exit 244: US 6 (near Floyd Hill) at Mile Point 244. Road closed expect delays due to safety concerns. Comment: Due to sun gl",
+"start": "2612280740",
+"last": "2612280740",
 "miss": 0
 }
 }
