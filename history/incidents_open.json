@@ -7,7 +7,7 @@
 "closed": 0,
 "msg": "",
 "start": "2612280610",
-"last": "2612281443",
+"last": "2612281510",
 "miss": 0
 },
 "OpenTMS-Incident37217747308": {
@@ -18,19 +18,8 @@
 "closed": 0,
 "msg": "",
 "start": "2612281040",
-"last": "2612281443",
+"last": "2612281510",
 "miss": 0
-},
-"OpenTMS-Incident37218057297": {
-"road": "I-70",
-"dir": "west",
-"mp": 232.0,
-"type": "Heavy Traffic",
-"closed": 0,
-"msg": "Between C-470 (near Lakewood) and Exit 203: East Frisco (Silverthorne) from Mile Point 259 to Mile Point 205. Possible travel impacts due to heavy traffic. Comm",
-"start": "2612281040",
-"last": "2612281409",
-"miss": 1
 },
 "OpenTMS-Incident37221318298": {
 "road": "I-70",
@@ -41,6 +30,6 @@
 "msg": "Between Exit 244: US 6 and Exit 248: Beaver Brook/Floyd Hill (Floyd Hill) at Mile Point 245. The right lane is closed due to a stalled vehicle.",
 "start": "2612281443",
 "last": "2612281443",
-"miss": 0
+"miss": 1
 }
 }
