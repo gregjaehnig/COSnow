@@ -10006,5 +10006,13 @@
 "kind": "trail",
 "item": "Mike Drop",
 "diff": "k"
+},
+{
+"t": "2026-12-28T06:09:51.025521-07:00",
+"resort": "arapahoebasin",
+"rname": "Arapahoe Basin",
+"kind": "trail",
+"item": "TB Glades",
+"diff": "b"
 }
 ]
