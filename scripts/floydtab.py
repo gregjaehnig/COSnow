@@ -102,7 +102,7 @@ ups=S.get('updates') or []; ch=S.get('changes') or []
 if ups or ch:
     a=''.join(f'<li><a href="{esc(u["url"])}">{esc(u["title"].replace("I-70 Floyd Hill Project Update ",""))}</a></li>' for u in ups[:5])
     b=''.join(f'<li><time>{esc(c["date"])}</time> {esc(c["text"])}'+(f' <a href="{esc(c["url"])}">source</a>' if c.get('url') else '')+'</li>' for c in ch[:8])
-    out.append('<section class="panel fhn">'+(f'<div><h3>CDOT weekly updates</h3><ul>{a}</ul></div>' if a else '')+(f'<div><h3>Changes noticed</h3><ul>{b}</ul></div>' if b else '<div><h3>Changes noticed</h3><p class="note">Nothing yet. A new dashboard, a new weekly update, or a change to CDOT\'s schedule or cost wording will be listed here.</p></div>')+'</section>')
+    out.append('<details class="panel fhn fold"><summary>CDOT updates and changes this page noticed</summary><div class="fhnb">'+(f'<div><h3>CDOT weekly updates</h3><ul>{a}</ul></div>' if a else '')+(f'<div><h3>Changes noticed</h3><ul>{b}</ul></div>' if b else '<div><h3>Changes noticed</h3><p class="note">Nothing yet. A new dashboard, a new weekly update, or a change to CDOT\'s schedule or cost wording will be listed here.</p></div>')+'</div></details>')
 # ---------- satellite: one evened-out base picture with only the changes along the road on top; the raw pictures stay a tap away
 sat=[s for s in (S.get('sat') or []) if os.path.exists(s['file'])]
 if sat:
@@ -121,7 +121,7 @@ if sat:
     tog=('<div class="picker fhmode" role="group" aria-label="Picture"><button type="button" data-mode="ev" aria-pressed="true">Changes only</button><button type="button" data-mode="raw" aria-pressed="false">Raw pictures</button></div>') if ev else ''
     under='photos/floyd/base.jpg' if ev else cur['file']
     leg=('<p class="fhleg"><span><i style="background:#f47b20"></i>changed since 2024</span><span><i style="background:#ffd60a"></i>new this picture</span></p>') if ev else ''
-    out.append(f'<section class="panel"><h3>From orbit</h3>{tog}<div class="picker fhsat"><button type="button" id="fhplay" class="play" aria-pressed="false">▶ Play</button>{btn}</div><figure class="fhimg{" ev" if ev else ""}"><div class="fhstack"><img id="fhsat" src="{esc(under)}" data-base="{esc(under)}" data-raw="{esc(cur["file"])}" loading="lazy" alt="Satellite picture of I-70 from eastern Idaho Springs to the top of Floyd Hill" width="1800" height="1120">'
+    out.append(f'<section class="panel"><h3>From orbit</h3>{tog}<div class="picker fhsat"><button type="button" id="fhplay" class="play" aria-pressed="false">▶ Play</button><input type="range" id="fhrange" min="0" max="{len(sat)-1}" value="{len(sat)-1}" step="1" aria-label="Satellite picture date"><span class="fhends"><span>{lab(sat[0])}</span><span>{lab(sat[-1])}</span></span>{btn}</div><figure class="fhimg{" ev" if ev else ""}"><div class="fhstack"><img id="fhsat" src="{esc(under)}" data-base="{esc(under)}" data-raw="{esc(cur["file"])}" loading="lazy" alt="Satellite picture of I-70 from eastern Idaho Springs to the top of Floyd Hill" width="1800" height="1120">'
                +(f'<img id="fhchg" src="{esc(f0)}" alt="" width="1800" height="1120">' if ev else '')+f'</div>{leg}<figcaption><span id="fhcap">{esc(cap0)}</span>. Idaho Springs is at the left, the top of Floyd Hill at the lower right. Sentinel-2, European Space Agency.'
                +'</figcaption></figure></section>')
 # ---------- cameras
