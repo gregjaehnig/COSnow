@@ -10254,5 +10254,13 @@
 "kind": "trail",
 "item": "Lowest 4 O'Clock",
 "diff": "g"
+},
+{
+"t": "2026-12-28T15:39:47.824236-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Roughlock",
+"diff": "b"
 }
 ]
