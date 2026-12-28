@@ -7,7 +7,7 @@
 "closed": 0,
 "msg": "",
 "start": "2612280610",
-"last": "2612281440",
+"last": "2612281443",
 "miss": 0
 },
 "OpenTMS-Incident37217747308": {
@@ -18,7 +18,7 @@
 "closed": 0,
 "msg": "",
 "start": "2612281040",
-"last": "2612281440",
+"last": "2612281443",
 "miss": 0
 },
 "OpenTMS-Incident37218057297": {
@@ -39,8 +39,8 @@
 "type": "Disabled Vehicle",
 "closed": 0,
 "msg": "Between Exit 244: US 6 and Exit 248: Beaver Brook/Floyd Hill (Floyd Hill) at Mile Point 245. The right lane is closed due to a stalled vehicle.",
-"start": "2612281440",
-"last": "2612281440",
+"start": "2612281443",
+"last": "2612281443",
 "miss": 0
 }
 }
