@@ -10222,5 +10222,13 @@
 "kind": "trail",
 "item": "Pipeline Route",
 "diff": "b"
+},
+{
+"t": "2026-12-28T09:09:55.339136-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "lift",
+"item": "Iron Horse",
+"diff": null
 }
 ]
