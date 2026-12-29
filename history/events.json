@@ -10662,5 +10662,37 @@
 "kind": "trail",
 "item": "Grahamster's",
 "diff": "k"
+},
+{
+"t": "2026-12-29T12:39:54.609706-07:00",
+"resort": "arapahoebasin",
+"rname": "Arapahoe Basin",
+"kind": "trail",
+"item": "Dragon",
+"diff": "b"
+},
+{
+"t": "2026-12-29T12:39:54.609706-07:00",
+"resort": "arapahoebasin",
+"rname": "Arapahoe Basin",
+"kind": "trail",
+"item": "Falcon",
+"diff": "k"
+},
+{
+"t": "2026-12-29T12:39:54.609706-07:00",
+"resort": "arapahoebasin",
+"rname": "Arapahoe Basin",
+"kind": "trail",
+"item": "Lenawee Parks",
+"diff": "b"
+},
+{
+"t": "2026-12-29T12:39:54.609706-07:00",
+"resort": "arapahoebasin",
+"rname": "Arapahoe Basin",
+"kind": "trail",
+"item": "West Gully",
+"diff": "b"
 }
 ]
