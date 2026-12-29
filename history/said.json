@@ -140,7 +140,7 @@
 "d5f451dd399e": {
 "s": "Stay informed on new terrain availability, based on the current",
 "first": "2026-12-09T13:58-07:00",
-"last": "2026-12-29T05:09-07:00",
+"last": "2026-12-29T05:40-07:00",
 "base": true
 }
 },
@@ -259,16 +259,16 @@
 "last": "2026-12-29T05:09-07:00",
 "base": false,
 "rev": false
+},
+"da6d6b4219f8": {
+"s": "So much new terrain has opened over the holidays, offering plenty of opportunities to explore everything from cruisy green runs to challenging double blacks!",
+"first": "2026-12-29T05:40-07:00",
+"last": "2026-12-29T05:40-07:00",
+"base": false,
+"rev": false
 }
 },
 "aspenmountain": {
-"d073b28512f9": {
-"s": "At Snowmass, the Elk Camp area is now open for skiing and snowboarding.",
-"first": "2026-12-14T06:39-07:00",
-"last": "2026-12-15T05:39-07:00",
-"base": false,
-"rev": false
-},
 "56df5130f4ac": {
 "s": "New terrain continues to open as we have nearly 2,400 acres of skiable terrain across all four mountains!",
 "first": "2026-12-15T06:09-07:00",
