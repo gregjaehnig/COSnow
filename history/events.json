@@ -10598,5 +10598,69 @@
 "kind": "trail",
 "item": "Spaulding Glades",
 "diff": "k"
+},
+{
+"t": "2026-12-29T12:04:29.663459-07:00",
+"resort": "winterpark",
+"rname": "Winter Park",
+"kind": "lift",
+"item": "Challenger",
+"diff": null
+},
+{
+"t": "2026-12-29T12:04:29.663459-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Lights Out",
+"diff": "k"
+},
+{
+"t": "2026-12-29T12:04:29.663459-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Moonlight",
+"diff": "b"
+},
+{
+"t": "2026-12-29T12:04:29.663459-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Geronimo",
+"diff": "k"
+},
+{
+"t": "2026-12-29T12:04:29.663459-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Baby Ruth",
+"diff": "k"
+},
+{
+"t": "2026-12-29T12:04:29.663459-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "B-fore",
+"diff": "k"
+},
+{
+"t": "2026-12-29T12:04:29.663459-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Boxcar",
+"diff": "k"
+},
+{
+"t": "2026-12-29T12:04:29.663459-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Grahamster's",
+"diff": "k"
 }
 ]
