@@ -10414,5 +10414,141 @@
 "kind": "trail",
 "item": "Uneva",
 "diff": "k"
+},
+{
+"t": "2026-12-29T07:40:06.706236-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Dakota Skiway",
+"diff": "g"
+},
+{
+"t": "2026-12-29T07:40:06.706236-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Stirrup",
+"diff": "g"
+},
+{
+"t": "2026-12-29T07:40:06.706236-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Sheephorn",
+"diff": "k"
+},
+{
+"t": "2026-12-29T07:40:06.706236-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Anderson's Alley",
+"diff": "g"
+},
+{
+"t": "2026-12-29T07:40:06.706236-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Bear Paw",
+"diff": "g"
+},
+{
+"t": "2026-12-29T07:40:06.706236-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Bedstraw",
+"diff": "g"
+},
+{
+"t": "2026-12-29T07:40:06.706236-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Charter Skiway",
+"diff": "g"
+},
+{
+"t": "2026-12-29T07:40:06.706236-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Cold Snap",
+"diff": "g"
+},
+{
+"t": "2026-12-29T07:40:06.706236-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Everkrisp",
+"diff": "g"
+},
+{
+"t": "2026-12-29T07:40:06.706236-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Ford's Way",
+"diff": "g"
+},
+{
+"t": "2026-12-29T07:40:06.706236-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Highlands Skiway",
+"diff": "g"
+},
+{
+"t": "2026-12-29T07:40:06.706236-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Homefire",
+"diff": "g"
+},
+{
+"t": "2026-12-29T07:40:06.706236-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Legacy",
+"diff": "g"
+},
+{
+"t": "2026-12-29T07:40:06.706236-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Rhubarb",
+"diff": "g"
+},
+{
+"t": "2026-12-29T07:40:06.706236-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Ridge Rider",
+"diff": "g"
+},
+{
+"t": "2026-12-29T07:40:06.706236-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Ridgepoint",
+"diff": "g"
+},
+{
+"t": "2026-12-29T07:40:06.706236-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Tall Timber",
+"diff": "g"
 }
 ]
