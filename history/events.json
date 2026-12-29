@@ -10342,5 +10342,77 @@
 "kind": "trail",
 "item": "Slalom Slope",
 "diff": "k"
+},
+{
+"t": "2026-12-29T06:49:22.620517-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Quandary",
+"diff": "g"
+},
+{
+"t": "2026-12-29T06:49:22.620517-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Ten Mile",
+"diff": "g"
+},
+{
+"t": "2026-12-29T06:49:22.620517-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Grays",
+"diff": "b"
+},
+{
+"t": "2026-12-29T06:49:22.620517-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Jane's Journey",
+"diff": "b"
+},
+{
+"t": "2026-12-29T06:49:22.620517-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Ptarmigan",
+"diff": "b"
+},
+{
+"t": "2026-12-29T06:49:22.620517-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Red",
+"diff": "b"
+},
+{
+"t": "2026-12-29T06:49:22.620517-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Torreys",
+"diff": "b"
+},
+{
+"t": "2026-12-29T06:49:22.620517-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Wichita",
+"diff": "b"
+},
+{
+"t": "2026-12-29T06:49:22.620517-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Uneva",
+"diff": "k"
 }
 ]
