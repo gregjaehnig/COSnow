@@ -973,7 +973,9 @@
 "Wichita",
 "Uneva",
 "Geronimo",
-"Flying Dutchman"
+"Flying Dutchman",
+"Foxtrot Glades",
+"Foxtrot"
 ]
 },
 "loveland": {
@@ -1439,7 +1441,8 @@
 "Skyline",
 "See Me",
 "Lights Out",
-"Moonlight"
+"Moonlight",
+"Velvet"
 ]
 },
 "vail": {
@@ -1664,7 +1667,11 @@
 "Emperor's Choice - Lower",
 "Emperor's Choice - Upper",
 "Morning Thunder",
-"Wow"
+"Wow",
+"Cascade Way",
+"Cheetah",
+"Simba - Lower",
+"Simba - Middle"
 ]
 },
 "winterpark": {

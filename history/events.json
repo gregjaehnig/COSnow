@@ -10734,5 +10734,61 @@
 "kind": "trail",
 "item": "Ore Bucket",
 "diff": "k"
+},
+{
+"t": "2026-12-30T07:09:56.077580-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Velvet",
+"diff": "b"
+},
+{
+"t": "2026-12-30T07:09:56.077580-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Cascade Way",
+"diff": "b"
+},
+{
+"t": "2026-12-30T07:09:56.077580-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Cheetah",
+"diff": "b"
+},
+{
+"t": "2026-12-30T07:09:56.077580-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Simba - Lower",
+"diff": "b"
+},
+{
+"t": "2026-12-30T07:09:56.077580-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Simba - Middle",
+"diff": "b"
+},
+{
+"t": "2026-12-30T07:09:56.077580-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Foxtrot Glades",
+"diff": "k"
+},
+{
+"t": "2026-12-30T07:09:56.077580-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Foxtrot",
+"diff": "b"
 }
 ]
