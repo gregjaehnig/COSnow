@@ -10838,5 +10838,13 @@
 "kind": "trail",
 "item": "Orcs",
 "diff": "u"
+},
+{
+"t": "2026-12-30T13:09:38.782368-07:00",
+"resort": "beavercreek",
+"rname": "Beaver Creek",
+"kind": "trail",
+"item": "Zoom Room",
+"diff": "p"
 }
 ]
