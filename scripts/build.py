@@ -56,7 +56,9 @@ for key,st in S.items():
         else: o=None
         R.append(dict(apx=bool(r['properties'].get('approx')),name=nm,open=o,d=DIFF.get(r['properties'].get('difficulty'),'u'),raw=r['properties'].get('difficulty'),g=r['geometry'],area=next((t.get('area') for t in (m or []) if t.get('area')),None)))
     lf=collections.defaultdict(list)
-    for l in st['lifts']: lf[base(l['name'],POS|LW)].append(l)
+    for l in st['lifts']:
+        lf[base(l['name'],POS|LW)].append(l)
+        for _al in (ALIAS.get(key) or {}).get(l['name'],[]): lf[base(_al,POS|LW)].append(l)   # resort's spelling -> map's name
     L=[]
     for l in ll:
         nm=l['properties'].get('name') or ''

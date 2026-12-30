@@ -13,7 +13,7 @@ def mp(res,key,name,src):
     L=[];T=[]
     for a in res['MountainAreas']:
         for t in a.get('Trails',[]): T.append(dict(name=t['Name'],open=t['StatusEnglish']=='open',diff=t.get('Difficulty'),area=a['Name']))
-        for l in a.get('Lifts',[]): L.append(dict(name=l['Name'],open=l['StatusEnglish'] in('open','scheduled')))
+        for l in a.get('Lifts',[]): L.append(dict(name=l['Name'],open=l['StatusEnglish'] in('open','scheduled') or l.get('StatusId')==0))   # Winter Park keeps the word 'closed' on lifts running today until late morning; StatusId 0 is the site's 'open today' dot
     add(key,name,res['LastUpdate'],src,L,T)
 try:
     mp(json.load(open(D+'rs/winterpark.json')),'winterpark','Winter Park','https://www.winterparkresort.com/the-mountain/mountain-report#lift-and-trail-status')
