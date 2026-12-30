@@ -348,3 +348,5 @@ first_seen,last_seen,road,dir,mile,type,full_closure,message
 2612290612,2612291540,I-70,west,237.1,MEXL Open,0,
 2612291039,2612291940,I-70,east,237.1,MEXL Open,0,
 2612301040,2612301510,I-70,west,232,Heavy Traffic,0,Between C-470 (near Lakewood) and Exit 203: East Frisco (Silverthorne) from Mile Point 259 to Mile Point 205. Possible travel impacts due to heavy traffic. Comm
+2612300626,2612301552,I-70,west,237.1,MEXL Open,0,
+2612301540,2612301552,I-70,west,257.3,Disabled Vehicle,0,Between Exit 259: Morrison Road and Exit 256: Lookout Mountain (near Golden) at Mile Point 257.3. The left lane is closed due to a stalled vehicle.
