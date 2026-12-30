@@ -23,6 +23,7 @@ python3 scripts/floydtab.py  # Floyd Hill tab
 python3 scripts/roadwatch.py   # comments on an open "Watch I-70 today" issue with new closures, incidents and delays
 python3 scripts/extras.py    # snow stake webcams and I-70 traffic tab
 python3 scripts/histlog.py   # daily logs for later comparison (history/*.csv)
+python3 scripts/forecastgraphic.py # Research: do the forecasts run high or low? one view per season
 python3 scripts/scorecard.py # forecast scorecard for the snow tab
 python3 scripts/photos.py     # save a copy of each openly licensed history photo into photos/
 python3 scripts/historytab.py # resort histories from content/history.json
