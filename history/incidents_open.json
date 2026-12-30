@@ -1,1 +1,13 @@
-{}
+{
+"OpenTMS-Incident37253094988": {
+"road": "I-70",
+"dir": "west",
+"mp": 237.1,
+"type": "MEXL Open",
+"closed": 0,
+"msg": "",
+"start": "2612300626",
+"last": "2612300626",
+"miss": 0
+}
+}
