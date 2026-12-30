@@ -25,6 +25,7 @@ python3 scripts/extras.py    # snow stake webcams and I-70 traffic tab
 python3 scripts/histlog.py   # daily logs for later comparison (history/*.csv)
 python3 scripts/forecastgraphic.py # Research: do the forecasts run high or low? one view per season
 python3 scripts/scorecard.py # forecast scorecard for the snow tab
+python3 scripts/snotel.py || echo "WARN snotel"   # Snowpack tab: this winter against every SNOTEL winter (one small request a day)
 python3 scripts/photos.py     # save a copy of each openly licensed history photo into photos/
 python3 scripts/historytab.py # resort histories from content/history.json
 python3 scripts/page.py      # assemble dist/index.html
@@ -32,3 +33,4 @@ cp site/manifest.webmanifest site/sw.js site/icon-180.png site/icon-192.png site
 echo "Built dist/index.html"
 mkdir -p dist/photos && cp photos/* dist/photos/ 2>/dev/null || true
 cp -r photos/floyd dist/photos/ 2>/dev/null || true   # served with the page; kept once in photos/, not committed twice
+mkdir -p dist/snotel && cp data/snotel/*.json dist/snotel/ 2>/dev/null || true
