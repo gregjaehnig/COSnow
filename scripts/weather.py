@@ -22,7 +22,8 @@ for _w in W.values():
     for _e in _w['hd']:
         if _e.get('lv') in _f and _e.get('s'): _f[_e['lv']].append(_e['s'])
 SMALL=(sum(_f[101])/len(_f[101]) if _f[101] else 2.5); BIG=(sum(_f[102])/len(_f[102]) if _f[102] else 7); BIGMIN=min(_f[102]) if _f[102] else 6
-import os,datetime,zoneinfo
+import os,sys,datetime,zoneinfo
+sys.path.insert(0,'scripts'); import snowfx
 _TODAY=datetime.datetime.now(zoneinfo.ZoneInfo('America/Denver')).date()
 def _models():
     """Latest logged daily snowfall from the free forecasts (Weather Service, GFS, ECMWF): resort -> list of {date: inches}."""
@@ -36,7 +37,7 @@ def _models():
             latest[(c[1],c[2] if cv==4 else '')]=c   # later lines replace earlier ones
         for (k,_),c in latest.items():
             try:
-                d0=datetime.date(2000+int(c[cd][:2]),int(c[cd][2:4]),int(c[cd][4:6])); v=[float(x) for x in c[cv].split()]
+                d0=datetime.date(2000+int(c[cd][:2]),int(c[cd][2:4]),int(c[cd][4:6])); v=[float(x)*(snowfx.K if cv==4 else 1) for x in c[cv].split()]
             except ValueError: continue
             if (_TODAY-datetime.date(2000+int(c[0][:2]),int(c[0][2:4]),int(c[0][4:6]))).days<=2: out.setdefault(k,[]).append({d0+datetime.timedelta(days=i):x for i,x in enumerate(v)})
     return out
@@ -97,6 +98,16 @@ def perday(w,k=None):
     return E,L,Hh
 EST={k:perday(w,k) for k,w in W.items()}
 json.dump({k:dict(first=str(_date(W[k]['fd'][0]['l'])) if W[k]['fd'] else None,est=e[0],lo=e[1],hi=e[2]) for k,e in EST.items()},open('data/est.json','w'))   # logged each morning by histlog.py
+def blend(w,k):
+    """What the snow tab shows for each day ahead: the average of OpenSnow's totals split by day, the Weather Service, GFS and
+    ECMWF, with the lowest and highest of them as the range. It misses by about a third less than the split alone did."""
+    E=[];L=[];Hh=[]; sp=EST[k][0]; ms=MODELS.get(k) or []
+    for i,e in enumerate(w['fd'][:15]):
+        d=_date(e['l']); v=[sp[i] if i<len(sp) else 0]+[m[d] for m in ms if d in m]; a=sum(v)/len(v)
+        E.append(float(int(a+.5)) if a>=.75 else (.3 if a>=.25 else 0.0)); L.append(float(int(min(v)))); Hh.append(float(-(-max(v)//1)))
+    return E,L,Hh
+SHOW={k:blend(w,k) for k,w in W.items()}
+json.dump({k:e[0] for k,e in SHOW.items()},open('data/show.json','w'))   # best.py ranks on the same inches the snow tab shows
 # What this page forecast on the morning before each report: (resort, day the snow was to fall) -> (estimate, low, high),
 # taken from the forecast issued that same morning.
 PRED={}
@@ -106,13 +117,16 @@ if os.path.exists('history/forecast_est.csv'):
         if len(c)<6 or not c[0].isdigit() or c[0]!=c[2]: continue   # only when the forecast starts on its issue day
         try: PRED[(c[1],datetime.date(2000+int(c[0][:2]),int(c[0][2:4]),int(c[0][4:6])))]=tuple(float(x.split()[0]) for x in c[3:6])
         except (ValueError,IndexError): pass
-MD=max([MD]+[v for e in EST.values() for v in e[0]])   # one inch scale for past and forecast bars
+for (_iss,_k),_s in snowfx.logged().items():   # from the switch on, the average is what the page forecast
+    _a=snowfx.average(_s,_iss) if _iss>=snowfx.AVERAGE_SINCE else None
+    if _a: PRED[(_k,_iss)]=(float(int(_a[0]+.5)),float(int(_a[1])),float(-(-_a[2]//1)))
+MD=max([MD]+[v for e in SHOW.values() for v in e[0]])   # one inch scale for past and forecast bars
 rows=[]
 for k,w in sorted(W.items(),key=lambda kv:-((kv[1]['fs'][0]['s'] if kv[1]['fs'] else 0) or 0)):
     ps=P.get(k,'other'); rr=w.get('rr') or {}; now=w['now']; hd=w['hd'][-15:]; fd=w['fd'][:15]
     s=[f'<svg viewBox="0 0 {WIDTH} 162" width="{WIDTH}" data-win="{XF+5*CW-(XH+10*CW)+8}" class="tl" role="img" aria-label="{esc(w["name"])}: daily snowfall for the past 15 days and the daily outlook for the next 15">']
     s.append(f'<path class="ax" d="M{XH},{BASE} H{XC-6} M{XF},{BASE} H{WIDTH-6}"/>')
-    ht=['Prev 11–15 days','Prev 6–10 days','Prev 1–5 days']; ft=['Next 1–5 days','Next 6–10 days','Next 11–15 days']
+    ht=['Prev 11–15 days','Prev 6–10 days','Prev 1–5 days']; ft=['OpenSnow 1–5 days','OpenSnow 6–10','OpenSnow 11–15']
     for i,e in enumerate(w['hs'][:3]): s.append(bracket(XH+i*5*CW,XH+(i+1)*5*CW,ht[i],f'{n(e["s"])}″'))
     for i,e in enumerate(w['fs'][:3]): s.append(bracket(XF+i*5*CW,XF+(i+1)*5*CW,ft[i],f'{n(e["s"])}″ ({n(e["lo"])}–{n(e["hi"])})'))
     for i,e in enumerate(hd):
@@ -133,23 +147,22 @@ for k,w in sorted(W.items(),key=lambda kv:-((kv[1]['fs'][0]['s'] if kv[1]['fs'] 
     s.append(f'<text class="cs" x="{XC+CEN/2}" y="106">Base {n(round(last["d"]) if last.get("d") is not None else None)}″</text>')
     for yy,t in ((134,'High'),(145,'Low'),(156,'Precip chance')): s.append(f'<text class="rl" x="{XC+CEN-8}" y="{yy}">{t} ›</text>')
     s.append(f'<text class="rl lft" x="{XC+8}" y="134">‹ Forecast</text>')
-    est,elo,ehi=EST[k]
+    est,elo,ehi=SHOW[k]
     for i,e in enumerate(fd):
         cx=XF+i*CW+CW/2; lv=e.get('lv') or 0; v=est[i] if i<len(est) else 0
-        if lv>=101:
-            h=max(H*min(v,MD)/MD,5) if v>0 else (40 if lv>=102 else 17)
-            s.append(bar(cx-BW/2,BASE-h,BW,h,('big' if lv>=102 else 'sn')+' fc'))
+        if v>0:
+            h=max(H*min(v,MD)/MD,5) if v>=1 else 3
+            s.append(bar(cx-BW/2,BASE-h,BW,h,('big' if v>=BIGMIN else 'sn')+' fc'))
             top=BASE-h
-            if v>0 and ehi[i]>elo[i]:   # error bar: low to high
+            if v>=1 and ehi[i]>elo[i]:   # error bar: low to high
                 y0=BASE-H*min(elo[i],MD)/MD; y1=BASE-H*min(ehi[i],MD)/MD; top=min(top,y1)
                 s.append(f'<path class="eb" d="M{cx},{y0:.0f} V{y1:.0f} M{cx-4},{y0:.0f} h8'+(f' M{cx-4},{y1:.0f} h8' if ehi[i]<=MD else '')+'"/>')   # no cap where the range runs off the top
-            if v>0: s.append(f'<text class="v" x="{cx}" y="{top-3:.0f}">~{n(v)}″</text>')
+            if v>=1: s.append(f'<text class="v" x="{cx}" y="{top-3:.0f}">~{n(v)}″</text>')
         else: s.append(f'<path class="zero" d="M{cx-BW/2},{BASE-1.5} h{BW}"/>')
         s.append(daylab(cx,e['l']))
         pop=e.get('pop')
         s.append(f'<text class="tx" x="{cx}" y="134">{deg(e.get("tmax"))}</text><text class="tn" x="{cx}" y="145">{deg(e.get("tmin"))}</text><text class="tn" x="{cx}" y="156">{("%d%%"%round(pop*100)) if pop is not None else "–"}</text>')
-        flag={0:'no snow flagged',101:'snow',102:'bigger snow day'}.get(lv,'snow')
-        if lv>=101 and v>0: flag+=f', about {n(v)}″'+(f', likely {n(elo[i])} to {n(ehi[i])}″' if ehi[i]>elo[i] else '')
+        flag=(f'about {n(v)}″'+(f', forecasts from {n(elo[i])} to {n(ehi[i])}″' if ehi[i]>elo[i] else '')) if v>=1 else ('little or no snow'+(f', though one forecast has {n(ehi[i])}″' if ehi[i]>=2 else ''))
         tip=f'{e["l"]}: {flag}; {e.get("cond") or "–"}, high {deg(e.get("tmax"))}, low {deg(e.get("tmin"))}; precip {("%d%%"%round(pop*100)) if pop is not None else "–"}, wind to {n(round(e["wind"]) if e.get("wind") is not None else None)} mph'
         s.append(f'<rect class="hit" x="{cx-CW/2}" y="{TOP-8}" width="{CW}" height="126" data-tip="{esc(tip)}"/>')
     s.append('</svg>')

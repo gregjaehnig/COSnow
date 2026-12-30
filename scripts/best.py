@@ -28,15 +28,18 @@ def mix(k):
     tot=sum(v.values()); by={}
     for d,x in v.items(): by[GR[d]]=by.get(GR[d],0)+x
     return dict(ft=tot,wft=sum(x*WT[d] for d,x in v.items()),by=by)
-def est(w):
-    """OpenSnow's public page gives inches per 5-day block and a snow flag per day; spread each block over its flagged days."""
+try: SHOWN=json.load(open('data/show.json'))   # the snow tab's inches per day: the average of four forecasts (weather.py)
+except Exception: SHOWN={}
+def est(w,k=None):
+    """Inches for each day ahead, as on the snow tab. Without them: OpenSnow's 5-day totals spread over the days it flags."""
+    if len(SHOWN.get(k) or [])>1: return SHOWN[k]
     out=[]
     for j,blk in enumerate(w['fs'][:3]):
         ds=w['fd'][5*j:5*j+5]; wt=[3 if (d.get('lv') or 0)>=102 else 1 if (d.get('lv') or 0)>=101 else 0 for d in ds]; tot=sum(wt)
         out+=[(blk.get('s') or 0)*x/tot if tot else 0 for x in wt]
     return out
 def score(k,w,i):
-    rr=w.get('rr') or {}; fd=w['fd']; e=est(w); h=[x.get('s') or 0 for x in w['hd']]; d=fd[i]
+    rr=w.get('rr') or {}; fd=w['fd']; e=est(w,k); h=[x.get('s') or 0 for x in w['hd']]; d=fd[i]
     # snow already on the ground when lifts open: the prior 24 hours count in full, older days fade
     past=h[::-1]+[0,0] if i==0 else [e[0]]+h[::-1]
     fresh=past[0]+.5*past[1]+.25*past[2]; during=e[i]

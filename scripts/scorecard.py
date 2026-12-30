@@ -5,7 +5,8 @@ history/snow.csv (reported snow); writes data/scorecard.html.
 
 A resort's report for a day is mostly the snow that fell in the 24 hours up to that morning, so snow forecast to fall on
 day D is compared with the report dated D+1 (SHIFT)."""
-import os,html,datetime,zoneinfo
+import os,sys,html,datetime,zoneinfo
+sys.path.insert(0,'scripts'); import snowfx
 SHIFT=1
 TZ=zoneinfo.ZoneInfo('America/Denver'); TODAY=datetime.datetime.now(TZ).date(); esc=html.escape
 H=os.environ.get('HISTORY_DIR','history')
@@ -37,6 +38,7 @@ daily=[('NWS',r[1],r[2],r[3]) for r in rows('forecast_nws.csv') if len(r)>3]+[(r
 for src,k,d0,vals in daily:
     try: d0=dt(d0); vals=[float(x) for x in vals.split()]
     except Exception: continue
+    if src in ('GFS','ECMWF'): vals=[v*snowfx.K for v in vals]   # the models' water at a Colorado snow ratio, see snowfx.py
     for n,f in enumerate(vals):
         m=measured(k,d0+day*n,1)
         if m is not None: B.setdefault((src,lead(n)),[]).append((k,f,m,None))

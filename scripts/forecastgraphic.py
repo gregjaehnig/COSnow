@@ -3,7 +3,8 @@ one view per ski season (September to August), so it keeps growing through this 
 
 Reads the same logs as scorecard.py and compares snow forecast to fall on day D with the report dated D+1
 (a resort's morning report covers the 24 hours before it). Writes data/forecast_graphic.html."""
-import os,html,json,datetime,zoneinfo,collections
+import os,sys,html,json,datetime,zoneinfo,collections
+sys.path.insert(0,'scripts'); import snowfx
 TZ=zoneinfo.ZoneInfo('America/Denver'); TODAY=datetime.datetime.now(TZ).date(); esc=html.escape
 H=os.environ.get('HISTORY_DIR','history'); SHIFT=1; day=datetime.timedelta(days=1)
 def rows(f):
@@ -16,8 +17,8 @@ for r in rows('snow.csv'):
     try:
         if len(r)>2 and r[2]!='': M[(r[1],dt(r[0]))]=float(r[2])
     except ValueError: pass
-SRC=[('NWS','Weather Service'),('GFS','GFS model'),('ECMWF','ECMWF model'),('EST','This page'),('OpenSnow','OpenSnow')]
-NOTE={'EST':'OpenSnow, split by day','OpenSnow':'5-day totals','GFS':'American model','ECMWF':'European model'}
+SRC=[('PAGE','This page'),('NWS','Weather Service'),('GFS','GFS model'),('ECMWF','ECMWF model'),('EST','OpenSnow by day'),('OpenSnow','OpenSnow')]
+NOTE={'PAGE':'average of the next four','EST':'5-day totals, split up','OpenSnow':'5-day totals','GFS':'American model','ECMWF':'European model'}
 P=collections.defaultdict(list)   # (source, lead in days) -> [(resort, target day, forecast, reported)]
 def add(src,k,d0,vals):
     for n,f in enumerate(vals):
@@ -27,11 +28,16 @@ for r in rows('forecast_nws.csv'):
     try: add('NWS',r[1],dt(r[2]),[float(x) for x in r[3].split()])
     except Exception: pass
 for r in rows('forecast_om.csv'):
-    try: add(r[2],r[1],dt(r[3]),[float(x) for x in r[4].split()])
+    try: add(r[2],r[1],dt(r[3]),[float(x)*snowfx.K for x in r[4].split()])
     except Exception: pass
 for r in rows('forecast_est.csv'):
     try: add('EST',r[1],dt(r[2]),[float(x) for x in r[3].split()])
     except Exception: pass
+for (iss,k),src in snowfx.logged(H).items():   # the page's average, worked out from the same logs
+    if len(src)<3: continue
+    for n in range(16):
+        m=M.get((k,iss+day*(n+SHIFT))); a=snowfx.average(src,iss+day*n)
+        if a and m is not None and iss+day*(n+SHIFT)<TODAY: P[('PAGE',n)].append((k,iss+day*n,a[0],m))
 OS=collections.defaultdict(list)   # OpenSnow 5-day blocks: (block 0,1,2) -> [(resort, first day, forecast, reported)]
 for r in rows('forecast.csv'):
     try: k,d0=r[1],dt(r[2])
@@ -71,7 +77,7 @@ def view(y):
         tip=f'{n}: forecast {sf:.0f}″, reported {sm:.0f}″ over {cnt} resort-{"weeks" if s=="OpenSnow" else "days"}'+(f'; typical miss {miss:.1f}″ on snowy days' if miss else '')
         rowsH.append(f'<div class="fgr" data-tip="{esc(tip)}"><div class="fgn"><b>{esc(n)}</b>{f"<small>{esc(NOTE[s])}</small>" if s in NOTE else ""}</div>{bar(b)}<div class="fgw"><b class="{"" if b is None else ("fhi" if b>0 else "flo")}">{esc(word(b))}</b>{f"<small>±{miss:.1f}″<span class=lg> typical</span> miss</small>" if miss is not None and b is not None else "<small>too little snow yet</small>" if b is None else ""}</div></div>')
     out.append('<div class="fgh"><div class="fgk"><span><span class="lg">← promised less than fell</span><span class="sh">← less</span></span><span><span class="lg">promised more →</span><span class="sh">more →</span></span></div>'+''.join(rowsH)+'</div>')
-    out.append('<p class="fgs">Forecasts for the next 1 to 3 days (OpenSnow: the next 5), every resort, compared with the snow each resort then reported.</p>')
+    out.append('<p class="fgs">Forecasts for the next 1 to 3 days (OpenSnow: the next 5), every resort, compared with the snow each resort then reported. The two models give water; it is turned into snow at 13.6 to 1, the ratio the Weather Service uses here and the SNOTEL stations confirm. This page has shown the average since December 31, 2026; earlier days are worked out from the same saved forecasts.</p>')
     # 2. by lead time: small multiples, one per daily forecaster
     W,Hh,L,R,T,B=300,120,34,8,10,22; sc=.8
     yv=lambda b:T+(Hh-T-B)/2*(1-max(-sc,min(sc,b))/sc)
