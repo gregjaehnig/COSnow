@@ -10814,5 +10814,29 @@
 "kind": "trail",
 "item": "Eflin's Way",
 "diff": "k"
+},
+{
+"t": "2026-12-30T12:09:56.877617-07:00",
+"resort": "monarch",
+"rname": "Monarch",
+"kind": "trail",
+"item": "Mirkwood Bowl",
+"diff": "u"
+},
+{
+"t": "2026-12-30T12:09:56.877617-07:00",
+"resort": "monarch",
+"rname": "Monarch",
+"kind": "trail",
+"item": "Mirkwood Trees",
+"diff": "u"
+},
+{
+"t": "2026-12-30T12:09:56.877617-07:00",
+"resort": "monarch",
+"rname": "Monarch",
+"kind": "trail",
+"item": "Orcs",
+"diff": "u"
 }
 ]
