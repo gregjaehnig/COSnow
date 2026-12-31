@@ -7,19 +7,8 @@
 "closed": 0,
 "msg": "",
 "start": "2612301010",
-"last": "2612301840",
+"last": "2612301909",
 "miss": 0
-},
-"OpenTMS-Incident37261367318": {
-"road": "I-70",
-"dir": "east",
-"mp": 213.5,
-"type": "Continuous Flow Metering",
-"closed": 0,
-"msg": "Between CO 9 and Exit 216: US 6; Loveland Pass (6 miles east of the Dillon area) at Mile Point 213.5. Traffic metering is in effect.",
-"start": "2612301639",
-"last": "2612301818",
-"miss": 1
 },
 "OpenTMS-Incident37262848255": {
 "road": "I-70",
@@ -29,7 +18,7 @@
 "closed": 0,
 "msg": "Between Exit 234: Downieville (Downieville-Lawson-Dumont) and Exit 203: East Frisco (Silverthorne) from Mile Point 234 to Mile Point 205. Road maintenance opera",
 "start": "2612301818",
-"last": "2612301840",
+"last": "2612301909",
 "miss": 0
 }
 }
