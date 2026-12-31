@@ -18,8 +18,8 @@ SCI=load('content/ratio_science.json',{}); FL=load('data/fluff.json',{}); W=load
 ST=dict(winterpark=335,steamboat=709,arapahoebasin=505,keystone=505,loveland=602,vail=842,beavercreek=1040,copper=415,breckenridge=415,skicooper=485,eldora=564,
         crestedbutte=380,powderhorn=622,monarch=701,wolfcreekcolorado=874,purgatory=387)   # resorts with a station within six miles
 U=snowfx.RATIO
-def word(r): return 'dense' if r<11 else 'light' if r>=15 else 'average'
-cls=lambda r:'d' if r<11 else 'l' if r>=15 else 'm'
+def word(r): r=round(r); return 'dense' if r<11 else 'light' if r>=15 else 'average'
+cls=lambda r:{'dense':'d','light':'l','average':'m'}[word(r)]
 # ---------- storms: forecast ratio against measured
 M={}
 for l in open(f'{H}/snow.csv'):

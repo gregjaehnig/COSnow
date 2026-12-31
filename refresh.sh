@@ -36,4 +36,5 @@ cp site/manifest.webmanifest site/sw.js site/icon-180.png site/icon-192.png site
 echo "Built dist/index.html"
 mkdir -p dist/photos && cp photos/* dist/photos/ 2>/dev/null || true
 cp -r photos/floyd dist/photos/ 2>/dev/null || true   # served with the page; kept once in photos/, not committed twice
+cp history/timeheight.json dist/timeheight.json 2>/dev/null || true
 mkdir -p dist/snotel && cp data/snotel/*.json dist/snotel/ 2>/dev/null || true
