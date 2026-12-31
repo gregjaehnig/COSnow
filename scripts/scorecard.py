@@ -34,11 +34,11 @@ for r in rows('forecast.csv'):
         m=measured(k,d0+day*5*j,5)
         if m is not None: B.setdefault(('OpenSnow',lab),[]).append((k,f,m,lo-.5<=m<=hi+.5))
 def lead(n): return LEADS[n] if n<=3 else LEADS[4] if n<=5 else LEADS[5] if n<=7 else LEADS[6] if n<=10 else LEADS[7]
-daily=[('NWS',r[1],r[2],r[3]) for r in rows('forecast_nws.csv') if len(r)>3]+[(r[2],r[1],r[3],r[4]) for r in rows('forecast_om.csv') if len(r)>4]
-for src,k,d0,vals in daily:
-    try: d0=dt(d0); vals=[float(x) for x in vals.split()]
+daily=[('NWS',r[1],r[2],r[3],r[0]) for r in rows('forecast_nws.csv') if len(r)>3]+[(r[2],r[1],r[3],r[4],r[0]) for r in rows('forecast_om.csv') if len(r)>4]
+for src,k,d0,vals,iss in daily:
+    try: d0=dt(d0); iss=dt(iss); vals=[float(x) for x in vals.split()]
     except Exception: continue
-    if src in ('GFS','ECMWF'): vals=[v*snowfx.K for v in vals]   # the models' water at a Colorado snow ratio, see snowfx.py
+    if src in ('GFS','ECMWF'): vals=snowfx.models_snow(iss,k,d0,vals,H)   # the models' water at that day's snow ratio, see snowfx.py
     for n,f in enumerate(vals):
         m=measured(k,d0+day*n,1)
         if m is not None: B.setdefault((src,lead(n)),[]).append((k,f,m,None))

@@ -37,7 +37,8 @@ def _models():
             latest[(c[1],c[2] if cv==4 else '')]=c   # later lines replace earlier ones
         for (k,_),c in latest.items():
             try:
-                d0=datetime.date(2000+int(c[cd][:2]),int(c[cd][2:4]),int(c[cd][4:6])); v=[float(x)*(snowfx.K if cv==4 else 1) for x in c[cv].split()]
+                d0=datetime.date(2000+int(c[cd][:2]),int(c[cd][2:4]),int(c[cd][4:6])); v=[float(x) for x in c[cv].split()]
+                if cv==4: v=snowfx.models_snow(snowfx.dt(c[0]),k,d0,v)
             except ValueError: continue
             if (_TODAY-datetime.date(2000+int(c[0][:2]),int(c[0][2:4]),int(c[0][4:6]))).days<=2: out.setdefault(k,[]).append({d0+datetime.timedelta(days=i):x for i,x in enumerate(v)})
     return out
@@ -107,6 +108,9 @@ def blend(w,k):
         E.append(float(int(a+.5)) if a>=.75 else (.3 if a>=.25 else 0.0)); L.append(float(int(min(v)))); Hh.append(float(-(-max(v)//1)))
     return E,L,Hh
 SHOW={k:blend(w,k) for k,w in W.items()}
+FLUFF={}   # each resort's snow ratio by day, from this morning's or the last logged set
+for (_i,_k),_q in sorted(snowfx.ratios().items()):
+    if (_TODAY-_i).days<=2: FLUFF[_k]=_q
 json.dump({k:e[0] for k,e in SHOW.items()},open('data/show.json','w'))   # best.py ranks on the same inches the snow tab shows
 # What this page forecast on the morning before each report: (resort, day the snow was to fall) -> (estimate, low, high),
 # taken from the forecast issued that same morning.
@@ -163,6 +167,8 @@ for k,w in sorted(W.items(),key=lambda kv:-((kv[1]['fs'][0]['s'] if kv[1]['fs'] 
         pop=e.get('pop')
         s.append(f'<text class="tx" x="{cx}" y="134">{deg(e.get("tmax"))}</text><text class="tn" x="{cx}" y="145">{deg(e.get("tmin"))}</text><text class="tn" x="{cx}" y="156">{("%d%%"%round(pop*100)) if pop is not None else "–"}</text>')
         flag=(f'about {n(v)}″'+(f', forecasts from {n(elo[i])} to {n(ehi[i])}″' if ehi[i]>elo[i] else '')) if v>=1 else ('little or no snow'+(f', though one forecast has {n(ehi[i])}″' if ehi[i]>=2 else ''))
+        q=FLUFF.get(k,{}).get(_date(e['l']))
+        if v>=1 and q: flag+=f', {"light and fluffy" if q>=15 else "dense" if q<11 else "average weight"} ({q:.0f}:1)'
         tip=f'{e["l"]}: {flag}; {e.get("cond") or "–"}, high {deg(e.get("tmax"))}, low {deg(e.get("tmin"))}; precip {("%d%%"%round(pop*100)) if pop is not None else "–"}, wind to {n(round(e["wind"]) if e.get("wind") is not None else None)} mph'
         s.append(f'<rect class="hit" x="{cx-CW/2}" y="{TOP-8}" width="{CW}" height="126" data-tip="{esc(tip)}"/>')
     s.append('</svg>')
