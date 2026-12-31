@@ -1,5 +1,5 @@
 """Research tab: how snow crystals form (the Nakaya diagram), what happens to snow once it lands (rounding, faceting,
-depth hoar), surface hoar, and why Colorado snow is light. Live sections use this morning's forecast and snow
+depth hoar), surface hoar, and how slab avalanches release. The snow ratio section is ratio.py. Live sections use this morning's forecast and snow
 reports (data/weather.json). The diagrams and crystals are drawn in the browser (scripts/strip.html, research part).
 Writes data/research.html."""
 import json,html,datetime,zoneinfo
@@ -36,9 +36,6 @@ for k,w in rows:
     if all(x is None for x in v): continue
     cells=''.join('<td class="hd">–</td>' if x is None else f'<td class="hd"><i class="h{x}" title="{["Unlikely","Possible","Likely"][x]}: night cloud {d.get("ncloud",0)*100:.0f}%, wind {d.get("nwind",0):.0f} mph, humidity {d.get("nrh",0)*100:.0f}%"></i></td>' for x,d in zip(v,w['fd'][:5]))
     ht+=f'<tr data-pass="{P.get(k,"other")}"><th scope="row">{esc(w["name"])}</th>{cells}</tr>'
-# ---------- how light is the next snow
-slr=sorted(((w['name'],k,(w.get('fd') or [{}])[0].get('slr')) for k,w in W.items() if (w.get('fd') or [{}])[0].get('slr')),key=lambda r:-r[2])
-st=''.join(f'<tr data-pass="{P.get(k,"other")}"><th scope="row">{esc(n)}</th><td class="num"><b>{s:.0f}:1</b></td><td class="sb"><span class="strk"><i style="width:{min(100,100*s/25):.1f}%"></i></span></td><td class="num">{100/s:.0f}% water</td></tr>' for n,k,s in slr)
 # ---------- illustrations drawn here (static)
 STARS=''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#fff" opacity="{o}"/>' for x,y,r,o in ((40,30,1.4,.9),(95,62,1,.7),(150,24,1.6,.9),(210,48,1,.6),(270,18,1.2,.8),(330,58,1.5,.9),(392,30,1,.7),(450,52,1.3,.8),(520,22,1,.6),(565,64,1.4,.9),(120,96,.9,.5),(480,98,.9,.5)))
 def feather(x,y,s=1.0):
@@ -63,22 +60,28 @@ HOAR_BURIED=('<svg class="rsv" viewBox="0 0 600 250" role="img" aria-label="Week
   + '<text x="300" y="160" fill="#b3261e" font-size="19" font-weight="700" text-anchor="middle">Buried surface hoar</text>'
   + '<path d="M330,30 L318,122" stroke="#b3261e" stroke-width="2.5" stroke-dasharray="5 4"/><g stroke="#b3261e" stroke-width="3" fill="none" stroke-linecap="round"><path d="M380,76 H520"/><path d="M506,66 L522,76 L506,86"/></g>'
   + '<text x="350" y="62" fill="#b3261e" font-size="19" font-weight="700">The slab slides on it</text><text x="300" y="22" fill="#1d3557" font-size="18" font-weight="700" text-anchor="middle">Weeks later</text></svg>')
-PIONEERS=[('1611','Johannes Kepler','asks in a New Year essay why every snowflake has six sides. He guesses, correctly, that it comes from how the smallest pieces pack together.'),
-          ('1885','Wilson Bentley','a Vermont farmer, takes the first photograph of a single snow crystal through a microscope. He photographs thousands more over 46 winters.'),
-          ('1936','Ukichiro Nakaya','grows the first snow crystal in a laboratory, on a rabbit hair in a cold room at Hokkaido University, then maps which shape grows at which temperature and humidity.'),
-          ('1954','Nakaya','publishes <i>Snow Crystals: Natural and Artificial</i>. He called snow crystals letters sent from heaven: read the shape and you know the air it fell through.'),
-          ('2000s','Kenneth Libbrecht','at Caltech refines Nakaya\'s chart with precise lab growth and explains why the shape flips between plates and columns.'),
-          ('2009','Snow scientists','agree an international classification of snow on the ground, including rounds, facets, depth hoar and surface hoar, the grain types avalanche forecasters report.')]
-PT=''.join(f'<li><b>{y}</b><span><strong>{esc(n)}</strong> {t}</span></li>' for y,n,t in PIONEERS)
+def slab(n):
+    """Three frames of a slab release: skier loads it, the weak layer collapses and the crack runs, the slab breaks away."""
+    run=[0,150,420][n]; g=['<g transform="rotate(14 300 130)">','<rect x="-60" y="150" width="760" height="260" style="fill:#b8cde3"/>']
+    d=7 if n else 0
+    if n==2: g.append('<path d="M150,78 H720 V141 H150z" transform="translate(46,7)" style="fill:#fff" stroke="#3d6fa8" stroke-width="2"/><path d="M-60,78 H146 V141 H-60z" style="fill:#fff" stroke="#3d6fa8" stroke-width="2"/>')
+    else: g.append('<path d="M-60,78 H720 V141 H-60z" style="fill:#fff" stroke="#3d6fa8" stroke-width="2"/>')
+    for x in range(-50,700,14):
+        broken=n and abs(x-300)<run/2+ (400 if n==2 else 0)
+        g.append(f'<path d="M{x},149 L{x+8},149" stroke="#b3261e" stroke-width="3"/>' if broken else f'<path d="M{x},150 L{x+4},141 L{x+8},150" fill="none" stroke="#3d6fa8" stroke-width="2"/>')
+    if n==1: g.append('<g stroke="#b3261e" stroke-width="4" fill="none" stroke-linecap="round"><path d="M385,170 H450 M436,160 L450,170 L436,180"/><path d="M215,170 H150 M164,160 L150,170 L164,180"/></g>')
+    if n==2: g.append('<g stroke="#b3261e" stroke-width="4" fill="none" stroke-linecap="round"><path d="M330,108 H440 M424,96 L440,108 L424,120"/></g>')
+    if n<2: g.append('<g style="fill:#1d3557"><circle cx="300" cy="38" r="8"/><path style="fill:#1d3557" d="M293,47 h14 v26 h-14z"/><path style="fill:#1d3557" d="M272,73 h56 v5 h-56z"/></g>')
+    return f'<svg viewBox="0 0 600 270" aria-hidden="true"><rect width="600" height="270" fill="#dbe7f3"/>{"".join(g)}</g></svg>'
+SLAB=''.join(f'<figure>{slab(i)}<figcaption><b>{t}</b>{c}</figcaption></figure>' for i,(t,c) in enumerate((('1. Load','A slab sits on a thin, weak layer: buried surface hoar, facets or depth hoar. New snow, wind or a skier adds weight.'),('2. Collapse','The weak layer gives way like a row of tiny pillars. The slab drops a hair, often with a "whumpf", and bends, which breaks the next pillars along.'),('3. Release','If the slope is steep enough, usually above 30 degrees, the slab slides. The crack may already have run the width of the bowl.'))))
 updated=datetime.datetime.fromisoformat(max(w['updated'] for w in W.values() if w.get('updated')).replace('Z','+00:00')).astimezone(zoneinfo.ZoneInfo('America/Denver'))
 out=f'''<div class="view" id="view-research" hidden><div><h3>Research: how snow is made</h3><p class="mnote">Move across the chart to grow a crystal. Live sections use this morning's forecast.</p></div>
+<!--FORECASTS-->
+<!--RATIO-->
 <section class="panel rs-nk"><h3>The Nakaya diagram</h3><p class="rsl">In the 1930s the physicist <b>Ukichiro Nakaya</b> grew snow crystals in a cold room and found that their shape is set by two things: the <b>temperature</b> decides plate or column, and the <b>humidity</b> decides how elaborate it gets. Move across the chart.</p>
 <div class="nkwrap"><div class="nkplot" id="nk"></div><div class="nkcard"><svg id="nkflake" viewBox="-110 -110 220 220" aria-hidden="true"></svg><h4 id="nkname"></h4><p id="nkt" class="nkt"></p><p id="nkd"></p></div></div>
 <div class="rsbtns" id="nkpre"><button type="button" data-t="-15" data-s="0.21">Colorado powder day</button><button type="button" data-t="-2" data-s="0.08">Spring storm</button><button type="button" data-t="-5" data-s="0.2">Wet and mild</button><button type="button" data-t="-26" data-s="0.06">Arctic cold</button></div></section>
 <section class="panel"><h3>Read the flake</h3><p class="rsl">Nakaya said you can read the air a snowflake fell through from its shape. Try it.</p><div class="qz"><svg id="qzflake" viewBox="-110 -110 220 220" aria-hidden="true"></svg><div><p id="qzq" class="qzq">What temperature did this crystal grow at?</p><div class="rsbtns" id="qzo"></div><p id="qzr" class="qzr" aria-live="polite"></p><button type="button" class="btn" id="qzn">Another one</button></div></div></section>
-<section class="panel"><h3>Why Colorado powder is so light</h3><p class="rsl">The lacy star crystals that grow near 5°F (−15°C) are mostly air. They stack loosely, so the same water makes a much deeper, lighter snow. Forecasters call this the snow-to-liquid ratio: an inch of water makes 8 to 10 inches of wet coastal snow, but often 15 to 20 inches in Colorado.</p>
-<div class="slrv" aria-hidden="true"><div><i style="--h:30%"></i><span>Sierra cement<br>8:1</span></div><div><i style="--h:45%"></i><span>Typical<br>12:1</span></div><div><i style="--h:70%" class="co"></i><span>Colorado powder<br>18:1</span></div><div><i style="--h:4%" class="w"></i><span>1 inch<br>of water</span></div></div>
-{('<details class="fold"><summary><h4 class="rsh">Today\'s forecast ratio by resort</h4></summary><div class="tw"><table class="rst"><thead><tr><th>Resort</th><th class="num">Ratio</th><th></th><th class="num">Density</th></tr></thead><tbody>'+st+'</tbody></table></div></details>') if st else ''}</section>
 <section class="panel"><h3>Once it lands: rounding or faceting</h3><p class="rsl">Snow on the ground keeps changing. The ground stays near 32°F (0°C) while the surface follows the air, so water vapor flows through the pack from warm to cold. When that temperature change is gentle, grains round off and bond into a strong pack. When it is steep, more than about <b>10°C per metre</b> (5.5°F per foot), vapor builds sharp-edged <b>facets</b>, and near the ground, cup-shaped <b>depth hoar</b>. Both are weak and slow to heal. Shallow snow under cold, clear nights is the classic recipe, which is why early-season Colorado is famous for it.</p>
 <div class="mmwrap"><div class="mmctl"><label>Air at the surface <b id="mmTv"></b><input type="range" id="mmT" min="-20" max="32" value="5"></label><label>Snow depth <b id="mmDv"></b><input type="range" id="mmD" min="6" max="120" value="24"></label><p class="mmg"><span id="mmG"></span></p><p id="mmR" class="mmr"></p></div><svg id="mm" viewBox="0 0 300 330" role="img" aria-label="Snowpack temperature gradient simulator"></svg></div>
 <div class="grains"><figure><svg data-grain="round" viewBox="-60 -60 120 120"></svg><figcaption><b>Rounds</b>Gentle gradient. Grains shrink, round and bond. Strong.</figcaption></figure><figure><svg data-grain="facet" viewBox="-60 -60 120 120"></svg><figcaption><b>Facets</b>Steep gradient. Flat faces and sharp edges, poor bonds. Weak.</figcaption></figure><figure><svg data-grain="depth" viewBox="-60 -60 120 120"></svg><figcaption><b>Depth hoar</b>Weeks of steep gradient near the ground. Large hollow cups. Very weak and long-lasting.</figcaption></figure></div>
@@ -88,9 +91,11 @@ out=f'''<div class="view" id="view-research" hidden><div><h3>Research: how snow 
 <p class="rsl"><b>Recipe:</b> clear sky, light wind (a breeze helps by bringing fresh moist air, a strong wind mixes it away), humid air, and a long cold night.</p>
 {('<h4 class="rsh">Surface hoar nights ahead</h4><p class="mnote">A rough read of the forecast: night cloud, wind and humidity. Not an avalanche forecast.</p><div class="tw"><table class="rst hoar"><thead><tr><th>Resort</th>'+''.join(f'<th class="hd">{esc(n.split()[0])}</th>' for n in nights)+'</tr></thead><tbody>'+ht+'</tbody></table></div><p class="hkey"><span><i class="h2"></i>Likely</span><span><i class="h1"></i>Possible</span><span><i class="h0"></i>Unlikely</span></p>') if ht else ''}
 <p class="rsl">For real avalanche conditions, read the <a href="https://avalanche.state.co.us/">Colorado Avalanche Information Center</a> forecast.</p></section>
-<section class="panel"><h3>The people who read the snow</h3><ol class="pion">{PT}</ol>
-<p class="rsl">Further reading: <a href="https://www.snowcrystals.com/">Kenneth Libbrecht's snow crystal site</a> · <a href="https://en.wikipedia.org/wiki/Ukichiro_Nakaya">Ukichiro Nakaya</a> · <a href="https://en.wikipedia.org/wiki/Wilson_Bentley">Wilson Bentley</a> · <a href="https://avalanche.org/avalanche-encyclopedia/">Avalanche encyclopedia</a></p></section>
-<p class="lede">The crystal shapes and chart follow Nakaya's and Libbrecht's published morphology diagrams, simplified; real snowflakes often grow through several zones on the way down and mix shapes. The gradient table assumes the ground is at 32°F and the snow surface is at the forecast low, which understates it on clear nights, when the surface runs colder than the air. Surface hoar odds use the forecast for each night: likely means under 25% cloud, wind 7 mph or less and humidity of 60% or more. Snow-to-liquid ratios are OpenSnow's forecast for today. Forecast updated {updated.strftime("%A %-I:%M %p").replace("AM","am").replace("PM","pm")}.</p></div>
+<section class="panel"><h3>How a slab lets go</h3><p class="rsl">The avalanches that catch skiers are mostly slabs: a cohesive sheet of snow that breaks loose all at once. The surprise of the last twenty years is that the crack does not need a slope to start.</p>
+<div class="slabs">{SLAB}</div>
+<p class="rsl">Because the layer <b>collapses</b> rather than only slides, a crack can start on flat ground and run uphill into steep terrain. That is why a whumpf on the flats is a warning about the slope above you. Once it is moving, the crack in the weak layer can travel at highway speed and beyond; on steep slopes it can overtake the snow's own shear waves.</p>
+<p class="rsl"><b>Why Colorado is worse:</b> a shallow, cold early-season pack turns to facets and depth hoar at the ground, and later storms build slabs on top of it. In deeper, warmer snowpacks near the coast, weak layers tend to heal within days. Here they can last for weeks or all winter. The people who worked this out are at the bottom of the <a href="#history">History tab</a>.</p></section>
+<p class="lede">The crystal shapes and chart follow Nakaya's and Libbrecht's published morphology diagrams, simplified; real snowflakes often grow through several zones on the way down and mix shapes. The gradient table assumes the ground is at 32°F and the snow surface is at the forecast low, which understates it on clear nights, when the surface runs colder than the air. Surface hoar odds use the forecast for each night: likely means under 25% cloud, wind 7 mph or less and humidity of 60% or more. Forecast updated {updated.strftime("%A %-I:%M %p").replace("AM","am").replace("PM","pm")}.</p></div>
 '''
 open('data/research.html','w').write(out)
-print('research:',len(grad),'gradients,',ht.count('<tr'),'hoar rows,',len(slr),'ratios')
+print('research:',len(grad),'gradients,',ht.count('<tr'),'hoar rows')

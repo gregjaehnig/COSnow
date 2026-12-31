@@ -22,6 +22,19 @@ except Exception as e: print('WARN openmeteo',type(e).__name__,str(e)[:160]); ra
 if isinstance(D,dict): D=[D]
 try: NR=json.load(open('data/nws_ratio.json'))
 except Exception: NR={}
+def cloud():
+    """{resort: {day: ratio}} from GFS temperature and wind at 500 hPa, averaged over each day; {} when it cannot be had."""
+    try:
+        u=f'https://api.open-meteo.com/v1/forecast?latitude={",".join(la)}&longitude={",".join(lo)}&hourly=temperature_500hPa,wind_speed_500hPa&models=gfs_seamless&wind_speed_unit=ms&timezone=America%2FDenver&forecast_days=16'
+        r=json.loads(urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'ski-page-builder/1.0'}),timeout=60).read()); o={}
+        for k,d in zip(ks,r if isinstance(r,list) else [r]):
+            g={}
+            for x,a,b in zip(d['hourly']['time'],d['hourly']['temperature_500hPa'],d['hourly']['wind_speed_500hPa']):
+                if a is not None and b is not None: g.setdefault(x[:10],[]).append((a,b))
+            o[k]={x:round(snowfx.by_cloud(sum(p[0] for p in v)/len(v),sum(p[1] for p in v)/len(v)),1) for x,v in g.items() if len(v)>=8}
+        return o
+    except Exception as e: print('WARN openmeteo cloud level',type(e).__name__,str(e)[:100]); return {}
+CL=cloud() if D else {}
 out=[]; rat=[]
 for k,d in zip(ks,D):
     dy=d.get('daily') or {}; t=dy.get('time') or []
@@ -29,8 +42,8 @@ for k,d in zip(ks,D):
     q=[]
     for i,x in enumerate(t):
         f=[y[i] for m in MODELS if i<len(y:=dy.get('temperature_2m_mean_'+m) or []) and y[i] is not None]
-        q.append((NR.get(k) or {}).get(x) or (round(snowfx.by_temp(sum(f)/len(f)),1) if f else snowfx.RATIO))
-    rat.append(f"{ymd(TODAY)},{k},{t[0][2:].replace('-','')},{' '.join(f'{x:g}' for x in q)},{len(NR.get(k) or {})}")
+        q.append((NR.get(k) or {}).get(x) or (CL.get(k) or {}).get(x) or (round(snowfx.by_temp(sum(f)/len(f)),1) if f else snowfx.RATIO))
+    rat.append(f"{ymd(TODAY)},{k},{t[0][2:].replace('-','')},{' '.join(f'{x:g}' for x in q)},{len(NR.get(k) or {})},{len(CL.get(k) or {})}")
     for m,name in MODELS.items():
         v=dy.get('snowfall_sum_'+m) or []
         while v and v[-1] is None: v=v[:-1]
@@ -40,6 +53,6 @@ if out:
     open(P,'a').write('\n'.join(out)+'\n')
 if rat:
     R='history/snow_ratio.csv'
-    if not os.path.exists(R): open(R,'w').write('issued,resort,first_day,snow_per_inch_of_water (from first_day),days_from_weather_service\n')
+    if not os.path.exists(R): open(R,'w').write('issued,resort,first_day,snow_per_inch_of_water (from first_day),days_from_weather_service,days_with_cloud_forecast\n')
     open(R,'a').write('\n'.join(rat)+'\n')
 print('openmeteo:',len(out),'rows logged,',len(rat),'ratio rows')

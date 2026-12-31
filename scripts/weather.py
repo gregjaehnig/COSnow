@@ -124,6 +124,14 @@ if os.path.exists('history/forecast_est.csv'):
 for (_iss,_k),_s in snowfx.logged().items():   # from the switch on, the average is what the page forecast
     _a=snowfx.average(_s,_iss) if _iss>=snowfx.AVERAGE_SINCE else None
     if _a: PRED[(_k,_iss)]=(float(int(_a[0]+.5)),float(int(_a[1])),float(-(-_a[2]//1)))
+def fluff(w,k):
+    """[day, inches shown, snow ratio] for each day ahead, for the Research tab; before a ratio is logged, from the day's temperature."""
+    o=[]
+    for i,e in enumerate(w['fd'][:15]):
+        q=FLUFF.get(k,{}).get(_date(e['l'])); t=[x for x in (e.get('tmax'),e.get('tmin')) if x is not None]
+        o.append([e['l'],SHOW[k][0][i],q or (round(snowfx.by_temp(sum(t)/len(t)),1) if t else None)])
+    return o
+json.dump({k:fluff(w,k) for k,w in W.items()},open('data/fluff.json','w'))
 MD=max([MD]+[v for e in SHOW.values() for v in e[0]])   # one inch scale for past and forecast bars
 rows=[]
 for k,w in sorted(W.items(),key=lambda kv:-((kv[1]['fs'][0]['s'] if kv[1]['fs'] else 0) or 0)):

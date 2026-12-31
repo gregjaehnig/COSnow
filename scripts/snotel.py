@@ -42,14 +42,14 @@ def archive():
         json.dump(a,open(p,'w'),separators=(',',':')); print('snotel: archived',i,len(need),'winters')
 def current():
     c=load(NF,{})
-    fresh=c.get('wy')==WY and c.get('last')==str(TODAY-D(1))
+    fresh=c.get('wy')==WY and 'prec' in c and c.get('last')==str(TODAY-D(1))
     tried=c.get('tried') and NOW-datetime.datetime.fromisoformat(c['tried'])<D(hours=4)
-    if fresh or (tried and c.get('wy')==WY): return c
-    r=fetch([s[0] for s in ST],start(WY),TODAY,'WTEQ,SNWD'); n=(TODAY-start(WY)).days+1
+    if fresh or (tried and c.get('wy')==WY and 'prec' in c): return c
+    r=fetch([s[0] for s in ST],start(WY),TODAY,'WTEQ,SNWD,PREC'); n=(TODAY-start(WY)).days+1
     swe={str(s[0]):winter(r.get((s[0],'WTEQ'),{}),WY,n) for s in ST}
     last=max((k for a in swe.values() for k,v in enumerate(a) if v is not None),default=0)
     dep={str(s[0]):(lambda d:d[max(d)] if d else None)(r.get((s[0],'SNWD'),{})) for s in ST}
-    c=dict(wy=WY,last=str(start(WY)+D(last)),tried=NOW.isoformat(timespec='minutes'),swe={k:a[:last+1] for k,a in swe.items()},depth=dep)
+    c=dict(wy=WY,last=str(start(WY)+D(last)),tried=NOW.isoformat(timespec='minutes'),swe={k:a[:last+1] for k,a in swe.items()},prec={str(s[0]):winter(r.get((s[0],'PREC'),{}),WY,n)[:last+1] for s in ST},depth=dep)   # prec: the precipitation gauge, a second measure of water for ratio.py
     json.dump(c,open(NF,'w'),separators=(',',':')); return c
 def fill(a,gap=7):
     """Bridge sensor gaps of a week or less in a straight line."""

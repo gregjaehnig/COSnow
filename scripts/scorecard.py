@@ -59,7 +59,7 @@ def line(src,lab,S):
     return f'<tr><td>{lab}</td><td>{meter(b)}<b>{esc(txt)}</b></td><td class="n">{sf:.0f}″</td><td class="n">{sm:.0f}″</td><td class="n">{("±%.1f″"%miss) if miss is not None else "–"}</td><td class="n">{("%d%%"%round(100*sum(rng)/len(rng))) if rng else "–"}</td><td class="n">{len(S)}</td></tr>'
 start=min([dt(r[0]) for r in rows('forecast.csv')+rows('forecast_nws.csv')+rows('forecast_om.csv')] or [TODAY])
 since=start.strftime('%B ')+str(start.day)
-out=['<section class="score"><h3>Do the forecasts run high or low?</h3>']
+out=['<section class="score"><h3>Forecast errors by days ahead</h3>']
 if not B:
     a=start+day*(SHIFT+1); b=start+day*(SHIFT+5); c=start+day*(SHIFT+15); f=lambda d:d.strftime('%B ')+str(d.day)
     out.append(f'<p class="lede keep">Collecting since {since}. First results around {f(a)}.</p>')

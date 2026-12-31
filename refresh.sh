@@ -26,7 +26,10 @@ python3 scripts/histlog.py   # daily logs for later comparison (history/*.csv)
 python3 scripts/forecastgraphic.py # Research: do the forecasts run high or low? one view per season
 python3 scripts/scorecard.py # forecast scorecard for the snow tab
 python3 scripts/snotel.py || echo "WARN snotel"   # Snowpack tab: this winter against every SNOTEL winter (one small request a day)
+python3 scripts/ratio.py || echo "WARN ratio"   # Research: how fluffy the snow will be, why, and how that forecast has done
+python3 scripts/timeheight.py || echo "WARN timeheight"   # Research: the air above the mountains, hour by hour (one request every eleven hours)
 python3 scripts/photos.py     # save a copy of each openly licensed history photo into photos/
+python3 scripts/snowpeople.py # History: the people behind snow and avalanche science
 python3 scripts/historytab.py # resort histories from content/history.json
 python3 scripts/page.py      # assemble dist/index.html
 cp site/manifest.webmanifest site/sw.js site/icon-180.png site/icon-192.png site/icon-512.png dist/
