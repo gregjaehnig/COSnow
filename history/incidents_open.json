@@ -1,35 +1,13 @@
 {
-"OpenTMS-Incident37256272648": {
-"road": "I-70",
-"dir": "east",
-"mp": 237.1,
-"type": "MEXL Open",
-"closed": 0,
-"msg": "",
-"start": "2612301010",
-"last": "2612301939",
-"miss": 1
-},
-"OpenTMS-Incident37262848255": {
-"road": "I-70",
-"dir": "west",
-"mp": 219.5,
-"type": "Maintenance Operations",
-"closed": 0,
-"msg": "Between Exit 234: Downieville (Downieville-Lawson-Dumont) and Exit 203: East Frisco (Silverthorne) from Mile Point 234 to Mile Point 205. Road maintenance opera",
-"start": "2612301818",
-"last": "2612301939",
-"miss": 1
-},
 "OpenTMS-Incident37264548234": {
 "road": "US 40",
 "dir": "west",
 "mp": 237.0,
 "type": "2 Vehicle Crash",
 "closed": 1,
-"msg": "Between Robbers Roost and Henderson Mine Road (1 mile west of the Winter Park area) at Mile Point 237. Road closed expect delays due to a crash.",
+"msg": "Between Robbers Roost and Henderson Mine Road (1 mile west of the Winter Park area) at Mile Point 237. Crash expect delays. There is alternating traffic.",
 "start": "2612302057",
-"last": "2612302057",
+"last": "2612302151",
 "miss": 0
 },
 "OpenTMS-Incident37264910919": {
@@ -41,7 +19,7 @@
 "msg": "Between Robbers Roost (1 mile west of the Winter Park area) and Henderson Mine Road (5 miles east of the Winter Park area) from Mile Point 237 to Mile Point 243",
 "start": "2612302057",
 "last": "2612302057",
-"miss": 0
+"miss": 1
 },
 "OpenTMS-Incident37264325613": {
 "road": "US 285",
@@ -51,7 +29,7 @@
 "closed": 0,
 "msg": "At Parmalee Gulch Road (near Indian Hills) at Mile Point 246. The left lane is closed due to road maintenance operations.",
 "start": "2612302057",
-"last": "2612302057",
+"last": "2612302151",
 "miss": 0
 }
 }
