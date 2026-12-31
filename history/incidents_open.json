@@ -1,13 +1,1 @@
-{
-"OpenTMS-Incident37264325613": {
-"road": "US 285",
-"dir": "north",
-"mp": 246.0,
-"type": "Maintenance Operations",
-"closed": 0,
-"msg": "At Parmalee Gulch Road (near Indian Hills) at Mile Point 246. The left lane is closed due to road maintenance operations.",
-"start": "2612302057",
-"last": "2612310410",
-"miss": 1
-}
-}
+{}
