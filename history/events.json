@@ -10870,5 +10870,221 @@
 "kind": "trail",
 "item": "Southbound",
 "diff": "k"
+},
+{
+"t": "2026-12-31T06:39:59.401468-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Bear Claw",
+"diff": "b"
+},
+{
+"t": "2026-12-31T06:39:59.401468-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Big Foot",
+"diff": "b"
+},
+{
+"t": "2026-12-31T06:39:59.401468-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Trick Roper",
+"diff": "b"
+},
+{
+"t": "2026-12-31T06:39:59.401468-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Rabbit Ears Terrain Park",
+"diff": "p"
+},
+{
+"t": "2026-12-31T06:39:59.401468-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Big Rock Park - East",
+"diff": "b"
+},
+{
+"t": "2026-12-31T06:39:59.401468-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Big Rock Park - West",
+"diff": "b"
+},
+{
+"t": "2026-12-31T06:39:59.401468-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "China Spur",
+"diff": "b"
+},
+{
+"t": "2026-12-31T06:39:59.401468-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Cloud 9 - Lower",
+"diff": "b"
+},
+{
+"t": "2026-12-31T06:39:59.401468-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Cloud 9 - Middle",
+"diff": "b"
+},
+{
+"t": "2026-12-31T06:39:59.401468-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Cloud 9 - Upper",
+"diff": "b"
+},
+{
+"t": "2026-12-31T06:39:59.401468-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Grand Review",
+"diff": "b"
+},
+{
+"t": "2026-12-31T06:39:59.401468-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Grand Review - Lower",
+"diff": "b"
+},
+{
+"t": "2026-12-31T06:39:59.401468-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "In The Wuides",
+"diff": "b"
+},
+{
+"t": "2026-12-31T06:39:59.401468-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Kelly's Toll Road",
+"diff": "b"
+},
+{
+"t": "2026-12-31T06:39:59.401468-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "The Star",
+"diff": "b"
+},
+{
+"t": "2026-12-31T06:39:59.401468-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "The Star - Lower",
+"diff": "b"
+},
+{
+"t": "2026-12-31T06:39:59.401468-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "CJ's Glades",
+"diff": "k"
+},
+{
+"t": "2026-12-31T06:39:59.401468-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Champagne Glade",
+"diff": "k"
+},
+{
+"t": "2026-12-31T06:39:59.401468-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Encore",
+"diff": "k"
+},
+{
+"t": "2026-12-31T06:39:59.401468-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Heavy Metal",
+"diff": "k"
+},
+{
+"t": "2026-12-31T06:39:59.401468-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Hornsilver",
+"diff": "k"
+},
+{
+"t": "2026-12-31T06:39:59.401468-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Iron Mask",
+"diff": "k"
+},
+{
+"t": "2026-12-31T06:39:59.401468-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Little Ollie",
+"diff": "k"
+},
+{
+"t": "2026-12-31T06:39:59.401468-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Resolution",
+"diff": "k"
+},
+{
+"t": "2026-12-31T06:39:59.401468-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Resolution Road",
+"diff": "k"
+},
+{
+"t": "2026-12-31T06:39:59.401468-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "The Divide",
+"diff": "k"
+},
+{
+"t": "2026-12-31T06:39:59.401468-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "The Divide Ridge",
+"diff": "k"
 }
 ]

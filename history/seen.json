@@ -1450,7 +1450,11 @@
 "See Me",
 "Lights Out",
 "Moonlight",
-"Velvet"
+"Velvet",
+"Bear Claw",
+"Big Foot",
+"Trick Roper",
+"Rabbit Ears Terrain Park"
 ]
 },
 "vail": {
@@ -1681,7 +1685,30 @@
 "Cascade Way",
 "Cheetah",
 "Simba - Lower",
-"Simba - Middle"
+"Simba - Middle",
+"Big Rock Park - East",
+"Big Rock Park - West",
+"China Spur",
+"Cloud 9 - Lower",
+"Cloud 9 - Middle",
+"Cloud 9 - Upper",
+"Grand Review",
+"Grand Review - Lower",
+"In The Wuides",
+"Kelly's Toll Road",
+"The Star",
+"The Star - Lower",
+"CJ's Glades",
+"Champagne Glade",
+"Encore",
+"Heavy Metal",
+"Hornsilver",
+"Iron Mask",
+"Little Ollie",
+"Resolution",
+"Resolution Road",
+"The Divide",
+"The Divide Ridge"
 ]
 },
 "winterpark": {
