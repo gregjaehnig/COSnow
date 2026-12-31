@@ -631,10 +631,10 @@ date,resort,new_in,base_in,season_in,lifts_open,lifts_total,runs_open,runs_total
 261231,buttermilk,0,22,44,5,5,39,44,92
 261231,copper,0,25,59,23,24,126,162,78
 261231,crestedbutte,0,27,63,0,15,77,168,46
-261231,echomountain,,10,36,3,3,3,7,43
+261231,echomountain,0,10,36,3,3,3,7,43
 261231,eldora,0,20,29,8,10,24,63,38
 261231,hesperus,0,0,16,,,,,
-261231,howelsenhill,,20,5,3,3,7,19,37
+261231,howelsenhill,0,20,5,3,3,7,19,37
 261231,keystone,0,18,73,0,21,75,144,52
 261231,loveland,0,21,43,6,10,19,94,20
 261231,monarch,0,26,64,9,9,68,80,85
