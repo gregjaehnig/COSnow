@@ -11102,5 +11102,13 @@
 "kind": "trail",
 "item": "Peregrine - Lower",
 "diff": "k"
+},
+{
+"t": "2026-12-31T11:09:44.146510-07:00",
+"resort": "keystone",
+"rname": "Keystone",
+"kind": "trail",
+"item": "Diamondback",
+"diff": "k"
 }
 ]
