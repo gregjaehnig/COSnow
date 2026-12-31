@@ -10862,5 +10862,13 @@
 "kind": "lift",
 "item": "Skyline Express #37",
 "diff": null
+},
+{
+"t": "2026-12-31T05:40:10.296198-07:00",
+"resort": "monarch",
+"rname": "Monarch",
+"kind": "trail",
+"item": "Southbound",
+"diff": "k"
 }
 ]
