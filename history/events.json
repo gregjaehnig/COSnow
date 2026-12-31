@@ -11110,5 +11110,13 @@
 "kind": "trail",
 "item": "Diamondback",
 "diff": "k"
+},
+{
+"t": "2026-12-31T11:40:01.696161-07:00",
+"resort": "copper",
+"rname": "Copper Mountain",
+"kind": "trail",
+"item": "Golf Course Loops",
+"diff": "g"
 }
 ]
