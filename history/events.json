@@ -10846,5 +10846,21 @@
 "kind": "trail",
 "item": "Zoom Room",
 "diff": "p"
+},
+{
+"t": "2026-12-30T17:10:03.015438-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "lift",
+"item": "Pete's Express #39",
+"diff": null
+},
+{
+"t": "2026-12-30T17:10:03.015438-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "lift",
+"item": "Skyline Express #37",
+"diff": null
 }
 ]
