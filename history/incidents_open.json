@@ -7,19 +7,8 @@
 "closed": 1,
 "msg": "Between Robbers Roost and Henderson Mine Road (1 mile west of the Winter Park area) at Mile Point 237. Crash expect delays. There is alternating traffic.",
 "start": "2612302057",
-"last": "2612302151",
+"last": "2612302158",
 "miss": 0
-},
-"OpenTMS-Incident37264910919": {
-"road": "US 40",
-"dir": "east",
-"mp": 240.0,
-"type": "Safety Closure",
-"closed": 1,
-"msg": "Between Robbers Roost (1 mile west of the Winter Park area) and Henderson Mine Road (5 miles east of the Winter Park area) from Mile Point 237 to Mile Point 243",
-"start": "2612302057",
-"last": "2612302057",
-"miss": 1
 },
 "OpenTMS-Incident37264325613": {
 "road": "US 285",
@@ -29,7 +18,7 @@
 "closed": 0,
 "msg": "At Parmalee Gulch Road (near Indian Hills) at Mile Point 246. The left lane is closed due to road maintenance operations.",
 "start": "2612302057",
-"last": "2612302151",
+"last": "2612302158",
 "miss": 0
 }
 }

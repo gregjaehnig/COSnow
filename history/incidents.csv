@@ -354,3 +354,4 @@ first_seen,last_seen,road,dir,mile,type,full_closure,message
 2612301639,2612301818,I-70,east,213.5,Continuous Flow Metering,0,Between CO 9 and Exit 216: US 6; Loveland Pass (6 miles east of the Dillon area) at Mile Point 213.5. Traffic metering is in effect.
 2612301010,2612301939,I-70,east,237.1,MEXL Open,0,
 2612301818,2612301939,I-70,west,219.5,Maintenance Operations,0,Between Exit 234: Downieville (Downieville-Lawson-Dumont) and Exit 203: East Frisco (Silverthorne) from Mile Point 234 to Mile Point 205. Road maintenance opera
+2612302057,2612302057,US 40,east,240,Safety Closure,1,Between Robbers Roost (1 mile west of the Winter Park area) and Henderson Mine Road (5 miles east of the Winter Park area) from Mile Point 237 to Mile Point 243
