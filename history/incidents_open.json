@@ -8,6 +8,17 @@
 "msg": "Between Exit 243: Hidden Valley and Exit 244: US 6 (near Floyd Hill) at Mile Point 244. Road closed expect delays due to safety concerns. Comment: Due to sun gl",
 "start": "2701010739",
 "last": "2701010739",
+"miss": 1
+},
+"OpenTMS-Incident37293501830": {
+"road": "I-70",
+"dir": "west",
+"mp": 237.1,
+"type": "MEXL Open",
+"closed": 0,
+"msg": "",
+"start": "2701010810",
+"last": "2701010810",
 "miss": 0
 }
 }
