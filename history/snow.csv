@@ -655,12 +655,12 @@ date,resort,new_in,base_in,season_in,lifts_open,lifts_total,runs_open,runs_total
 270101,beavercreek,0,22,72,0,25,113,182,62
 270101,breckenridge,0,20,58,0,35,63,226,28
 270101,buttermilk,0,22,44,5,5,39,44,92
-270101,copper,0,25,59,23,24,126,162,78
+270101,copper,0,25,59,23,24,124,162,77
 270101,crestedbutte,0,27,63,0,15,77,168,46
-270101,echomountain,,10,36,3,3,3,7,43
+270101,echomountain,0,10,36,3,3,3,7,43
 270101,eldora,0,20,29,8,10,22,63,35
-270101,hesperus,,0,16,,,,,
-270101,howelsenhill,,20,5,3,3,5,19,26
+270101,hesperus,0,0,16,,,,,
+270101,howelsenhill,0,20,5,3,3,5,19,26
 270101,keystone,0,18,73,0,21,75,144,52
 270101,loveland,0,21,43,6,10,19,94,20
 270101,monarch,0,25,64,9,9,68,80,85
@@ -670,8 +670,8 @@ date,resort,new_in,base_in,season_in,lifts_open,lifts_total,runs_open,runs_total
 270101,skicooper,0,10,65,4,5,43,64,67
 270101,snowmass,0,30,84,16,19,69,98,72
 270101,steamboat,0,19,66,19,23,117,184,64
-270101,sunlight,,13,40,3,3,28,77,36
-270101,telluride,0,32,95,0,17,93,149,62
+270101,sunlight,0,13,40,3,3,28,77,36
+270101,telluride,0,32,95,1,17,93,149,62
 270101,vail,0,27,83,0,34,221,277,80
 270101,winterpark,0,23,79,21,24,88,171,51
 270101,wolfcreekcolorado,,43,99,10,11,,,100
