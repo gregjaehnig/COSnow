@@ -11126,5 +11126,13 @@
 "kind": "trail",
 "item": "Moshpit",
 "diff": "k"
+},
+{
+"t": "2027-01-01T11:09:51.278716-07:00",
+"resort": "snowmass",
+"rname": "Snowmass",
+"kind": "trail",
+"item": "Makaha Park",
+"diff": "p"
 }
 ]
