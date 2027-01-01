@@ -661,7 +661,7 @@ date,resort,new_in,base_in,season_in,lifts_open,lifts_total,runs_open,runs_total
 270101,eldora,0,20,29,8,10,22,63,35
 270101,hesperus,0,0,16,,,,,
 270101,howelsenhill,0,20,5,3,3,5,19,26
-270101,keystone,0,18,73,20,21,74,144,51
+270101,keystone,0,18,73,20,21,72,144,50
 270101,loveland,0,21,43,6,10,19,94,20
 270101,monarch,0,25,64,9,9,68,80,85
 270101,powderhorn,0,57,57,0,5,18,57,32
@@ -672,6 +672,6 @@ date,resort,new_in,base_in,season_in,lifts_open,lifts_total,runs_open,runs_total
 270101,steamboat,0,19,66,19,23,117,184,64
 270101,sunlight,0,13,40,3,3,28,77,36
 270101,telluride,0,32,95,16,17,93,149,62
-270101,vail,0,27,83,23,34,221,277,80
+270101,vail,0,27,83,24,34,221,277,80
 270101,winterpark,0,23,79,21,24,88,171,51
 270101,wolfcreekcolorado,0,43,99,10,11,,,100
