@@ -3,7 +3,7 @@
 snow.csv          one row per resort per day: reported new snow, base, season total, lifts and runs open
 forecast.csv      each morning's forecast per resort (5-day block totals with range, and a snow flag and precip chance per day)
 traffic_pred.csv  each morning's I-70 outlook for the next seven days (level, source, build and ease times)
-best.csv          each morning's top three "best bet" resorts for today and tomorrow
+best.csv          each morning's top three "best bet" resorts for today and the nine days after
 incidents.csv     I-70 and ski-road incidents, closures and traction/chain law periods, written when each one ends"""
 import os,json,re,datetime,zoneinfo
 TZ=zoneinfo.ZoneInfo('America/Denver'); NOW=datetime.datetime.now(TZ); TODAY=NOW.date()

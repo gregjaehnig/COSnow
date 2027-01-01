@@ -111,7 +111,7 @@ SHOW={k:blend(w,k) for k,w in W.items()}
 FLUFF={}   # each resort's snow ratio by day, from this morning's or the last logged set
 for (_i,_k),_q in sorted(snowfx.ratios().items()):
     if (_TODAY-_i).days<=2: FLUFF[_k]=_q
-json.dump({k:e[0] for k,e in SHOW.items()},open('data/show.json','w'))   # best.py ranks on the same inches the snow tab shows
+json.dump({k:e[0] for k,e in SHOW.items()},open('data/show.json','w')); json.dump({k:e[1:] for k,e in SHOW.items()},open('data/show_range.json','w'))   # best.py ranks on the same inches the snow tab shows
 # What this page forecast on the morning before each report: (resort, day the snow was to fall) -> (estimate, low, high),
 # taken from the forecast issued that same morning.
 PRED={}

@@ -65,3 +65,33 @@ def average(srcs,d):
     """(average, lowest, highest) of the forecasts that reach day d, or None when fewer than two do."""
     v=[s[d] for s in srcs.values() if d in s]
     return (sum(v)/len(v),min(v),max(v)) if len(v)>1 else None
+
+TRUST=(.80,-.075)   # used until there is enough to measure: what three weeks of December 2026 gave
+def trust(h='history'):
+    """How far to believe the forecast differences between resorts, for snow falling 0, 1, 2... days after it is issued.
+
+    For every day, take each resort's forecast and report against that day's average over the resorts; the slope of report on
+    forecast is the share of a forecast difference that turned out real (1 perfect, 0 a guess). A straight line is fitted through
+    the slopes so a few storms do not make one day look better than the day before it. Returns (line, measured slopes, mornings)."""
+    M={}; p=os.path.join(h,'snow.csv')
+    for l in open(p) if os.path.exists(p) else []:
+        r=l.rstrip('\n').split(',')
+        try: M[(r[1],dt(r[0]))]=float(r[2])
+        except (ValueError,IndexError): pass
+    by={}
+    for (iss,k),s in logged(h).items():
+        for q in range(15):
+            a=average(s,iss+day*q); m=M.get((k,iss+day*(q+1)))
+            if a and m is not None: by.setdefault((q,iss),[]).append((a[0],m))
+    xy=[0.0]*15; xx=[0.0]*15; n=[0]*15
+    for (q,_),v in by.items():
+        if len(v)<10: continue
+        f=sum(a for a,_ in v)/len(v); g=sum(b for _,b in v)/len(v); n[q]+=1
+        xy[q]+=sum((a-f)*(b-g) for a,b in v); xx[q]+=sum((a-f)**2 for a,_ in v)
+    raw=[xy[q]/xx[q] if xx[q] and n[q]>=8 else None for q in range(15)]; (a,b)=TRUST
+    L=[q for q in range(11) if raw[q] is not None]
+    if len(L)>=9:   # weighted by how much the forecasts differed, so quiet days count for little
+        w=sum(xx[q] for q in L); mx=sum(xx[q]*q for q in L)/w; my=sum(xx[q]*raw[q] for q in L)/w
+        b=sum(xx[q]*(q-mx)*(raw[q]-my) for q in L)/sum(xx[q]*(q-mx)**2 for q in L); a=my-b*mx
+        if not (b<0 and .2<a<=1.2): a,b=TRUST
+    return [max(0,min(1,a+b*q)) for q in range(15)],raw,max(n)
