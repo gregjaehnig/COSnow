@@ -11118,5 +11118,13 @@
 "kind": "trail",
 "item": "Golf Course Loops",
 "diff": "g"
+},
+{
+"t": "2027-01-01T09:10:13.755074-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Moshpit",
+"diff": "k"
 }
 ]
