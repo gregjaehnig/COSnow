@@ -1,15 +1,4 @@
 {
-"OpenTMS-Incident37292774464": {
-"road": "I-70",
-"dir": "east",
-"mp": 244.0,
-"type": "Safety Closure",
-"closed": 1,
-"msg": "Between Exit 243: Hidden Valley and Exit 244: US 6 (near Floyd Hill) at Mile Point 244. Road closed expect delays due to safety concerns. Comment: Due to sun gl",
-"start": "2701010739",
-"last": "2701010739",
-"miss": 1
-},
 "OpenTMS-Incident37293501830": {
 "road": "I-70",
 "dir": "west",
@@ -18,7 +7,18 @@
 "closed": 0,
 "msg": "",
 "start": "2701010810",
-"last": "2701010810",
+"last": "2701010840",
+"miss": 0
+},
+"OpenTMS-Incident37293758792": {
+"road": "I-70",
+"dir": "east",
+"mp": 187.0,
+"type": "Maintenance Operations",
+"closed": 0,
+"msg": "Between Exit 180: East Vail (1 mile east of the Vail area) and Exit 190: Vail Pass Summit (near Copper Mountain) from Mile Point 184 to Mile Point 190. Road mai",
+"start": "2701010840",
+"last": "2701010840",
 "miss": 0
 }
 }
