@@ -11150,5 +11150,69 @@
 "kind": "trail",
 "item": "Valentine's",
 "diff": "k"
+},
+{
+"t": "2027-01-01T14:40:02.255034-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Big Meadow",
+"diff": "b"
+},
+{
+"t": "2027-01-01T14:40:02.255034-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Buddy's Run Lower",
+"diff": "b"
+},
+{
+"t": "2027-01-01T14:40:02.255034-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Bugs' Run",
+"diff": "k"
+},
+{
+"t": "2027-01-01T14:40:02.255034-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Crowtrack",
+"diff": "k"
+},
+{
+"t": "2027-01-01T14:40:02.255034-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Flying Z",
+"diff": "k"
+},
+{
+"t": "2027-01-01T14:40:02.255034-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Meadow Lane",
+"diff": "b"
+},
+{
+"t": "2027-01-01T14:40:02.255034-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Skeeter's Run",
+"diff": "b"
+},
+{
+"t": "2027-01-01T14:40:02.255034-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "The Ridge",
+"diff": "k"
 }
 ]
