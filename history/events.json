@@ -11214,5 +11214,13 @@
 "kind": "trail",
 "item": "The Ridge",
 "diff": "k"
+},
+{
+"t": "2027-01-01T15:39:49.026910-07:00",
+"resort": "vail",
+"rname": "Vail",
+"kind": "trail",
+"item": "Steep and Deep",
+"diff": "k"
 }
 ]
