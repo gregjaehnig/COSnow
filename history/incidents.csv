@@ -366,3 +366,5 @@ first_seen,last_seen,road,dir,mile,type,full_closure,message
 2701011410,2701011440,I-70,east,232,Heavy Traffic,0,Between Exit 203: East Frisco (Silverthorne) and C-470 (near Lakewood) from Mile Point 205 to Mile Point 259. Possible travel impacts due to heavy traffic.
 2701010810,2701011740,I-70,west,237.1,MEXL Open,0,
 2701011539,2701011740,I-70,east,232,Heavy Traffic,0,Between Exit 203: East Frisco (Silverthorne) and C-470 (near Lakewood) from Mile Point 205 to Mile Point 259. Possible travel impacts due to heavy traffic.
+2701010840,2701011810,I-70,east,187,Maintenance Operations,0,Between Exit 180: East Vail (1 mile east of the Vail area) and Exit 190: Vail Pass Summit (near Copper Mountain) from Mile Point 184 to Mile Point 190. Road mai
+2701011603,2701011810,I-70,east,213,Continuous Flow Metering,0,Between CO 9 and Exit 216: US 6; Loveland Pass (6 miles east of the Dillon area) at Mile Point 213. Traffic metering is in effect.
