@@ -1,15 +1,4 @@
 {
-"OpenTMS-Incident37293501830": {
-"road": "I-70",
-"dir": "west",
-"mp": 237.1,
-"type": "MEXL Open",
-"closed": 0,
-"msg": "",
-"start": "2701010810",
-"last": "2701011740",
-"miss": 1
-},
 "OpenTMS-Incident37293758792": {
 "road": "I-70",
 "dir": "east",
@@ -19,7 +8,7 @@
 "msg": "Between Exit 180: East Vail (1 mile east of the Vail area) and Exit 190: Vail Pass Summit (near Copper Mountain) from Mile Point 184 to Mile Point 190. Road mai",
 "start": "2701010840",
 "last": "2701011810",
-"miss": 0
+"miss": 1
 },
 "OpenTMS-Incident37295117641": {
 "road": "I-70",
@@ -29,19 +18,8 @@
 "closed": 0,
 "msg": "",
 "start": "2701011010",
-"last": "2701011810",
+"last": "2701011832",
 "miss": 0
-},
-"OpenTMS-Incident37299385988": {
-"road": "I-70",
-"dir": "east",
-"mp": 232.0,
-"type": "Heavy Traffic",
-"closed": 0,
-"msg": "Between Exit 203: East Frisco (Silverthorne) and C-470 (near Lakewood) from Mile Point 205 to Mile Point 259. Possible travel impacts due to heavy traffic.",
-"start": "2701011539",
-"last": "2701011740",
-"miss": 1
 },
 "OpenTMS-Incident37299747439": {
 "road": "I-70",
@@ -52,6 +30,6 @@
 "msg": "Between CO 9 and Exit 216: US 6; Loveland Pass (6 miles east of the Dillon area) at Mile Point 213. Traffic metering is in effect.",
 "start": "2701011603",
 "last": "2701011810",
-"miss": 0
+"miss": 1
 }
 }

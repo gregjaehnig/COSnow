@@ -364,3 +364,5 @@ first_seen,last_seen,road,dir,mile,type,full_closure,message
 2701011201,2701011201,I-70,east,216,1 Vehicle Crash,1,Between CO 9 and Exit 216: US 6; Loveland Pass (9 miles west of the Silver Plume area) at Mile Point 216. Road closed expect delays due to a crash.
 2701011240,2701011339,US 285,north,211,Rocks on Road,0,Between CR 62 and North Fork Road (25 miles south of the Aspen Park area) at Mile Point 211. Rocks on the road. Comment: Watch for rocks on the road. Use cautio
 2701011410,2701011440,I-70,east,232,Heavy Traffic,0,Between Exit 203: East Frisco (Silverthorne) and C-470 (near Lakewood) from Mile Point 205 to Mile Point 259. Possible travel impacts due to heavy traffic.
+2701010810,2701011740,I-70,west,237.1,MEXL Open,0,
+2701011539,2701011740,I-70,east,232,Heavy Traffic,0,Between Exit 203: East Frisco (Silverthorne) and C-470 (near Lakewood) from Mile Point 205 to Mile Point 259. Possible travel impacts due to heavy traffic.
