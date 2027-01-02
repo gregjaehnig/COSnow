@@ -11222,5 +11222,45 @@
 "kind": "trail",
 "item": "Steep and Deep",
 "diff": "k"
+},
+{
+"t": "2027-01-02T11:09:42.249358-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Betwixt",
+"diff": "b"
+},
+{
+"t": "2027-01-02T11:09:42.249358-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Eagles Nest",
+"diff": "b"
+},
+{
+"t": "2027-01-02T11:09:42.249358-07:00",
+"resort": "steamboat",
+"rname": "Steamboat",
+"kind": "trail",
+"item": "Ted's Ridge",
+"diff": "k"
+},
+{
+"t": "2027-01-02T11:09:42.249358-07:00",
+"resort": "crestedbutte",
+"rname": "Crested Butte",
+"kind": "trail",
+"item": "Painter Boy Park",
+"diff": "p"
+},
+{
+"t": "2027-01-02T11:09:42.249358-07:00",
+"resort": "aspenhighlands",
+"rname": "Aspen Highlands",
+"kind": "trail",
+"item": "Ballroom",
+"diff": "k"
 }
 ]

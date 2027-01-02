@@ -7,7 +7,7 @@
 "closed": 0,
 "msg": "",
 "start": "2701020639",
-"last": "2701021033",
+"last": "2701021109",
 "miss": 0
 },
 "OpenTMS-Incident37314748406": {
@@ -18,7 +18,18 @@
 "closed": 0,
 "msg": "",
 "start": "2701021033",
-"last": "2701021033",
+"last": "2701021109",
+"miss": 0
+},
+"OpenTMS-Incident37315338193": {
+"road": "I-70",
+"dir": "east",
+"mp": 222.2,
+"type": "2 Vehicle Crash",
+"closed": 0,
+"msg": "Between Exit 221: Bakerville and Exit 226: Silver Plume (2 miles west of the Silver Plume area) at Mile Point 222.25. Crash expect delays.",
+"start": "2701021109",
+"last": "2701021109",
 "miss": 0
 }
 }
