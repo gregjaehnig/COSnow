@@ -335,3 +335,17 @@ issued,target,dir,level(0-3),source,build_min,ease_min
 270101,270106,EB,0,Estimate,,
 270101,270107,WB,0,Estimate,,
 270101,270107,EB,0,Estimate,,
+270102,270102,WB,3,Estimate,360,630
+270102,270102,EB,2,Estimate,840,1110
+270102,270103,WB,2,Estimate,390,600
+270102,270103,EB,3,Estimate,750,1140
+270102,270104,WB,0,Estimate,,
+270102,270104,EB,0,Estimate,,
+270102,270105,WB,0,Estimate,,
+270102,270105,EB,0,Estimate,,
+270102,270106,WB,0,Estimate,,
+270102,270106,EB,0,Estimate,,
+270102,270107,WB,0,Estimate,,
+270102,270107,EB,0,Estimate,,
+270102,270108,WB,2,Estimate,840,1140
+270102,270108,EB,0,Estimate,,

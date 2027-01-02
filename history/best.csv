@@ -47,3 +47,13 @@ issued,for_day,first,score,second,score,third,score
 261231,270101,winterpark,42,wolfcreekcolorado,42,keystone,40
 270101,270101,winterpark,44,copper,43,keystone,43
 270101,270102,purgatory,50,crestedbutte,48,snowmass,46
+270102,270102,purgatory,50,crestedbutte,45,wolfcreekcolorado,42
+270102,270103,purgatory,88,wolfcreekcolorado,82,silverton,78
+270102,270104,wolfcreekcolorado,70,steamboat,70,purgatory,65
+270102,270105,steamboat,66,wolfcreekcolorado,59,purgatory,58
+270102,270106,steamboat,51,crestedbutte,45,aspenhighlands,45
+270102,270107,steamboat,43,crestedbutte,42,aspenhighlands,42
+270102,270108,steamboat,46,purgatory,43,crestedbutte,42
+270102,270109,steamboat,55,snowmass,51,aspenhighlands,50
+270102,270110,steamboat,45,winterpark,44,crestedbutte,43
+270102,270111,steamboat,44,purgatory,44,crestedbutte,43
